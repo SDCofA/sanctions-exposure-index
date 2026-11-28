@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-11-28T07:32:54.036094+00:00",
+    "generated": "2026-11-28T19:54:17.136921+00:00",
     "mode": "live",
     "sources": [
       "news_articles"
@@ -23,11 +23,21 @@
     },
     {
       "label": "Distinct news domains",
-      "value": "40"
+      "value": "43"
     }
   ],
   "live_data": {
     "news_articles": [
+      {
+        "title": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+        "domain": "www.reuters.com",
+        "publisher": "Reuters",
+        "publisher_url": "https://www.reuters.com",
+        "language": "",
+        "seendate": "20261128T170343Z",
+        "source": "GoogleNews"
+      },
       {
         "title": "A Guide to Trump’s Second-Term Sanctions",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVVN0LXVRSlBzd1RLaHY4MzFCYmc4ZXA3R09rdWhaVy1wVy1seS1UVDhxd1RLWnkxYmJPT2JPV2h4RkhJSVB6R19oQW9GeUtfRU5KR3Z4d2MwVE9JQjRlMWlKdTRfRnU5MzMzaTFPb1llbHBuZ3ppalJjOUtjRzA5Q085NUtfM0cyLThrTVBnSURDMmZ4NEc1Yg?oc=5",
@@ -39,43 +49,63 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Europe more likely to impose sanctions than US, says study",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT0daNGhuZ1A0VDFCc0lFeTRidTBpcVE1ejBlSkNsbTFqckRBZDMzLVlIVWJkTTBoMFFvbDdGbUhrOENvUUtYZGthX1k5cGYzYTlodW1kcll3bWtaUm5ZVG5YQUE4SjAwcmtva2xXLU1HYmtlMzNSMmVCaGc4UWswa3R3MTR1dDFuYWZsa01fdFY3Ym1uY0tmMDdsemR3VF93?oc=5",
-        "domain": "www.complianceweek.com",
-        "publisher": "Compliance Week",
-        "publisher_url": "https://www.complianceweek.com",
+        "title": "Australia sanctions alleged IRGC proxies over Melbourne synagogue, Sydney arson",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EVFhrX3BRQzlsWjl0cHY1UzROaldHZDZLLWx0N0laRmR1ZmFFbGNudlg5X0JnZzdTZmNpMS16SERUbnc1YU5xWExJVnlEX1BUcHRROTh4TWI?oc=5",
+        "domain": "www.jpost.com",
+        "publisher": "The Jerusalem Post",
+        "publisher_url": "https://www.jpost.com",
         "language": "",
-        "seendate": "20261128T004821Z",
+        "seendate": "20261128T171554Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Can EU sanctions tie lawyers’ hands? Court adviser backs ban on legal advice to Russians",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdTV5dXhtTTBNOGVkaEVPNm1MRmxDQmNVbl9aLUE0NmpDY3ozd1hOd0lLejJMTFQ4Y2FnQ1B1RURHdVVHNUJQbjJBRUxFOTJrbzRfUkhUbWQ2OWcwQUFIS3d5LTBVMHl1LVV2eTlLN0VRX0FLd2laRmNHRWttM0VndThGcnVRdkEwaGNWem83bjlRc3hST3VQWll2NTAxYk1wV3RNcE9OYVY?oc=5",
-        "domain": "euperspectives.eu",
-        "publisher": "EU Perspectives",
-        "publisher_url": "https://euperspectives.eu",
+        "title": "Turkish aviation firm to shut down over US sanctions for Iran ties",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zakRSbjJoS001X1VjbGJMSEoydVlSaTduVU1jelJoQWc3Q1FRejdSQWNUc2YtODFEbXowNWlQcTBtMUp1REZEMmUwVFZFbnRYYmc?oc=5",
+        "domain": "www.iranintl.com",
+        "publisher": "Iran International",
+        "publisher_url": "https://www.iranintl.com",
         "language": "",
-        "seendate": "20261128T041533Z",
+        "seendate": "20261128T134459Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Experts urge European governments to shield ICC from US sanctions",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNENJbGQ0YXBFY3Fsb2lXTl9XVGdTU0s5TWxNQTVfSEpBWnJZRW1VaVY1WGhybFFBNEs1OC1OZzlLWFFleUcyMUM1WEROaTE4blNoWkpzU0dfbmpmcGRWSGdvUDh1TERnMG0yTVF6aTZ5b2tfOERlRGZQck5ET3ctZ0NYR3NCRnc2LU1kUW1aVVFTMzVRaXdOaUxNZm0zY0xwaE9RZ0ZFUlc?oc=5",
-        "domain": "www.aa.com.tr",
-        "publisher": "Anadolu Ajansı",
-        "publisher_url": "https://www.aa.com.tr",
+        "title": "Oil Prices Rise After Washington Tightens Sanctions on Iran: 7 outlets compared",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSnZ0NkZ6S0ZkTG5JQnBDdDkxWHYtMVFjbXlJM2p4WF9tM3piQVJRcUdLRWVHejN4NVpVSU0tbWlpRnV2YzdSdlR3RjBwdW9yNVJwTHllS21oX3Z6cnBOaVZROTY0TlZaZEZ4VDFGanVIOEIxek5EcURLRjM4d3k2ck81bFhjZGFQMXl5NXRGRkZJdGZnOHNxTWROSFhrODVqenNhZ0ZsbmFNb1lWSmhUSmpVMkF3c0FiVU40MEEtU0llT3JsVVZKRDIwLXJNQQ?oc=5",
+        "domain": "newscord.org",
+        "publisher": "NewsCord",
+        "publisher_url": "https://newscord.org",
         "language": "",
-        "seendate": "20261127T183346Z",
+        "seendate": "20261128T173831Z",
         "source": "GoogleNews"
       },
       {
-        "title": "EU proposes sweeping new Russia sanctions targeting banks, crypto and sports events",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObllxQlM5RHVhX2JKUXVMZ1htRnlTWk1rZ01EeWtVaVpoal9HSlJGN2w5QXBLX3ctS1ZDOUJraHI5ODFiR0ZmWF9aTU9YdmstOHdyX0FSODVNRkhGdEo4RmJvNFVDNWk5bmtScXVmLTFzUG92U2tFU0NHZjk1dXhPNURjcEYwZWF5MTRLc2tIQV9fckJBZFBodkllOFo0NFQ5SXRxX2RubVl3SGNLZXU3S0Y2MnNra00?oc=5",
-        "domain": "www.whec.com",
-        "publisher": "WHEC.com",
-        "publisher_url": "https://www.whec.com",
+        "title": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOODdvLWJOV01leFQzQTRIN0VuWV9hNXRzbjJWc2dWWV9JNDY3M1N0aXJkLVJVLTJJYzJjd2RmYzR1aTkxTzllQ2pfbUFRSGQ4dWxaLTNocVNaQkFwZ0ZOVlZEblhvSkFPZTJ5NTNiLWUzZnNNajQzM0k3TnZWdjBydnJWRFdyQnFUYVozSV90WGFydTRna3hSbElHWXN3aU12QjZ5LTFZSFgzMFFxX0FEeW1TSlNUWkttRWJoTkFmSnRZZw?oc=5",
+        "domain": "www.investing.com",
+        "publisher": "Investing.com",
+        "publisher_url": "https://www.investing.com",
         "language": "",
-        "seendate": "20261127T202802Z",
+        "seendate": "20261128T184849Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Australia sanctions Iranian agents suspected of directing antisemitic attacks",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNcDVjU2ZBNXF3Q3BJbDYzcDZ4OEF5Vk5SdWRORHVDQmxRdkpJQlV0NU9ULXJ4c0VnZ0ZmTW8yV2JpTWVlOE80b2gxeEJFdU1HSHVqUUhtTGRWVkc0UlZCWE8ta1d6RGgydTQ3ajJndjhSdTFXaHRVUktfMEhmdFR6UEl2eWFDckYzcXlGUnlxSmY0R3BzMHJvUUV3NGFOR2Z3b2hBdkZLVW9kNXFIQjQ2dWFiYUQwaEVfVzB1ckttLUNXdjFfb1VlajFVdS1CbWZLVTQyYXAxTFJsZmNaT3VVVFVvWGpheGstUG1Za0ZwS2k0U3A4SzlHVTdGbUxSX0JPMTZfR0QxUng1NzlBMXFvM1JzcWpyMVhQM0E?oc=5",
+        "domain": "www.haaretz.com",
+        "publisher": "Haaretz",
+        "publisher_url": "https://www.haaretz.com",
+        "language": "",
+        "seendate": "20261128T065900Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Zelenskyy sanctions Russian drone makers and military industry suppliers",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6TUhpY01tTlZfYzJpX3RzWWdMQnFndzQwSGFLRXlzLWFZcmxGSnQ3cGJvczVsSTB6czNreTNnWUZFSHNsRGROcUNSRVp0SWtIREQyZHd4RHR4Zy1LZWloZEFHaWvSAXBBVV95cUxOTVFNSjk5V2FBX0lpRGZKSzktanIxSWxYcDUxWFBDdVFaVnZwQ2hkR0J2ejFaZXNaTUdjZGpKVHpzVzFUeXdHZVBGRHZZTGNHbXR4Y2RiSndvWmdoTkV1MXg3N0tTeFFlWWZuWlFFSEVR?oc=5",
+        "domain": "www.pravda.com.ua",
+        "publisher": "Українська правда",
+        "publisher_url": "https://www.pravda.com.ua",
+        "language": "",
+        "seendate": "20261128T153400Z",
         "source": "GoogleNews"
       },
       {
@@ -99,33 +129,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Bulgaria holding EU's 22nd Russia sanctions package hostage in bid to extract concessions",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRnlCU2lZWjJWYW1mSk91dHFObkFhX1FpekQzVkJHakRhVm5pamlJR2R1WlR0T2FsSEtFZXBNLW1hbWxlYU9SSy1NbG5WWHpESDF6MkhtUUdfdm95bWhNekIxU2hNSGZxSEZzZmRWV1VaZnpUaC0yZUQ3SFQtSnBnUXBiczUyS1Q0OGdZU3hEYlpoaWNhV2wzZWRPbmE1ODZWREhyLVZEUHVYWEx3azRoZm9RLUx0eGN6?oc=5",
-        "domain": "kyivindependent.com",
-        "publisher": "The Kyiv Independent",
-        "publisher_url": "https://kyivindependent.com",
+        "title": "Europe more likely to impose sanctions than US, says study",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT0daNGhuZ1A0VDFCc0lFeTRidTBpcVE1ejBlSkNsbTFqckRBZDMzLVlIVWJkTTBoMFFvbDdGbUhrOENvUUtYZGthX1k5cGYzYTlodW1kcll3bWtaUm5ZVG5YQUE4SjAwcmtva2xXLU1HYmtlMzNSMmVCaGc4UWswa3R3MTR1dDFuYWZsa01fdFY3Ym1uY0tmMDdsemR3VF93?oc=5",
+        "domain": "www.complianceweek.com",
+        "publisher": "Compliance Week",
+        "publisher_url": "https://www.complianceweek.com",
         "language": "",
-        "seendate": "20261127T162840Z",
+        "seendate": "20261128T004821Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Life on the blacklist: 'When sanctions hit, I realized we must be doing something right'",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQzVTdGZOTFVmcVlkYWR0VEFGdERfRXdtci0wRWNsU2N6MGpXTTh3YmVyY1puVDBxWUZpd1pDdUZxajE4ZWVWdXF0THJLb3k5SHlJNmx4X2l3VFBjUVRzakFfVE1GMFktcWJDdDBFdUVDN1FnbjlfTEJlTDd1T0duQ0FoVDRXcXB1MWVzUDl3bzczUS1jRUNNV1dWVFN4a3JrTEVLNHMtNmNSdGdMY0FURHBvdkYzaDZiZHN4bDZQdVdNQQ?oc=5",
-        "domain": "www.israelhayom.com",
-        "publisher": "Israel Hayom",
-        "publisher_url": "https://www.israelhayom.com",
+        "title": "Iran's rial nears 3 million per dollar as U.S. sanctions and naval blockade bite",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UaFJiYnBSMnVaZnR0WTRDUll2eGNHS1hUaE1EYjJFVUdtRnBqQkx4SmllQ0c0Ulp3eEdSNG84U3huMEpUdDZsMjlMTDhCQmxEVHFELTd2T3ZFdnBaRlNMUV9vbktVMG56RTcxai1KTHdwQU03ZUE?oc=5",
+        "domain": "finance.biggo.com",
+        "publisher": "BigGo Finance",
+        "publisher_url": "https://finance.biggo.com",
         "language": "",
-        "seendate": "20261127T211954Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "North Korea expels Swiss diplomat over sanctions weeks after office reopening",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNUNWNUd3TUtJYTY3OEc0TGI5U1NhNDdFREhNdzVxU3pnV2ZoaDgybzlaS0lvbVRXNWVxeG5uZFRRVEswT2s3V25GLWppMEJtLUZvSTJ3UVVVTE8tMUtGVFVSempYNmhyMmdjTXJGb0RGTFdMcVc0ZTJaUkVENC1tWk1Mbl9LYlBGZUYyRUJqejhCRXdyWGdhVVdxNnJjRTA1dlVmdUxHd0JOalNrWXBLQ2hGQktJalJjQmhqMkVBT1ZNWlFqa2xWeHFiMWdaRmZtRV9EYkNibTczZw?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
-        "language": "",
-        "seendate": "20261126T102941Z",
+        "seendate": "20261128T190500Z",
         "source": "GoogleNews"
       },
       {
@@ -139,83 +159,73 @@
         "source": "GoogleNews"
       },
       {
-        "title": "The United States Sanctions The International Criminal Court",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzFJRFlDR2xJRkd0SE55SENibVd6SWhmVjY3UVNFNGR0cTBDLUt2YXR1NmVRMGF5WDBkMXh0VFlPU2RPbDEzcWZ6Z0I1YmlYUmlXVUVGT0ZwWGlnakhBVzlxa2JScDlubm03c3VFSXZheEtLT282cUJ5SVJEaGc1Z3BVMUQzMjQ?oc=5",
-        "domain": "theowp.org",
-        "publisher": "The Organization for World Peace",
-        "publisher_url": "https://theowp.org",
+        "title": "Zelensky imposes sanctions on Russian drone makers and military-industrial suppliers",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWEhUTG5zU1l1Y0N3c0JDLWVDVnp4U0x0T3RPRlBJOHFZMWJwd3d5V1lLOGxCbER3em10ekxQZUZqcmdYQzUwNU90UFNhbVpjTU4xRDZrd2N3MHBQU19TeGdVWU43ZEZXaVBfS3ZZMktabWEtRXNhd200andLeEhKanBWaU9VUFJNTDJJajRR?oc=5",
+        "domain": "mezha.net",
+        "publisher": "Mezha.net",
+        "publisher_url": "https://mezha.net",
         "language": "",
-        "seendate": "20261127T183035Z",
+        "seendate": "20261128T154237Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Over 200 US lawmakers to back sanctions bill over West Bank settler violence, sources say",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtckd2c1p2VTVRTUlYYUgxc2Rvd0V5OE41UnFOcE1HaVk4VEpDa0lBaFV1aURqTHdycmNkX1l4M2dtZzdaZk0tcEduRHUwdVZUU3dnWV9xbXAzNjBzVkp0eDIwcWE?oc=5",
-        "domain": "www.jpost.com",
-        "publisher": "The Jerusalem Post",
-        "publisher_url": "https://www.jpost.com",
+        "title": "Bulgaria holding EU's 22nd Russia sanctions package hostage in bid to extract concessions",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRnlCU2lZWjJWYW1mSk91dHFObkFhX1FpekQzVkJHakRhVm5pamlJR2R1WlR0T2FsSEtFZXBNLW1hbWxlYU9SSy1NbG5WWHpESDF6MkhtUUdfdm95bWhNekIxU2hNSGZxSEZzZmRWV1VaZnpUaC0yZUQ3SFQtSnBnUXBiczUyS1Q0OGdZU3hEYlpoaWNhV2wzZWRPbmE1ODZWREhyLVZEUHVYWEx3azRoZm9RLUx0eGN6?oc=5",
+        "domain": "kyivindependent.com",
+        "publisher": "The Kyiv Independent",
+        "publisher_url": "https://kyivindependent.com",
         "language": "",
-        "seendate": "20261127T200814Z",
+        "seendate": "20261127T162840Z",
         "source": "GoogleNews"
       },
       {
-        "title": "When Sanctions Evasion Becomes An AML Problem: Lessons From The A7 Network",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRTR6eC1waVRIMF94Q2Rpa18zTXpZNjJxMEpUa3dnQnhKQTZMZ2RPLTRiamVQSE5WUXhtVnpDSVRNZkRfdEJUX1JmMlh6ZHZVNU1TMnZPT0ZPbGhMZkdROUFDRzhLTERocGNTajBOMmJQeGhHbTBxbFZ0MldIaTVuRUxZemVfUGY3TXFHLTh2R1pOekVwVGp4X0JxZFZvT2tjRUo2RTZWSHlxTnVkV1dQRFdVeVI3UVc5RnNoYjJIYXhuTC1Xc0tIS0hUcUQzSEJCdGNoRXMza0psai1zai1FcWkteE8?oc=5",
-        "domain": "www.legal500.com",
-        "publisher": "Legal 500",
-        "publisher_url": "https://www.legal500.com",
+        "title": "Dorien Rookmaker: Tehran’s Crackdown Shows \"They Fear You\" — Calls for New EU Sanctions",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMFVqczNQRzE3VzNFekcyZ3l2VnBKcHFGWHNyNVlXMUVYczY1SzlMU2F6ZTU5UW8wdElhTTcxS1lfeVNvMzl0ZnlDanAxYkk4LVJOSkhIM195OVFIV2cwbFE5cWZVNW5XTjFiMjhIRDZBX3E2S2lZRjdsU0Q0Q0NyMlRBYXJLNHQ5S3ZDTXVNMUJObUNkbEZiQzJoYlpUNUhMSEl6ZXBkSXZWWTJqazRQeVRtNkhRMTZITFVZYkZnTHgxWHlPUXFKbUpsVE0wZ3FEQXJveC15OA?oc=5",
+        "domain": "www.ncr-iran.org",
+        "publisher": "National Council of Resistance of Iran - NCRI",
+        "publisher_url": "https://www.ncr-iran.org",
         "language": "",
-        "seendate": "20261127T234825Z",
+        "seendate": "20261128T100419Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Australia Sanctions Alleged Iranian Agents Suspected of Directing Antisemitic Attacks",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQREpVdVNvU0EwbGhYVUdpUVdpUVJZMGpFV1plSW5NczV3anBPdDdyYjkwMUVVbFlBMml1N1FnRTNDSEY5SHBoNmtadjJ3clQtSEwzUHZxS1h6UXpGSWo5dF9OaVY0UTBzci1uWkRTOElYcFA3QlRRNXBWYmhsZldaaEtVZjZxaWlLa01rZWNldDNoQlhZb2xTcWV5ZGQwTXp2dUZvei1mZUF3ZHExQkg2T1lzNVNIWXJqTmxuRFdB?oc=5",
-        "domain": "www.algemeiner.com",
-        "publisher": "Algemeiner.com",
-        "publisher_url": "https://www.algemeiner.com",
+        "title": "Marseille to face severe sanctions from UEFA following violent incidents against Levski Sofia",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWpPQV9ZOGhKUW9BN2Vjekh3bDBfN24xaERwQ0V3bEtwb2ZGaXc4QzdycllWbFY2eEt0TVRERnNJMVJSUXF2bE9DWURaV25YRGVPcnl4cWVob2wwSjV0T1B5aDNtUkRnNEQtejdVamc0SDNjMTAwQ3BRZVhfQmdtVjVNeDdaWVhQcUtWLTBRVXVkM1RxbDlR?oc=5",
+        "domain": "sports.yahoo.com",
+        "publisher": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
         "language": "",
-        "seendate": "20261127T165400Z",
+        "seendate": "20261127T112900Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Burbank Sanctions 30 Advertising Kiosks",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSDB2TGphbnlrQlA2SXpIZE56RmpPZC0tdWRIbUdRbHBlYW84LWMyblVOMkdWVXFoNVR1VGpHRFRGZ0g3SHU4YUhFSEs0WjdMNHFsR3RWWHNvWTQ3dUF0YWhjeGVWTlFGZDVQSldib1A5WENfVEZRcDduV3c2YkdldEZJS1BSaHJyNE1GdVoxRGV3NWxCaXotTk1IaG04SWZSbGhxYWQzQ1BVM21CUm1FMWV6S3lIUUg4eFBmU2QyZHlSV3U3djFwLWtHaUhWZw?oc=5",
-        "domain": "outlooknewspapers.com",
-        "publisher": "Outlook Newspapers",
-        "publisher_url": "https://outlooknewspapers.com",
+        "title": "ACI’s 16th Annual New York Forum on Economic Sanctions",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0NLd05yRThVN1F3X3lxdkx2eE9qTUZRQWI3MHZ6akNpbVdqVllvcVRxU2tyUUVrZjVHaHh1dVRTVTBHMldubmgtbnpOVWZ4WTlnck9zQjJueXdjd2hVY3VPSEkzcDg0aEFJdERBZWNaSVNLcTQzc3g5QVBabFd1NjRlbFBJZDRfb0VTa2ZleXluV01N?oc=5",
+        "domain": "www.mcdermottlaw.com",
+        "publisher": "McDermott Will & Schulte",
+        "publisher_url": "https://www.mcdermottlaw.com",
         "language": "",
-        "seendate": "20261127T143000Z",
+        "seendate": "20261126T225107Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Huawei Advances AI Semiconductor Trio Amid U.S. Sanctions",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGw2ZEdLeHQzUzZiUnlXc1FWX19yS1ktNVR6bWRtcE1HUW5YVGdBNUh1RmpzNzd0T2RsakVBMXNUNlBoOE1pOFY3SW5vWFNsZ1pITUFtZ05ucldNRFY5TlJrTmxrQTFZVnh4c0VibnBVMVZOVTdMa1FYWmY5QWVqT3NBREYtTzlr?oc=5",
-        "domain": "www.chosun.com",
-        "publisher": "조선일보",
-        "publisher_url": "https://www.chosun.com",
+        "title": "US disables ship as it enforces Iran blockade, Tehran vows to break embargo",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUTdMNjBrMGE3V0R6YklIMTdOWjBNLWZZbEtkQUlXdE94R0tiQjF5Qi0tTzd6WFh5Z0RBWXJQdlRVd1kwUmprLURQVnozYnQwVGJjMzgtcFRUdHF4TFYxME5UdDE4NVpuRUpuZEdxNVFCOE01SDAxMlViWXhXRzdLN3F3aEJ3ZTBhVWJtY2dlRlp6VDlLNk5uVmtR?oc=5",
+        "domain": "thearabweekly.com",
+        "publisher": "The Arab Weekly",
+        "publisher_url": "https://thearabweekly.com",
         "language": "",
-        "seendate": "20261127T204941Z",
+        "seendate": "20261128T085455Z",
         "source": "GoogleNews"
       },
       {
-        "title": "War, Sanctions Leave 53,000 Iranian Applicants Out of This Year's Hajj",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSVZISVo1TTBVUnRkMm4zczU5VVJPSVNYME9rdWRlTTQxdkRCTGdCNHUweVUzT29VbndURk9rNmhkbGVrR0o5a1BPbzVJYnFDWnhSdGZBU1RTWkFVamFvWTM3c1lLVF9jbUxIWDZTM1NMUGcwZzVwdzNDeC1JNmdMaXl1bVROYjA0ZnhYOWpfOW9BNzZjbHhXaW9BREx1cHUya2NfREtvSQ?oc=5",
-        "domain": "iranwire.com",
-        "publisher": "IranWire",
-        "publisher_url": "https://iranwire.com",
+        "title": "North Korea expels Swiss diplomat over sanctions weeks after office reopening",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNUNWNUd3TUtJYTY3OEc0TGI5U1NhNDdFREhNdzVxU3pnV2ZoaDgybzlaS0lvbVRXNWVxeG5uZFRRVEswT2s3V25GLWppMEJtLUZvSTJ3UVVVTE8tMUtGVFVSempYNmhyMmdjTXJGb0RGTFdMcVc0ZTJaUkVENC1tWk1Mbl9LYlBGZUYyRUJqejhCRXdyWGdhVVdxNnJjRTA1dlVmdUxHd0JOalNrWXBLQ2hGQktJalJjQmhqMkVBT1ZNWlFqa2xWeHFiMWdaRmZtRV9EYkNibTczZw?oc=5",
+        "domain": "www.reuters.com",
+        "publisher": "Reuters",
+        "publisher_url": "https://www.reuters.com",
         "language": "",
-        "seendate": "20261127T160729Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK Says Ovsiannikov Sanctions Will Deter Kremlin Supporters",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ2kwcEJiWks4c3haaVh3bVZ5Q3k2SEFObE5EZ0kwd0JyR2E4RWJ1eHExbjYzaUVRUlhjcGNvblF6eG0wZTlZaTV3RW9aQ0hqNGdtZmhteFdndllYVWc4d0hCSk5sMFA3b2tmWEtMV0dPTkExOWFqNDd0R0lPalkxS3RsTWlCODJYNzV4UkI1UWNwcVlIVm9yRnVfeXFxR3R10gFWQVVfeXFMT0tWbXVsRTNMQVJ2RndITGs0dkxkMzIxdlVpRDIxQ3NjR09qQm1iZmhYMU5QMXk5a2NXNXV4QnY0cEI0UHFJMnJDNV9UeVkyLUhQQTkxU1E?oc=5",
-        "domain": "www.law360.com",
-        "publisher": "Law360",
-        "publisher_url": "https://www.law360.com",
-        "language": "",
-        "seendate": "20261127T154236Z",
+        "seendate": "20261126T102941Z",
         "source": "GoogleNews"
       },
       {
@@ -229,23 +239,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Venezuela Moves to Repeal Law That Allowed Decades-Long Prison Terms and 60-Year Political Bans",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOXZ3SU81c0xjcG1aRE1ZMGFGaTE1RGd0R2U3VFB1RzZ1a3R5elM2M2FfclN2WDloYjBIekdrOVRpaVJHWm9VQnNSa0hCMk5BbDJrUlU3ZzJFQTNlNWxSNjJqMjVLSkRwZXlwcXMtZXBqWGNabExpaEJLbUpId1BVVHpQM0lxQ3FxeFUta1hRc2Y0WTJ5ZkFSaXZLZ3J4bWc0c1FxWEhKdw?oc=5",
-        "domain": "www.latintimes.com",
-        "publisher": "Latin Times",
-        "publisher_url": "https://www.latintimes.com",
+        "title": "Can EU sanctions tie lawyers’ hands? Court adviser backs ban on legal advice to Russians",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdTV5dXhtTTBNOGVkaEVPNm1MRmxDQmNVbl9aLUE0NmpDY3ozd1hOd0lLejJMTFQ4Y2FnQ1B1RURHdVVHNUJQbjJBRUxFOTJrbzRfUkhUbWQ2OWcwQUFIS3d5LTBVMHl1LVV2eTlLN0VRX0FLd2laRmNHRWttM0VndThGcnVRdkEwaGNWem83bjlRc3hST3VQWll2NTAxYk1wV3RNcE9OYVY?oc=5",
+        "domain": "euperspectives.eu",
+        "publisher": "EU Perspectives",
+        "publisher_url": "https://euperspectives.eu",
         "language": "",
-        "seendate": "20261127T173021Z",
+        "seendate": "20261128T041533Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Belarus's Hrodna Azot invests in new production amid sanctions",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGU5M1F5UV9XaFU5S3QwRU5IWU9reG1tbHMzQm1SOGdtU1dZaGhfYlYyOVJCUWxDSGVua1B0dDlmeUVPbFBvRDhLNTNBd3p4eDhvRTBZMTNVUjNzWDZvMzVkUmVlbWstdkFjNTF3cjNGZmRfQ1RaNmJCS3NBMGkteHNmcFRRMnpxR1QwVzRUajJXUWphWWc?oc=5",
-        "domain": "en.belsat.eu",
-        "publisher": "Belsat",
-        "publisher_url": "https://en.belsat.eu",
+        "title": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSktQVDNyTW8tbVRYZUxMc0xTYjk1MDlvcGoxYlB3Z3JaSUZtOElQUjdxNmgyMVdvMFBfbEhxOFZsOUszcGFZekdvbjhFLVBXOHVyQzAxRV9mUERwbWhTRnczeXc0VTQtQ2VobU54dzVsMHRJX2dLVW9tN3VYYUpteTVDUlRHTC1zY1lGckM0MzlKVnBCU1EydnRjMzdMZ2hjcXpLMks4Sms1VENQNjc1OFU5OFJiOS15ajRhOXdqbmp0TmpLMEE?oc=5",
+        "domain": "www.marketscreener.com",
+        "publisher": "marketscreener.com",
+        "publisher_url": "https://www.marketscreener.com",
         "language": "",
-        "seendate": "20261127T193500Z",
+        "seendate": "20261128T165713Z",
         "source": "GoogleNews"
       },
       {
@@ -259,16 +269,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "U.S. Jury Convicts Huawei on Counts Including Iran Sanctions Violations and Conspiring to Steal Trade Secrets",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa3dvWkllX1hmWVMtM3ZnUF91TWJkMkNXUTJUdVFWQ3RvSkxKSk0xNWZWT3o1b2VKSkw4Y3E2VWFFMTVfS2xlSV9HU2twa0dBMlMtVnpXOGZxVzZrYlQybThib3Nhc1V2MzdNeXpOMW1OR3RTWHJMQ3FvUGxWZXFOdTlyRVIyOW1H?oc=5",
-        "domain": "www.latintimes.com",
-        "publisher": "Latin Times",
-        "publisher_url": "https://www.latintimes.com",
-        "language": "",
-        "seendate": "20261127T120741Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "The U.S. Government’s Deal to Buy Lukoil’s Assets, Explained",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYU9nYU02ZU5kYzJHeDR3RkI3ejdRdkxlUHNMdUN3cjg2RXphUnVsclhRd0NxZW1uNGFVOG0wRTZIVmxnMXhzNVo2aUthWUpydVRZVHhsSDFJRk5tNWRCbUI4QXAtWjkwOHI5LVEwZkF3aHBnSmwyYVo0UVdDN3Brb2Z4U2g?oc=5",
         "domain": "www.csis.org",
@@ -276,16 +276,6 @@
         "publisher_url": "https://www.csis.org",
         "language": "",
         "seendate": "20261125T170054Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "OFAC Iran-sanctioned tanker crosses US blockade",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcno3NGFjNkRGSW1tRWpkVTFVN1c2bzBmR3o5ZktZMVF1RzdMOXhzTEFBVWJYQ0dVQkU3aDJzMTlzZnBNRVhqbG1sZTVPSFM0bFl6TTFfcFYzT2pFNGZjSmRLLUwwY0tYME5kUUtidkk3YmlPSkVQTzJKdER1dU9mSS1wbDRiQnM4UDJ2ZDBzOE9WZjQ?oc=5",
-        "domain": "www.seatrade-maritime.com",
-        "publisher": "Seatrade Maritime News",
-        "publisher_url": "https://www.seatrade-maritime.com",
-        "language": "",
-        "seendate": "20261127T095936Z",
         "source": "GoogleNews"
       },
       {
@@ -299,6 +289,16 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Ukraine has imposed new sanctions against Russian manufacturers of drones and robotic systems",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNDlJQ0VkaTBDakpPUGZBX1pOMGQySDUxTXFrMDBjZjdIcFMzbjZfbkltbVM2d2lqSTc0M3FyVEk1cXcxSkJJdXpXSUc1LWxBV21ZWWlKTV9tcHRtMHZ6WmM3OUZKTG9iMFY1WXRLVU8zanFlN2tEQS16YnYwRkhBOEJoRnFTaDlaajF0M3QySGphSjhvT29GeXplMzlWMUdYTmZsVmNNU0ZNY3l3ZWNMZnEybXQyYlnSAbYBQVVfeXFMT1VNNUJnTU02VlRzVVdmNUJSNktqOVNuYnhKRnNGU2pwem9iWFZIc1JCQXdERGtabDlsemtlRkdROWNxNzhMS3lFbGNicVlOTk93UnVRMi1EX2lySlY5ZkFadEtRc3dSc01UWUVLT1ROZXBnTDRCM1QwU2ZSUllhWG9paVhhcVdReHNvM0JPU3BvRUxIb05fcWdCbUFrc28ya3F3aEZBbkVfNi0wZlVMUUx4QVlsT2c?oc=5",
+        "domain": "unn.ua",
+        "publisher": "Українські Національні Новини (УНН)",
+        "publisher_url": "https://unn.ua",
+        "language": "",
+        "seendate": "20261128T152227Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Trump Administration Imposes Sanctions on Megaspeed, Singaporean Firm at Center of Nvidia Scandal",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNXE4aUdTVGFvS0Nqd0tXS2E2Y2IyU0dQSEhGRVM2WlVwdXRRczRRUlNuZ09QWjY0OUJrLVZYeEdTaE9hTW83VG9mMV9aVFNVZWQzT3QwMXZaNGd0WmV5LXE2QURZQ1lUSlI5VWdSLWlOYkp0OFZZVFlvMDVYbmhERk91cUZkcGd1dm1UTkMtTEJvU2pmRHk4WW95RUc0SmNQdllqbw?oc=5",
         "domain": "www.nytimes.com",
@@ -306,36 +306,6 @@
         "publisher_url": "https://www.nytimes.com",
         "language": "",
         "seendate": "20261123T210702Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "No sanctions and no recrimination: Cricket Australia ball tampering forum to include 2017-18 Ashes series",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZEFFOVBvWF9FQ0szY2g1M3UwaTNva0FfSFdNRUZyQTc5VUVXMXFCX09yRkdkdHFLcG12dVN0S0ptUlBpV1EtUXpNdUNER0FvLWlFTFQtS0dhODJyQmFvYi1MVlFjZnlINm03WnVsdDMxMFBuNFJfVjF5UDA1RGJGdGFkMnZMVVdyUEV5bDJkLXU3NUh1Sk9SZE5xVGNYTVFBU2trdS1odG5DTmJNVzVOM3VFTHA2TGZiN2JkR1ZDZw?oc=5",
-        "domain": "www.theguardian.com",
-        "publisher": "The Guardian",
-        "publisher_url": "https://www.theguardian.com",
-        "language": "",
-        "seendate": "20261127T175200Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Costa Rica denies entry to UN Palestinian territories rapporteur Albanese",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXRtMlhBcE1DRG5OSVFiSXhsV2hYQ19renNXVnQ0M3J1ZU5EbUNoREdVRXFENWQwLUFlUTNUSktNNDY4c0lFd3dXTmNPdFpOTDViQjhKdUgteS1ua3FzRHpoQXNrVUt1aDY2d0RXZkl4dFJrbEFBeVg3N1ZhbkdwYlJrUDdUUWExVVl4ZFY0RFlOT09hakJYNzBtQTVyck1JUXUzWUJNQ0_SAa4BQVVfeXFMTkNlajI4bEhnY0dxbHdBbndzd1d4NURoT2dIanJiOVZzamFwVFExRUhmZ0Z1WWY2d3pYWEhMYVlKeTdqdjlJYmgxYVZ6eFV4UG9WcjBuT3g5VHoySzl3Yk45NnhwUzAzUjl5NmpMNUdWcVhkZ2oyRE5yWS1FZ0xxaTI4ai16SWp1ZUQ2Q0lWQ1ZIQlVIVFFoMEpweDVVNDhsOVhsbFpsTUNBUkJKWldn?oc=5",
-        "domain": "www.aljazeera.com",
-        "publisher": "Al Jazeera",
-        "publisher_url": "https://www.aljazeera.com",
-        "language": "",
-        "seendate": "20261127T162339Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US escalates sanctions on Iran, targets ‘shadow banking’ networks",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc3lGVWNUci1oN2FycENOck0ycGdzSERqSkJxdFYxRXFTVWxVRzkwNDlrc0ZOX28zODlIbjNmZnRkazFIR3JPNUlZNkFjR093UXZSX0VRdVlWZDZXWVBkbjN3TDFoemxGalQzV0NWazFnRGc2SjI4dTltMThaZG5GT213Vm93RlFvRnBqVGpMSGJRRWhuUHkta1pYeXp1RFJTOXRQX2hoY9IBrAFBVV95cUxPMklWbllGblFTbkk4b2FLY1lRRTl5U2p6cmFNVnFob2c4MWpBd1hvdHRndlFDVkRFZVkyTGVHOFR2QnRpaHk5REFsX2hLZVV5MXgtRFBjNWNUWEZGXzR5c3EyajlmaHNEQkliM2k2Sk5qR21WYWExMlFZWlhlSkZqM2hXSW9lekV6Wm9zQjRsOXZWa05McXRINEtLMzluVTRYRENlMUNYWGdWLUJs?oc=5",
-        "domain": "www.aljazeera.com",
-        "publisher": "Al Jazeera",
-        "publisher_url": "https://www.aljazeera.com",
-        "language": "",
-        "seendate": "20261123T213729Z",
         "source": "GoogleNews"
       },
       {
@@ -349,23 +319,53 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Bans and fines: sanctions hit Al Ahly, Zamalek and Pyramids",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcDBCQWRwY1psdUFfUjVwcGNmeWtabWdfc3FPcURaZ2xnSC0xSkRhM1l3Z3ROcFp6Sm0zamhfakdraWVGblZ1Ul9ac2pUbHpmdU1pU3o5SE1oZU0tUDZnMUphZ2dBanFJdUxOUWZiYU5rVHk2OUY5MlRQU0FqcXVPNGN6NmNURkJXLVpwOEdhSHA2Q1RNZ0VqXzZHT3g4MEtiWDF3WXBTTjR1UQ?oc=5",
-        "domain": "www.goal.com",
-        "publisher": "Goal.com",
-        "publisher_url": "https://www.goal.com",
+        "title": "Life on the blacklist: 'When sanctions hit, I realized we must be doing something right'",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQzVTdGZOTFVmcVlkYWR0VEFGdERfRXdtci0wRWNsU2N6MGpXTTh3YmVyY1puVDBxWUZpd1pDdUZxajE4ZWVWdXF0THJLb3k5SHlJNmx4X2l3VFBjUVRzakFfVE1GMFktcWJDdDBFdUVDN1FnbjlfTEJlTDd1T0duQ0FoVDRXcXB1MWVzUDl3bzczUS1jRUNNV1dWVFN4a3JrTEVLNHMtNmNSdGdMY0FURHBvdkYzaDZiZHN4bDZQdVdNQQ?oc=5",
+        "domain": "www.israelhayom.com",
+        "publisher": "Israel Hayom",
+        "publisher_url": "https://www.israelhayom.com",
         "language": "",
-        "seendate": "20261127T224324Z",
+        "seendate": "20261127T211954Z",
         "source": "GoogleNews"
       },
       {
-        "title": "EU plans sports ban in sweeping new Russia sanctions proposal",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRFBWaUtNV2pMbGVsbFJlZkF3RU9mczNYSUF2Q1Q0N2JqV2ljOGtxaEVPcDVHeXZUVklUTHAwNXVTQjJjQTZKVlF3eXBaTWZnaVR2M0ZmdWdmRDVmMndYc2lQQjQyNWdIWjBkekR6d3ZSaE9ld0dINmhUX2JGaUJjejNCN2FxanBJbzdDeUlZV1piLWlVd2VzaDVSdHZnOEUtQW0xUFN30gGrAUFVX3lxTE10OG84bk5ZSWoyLUMwemdRWDRCVjUxOXIzeW9YaVdpbGpFWkNxLW9LYnJ4ZjhFRTlNZEtEWHVPVnRDbUw2TTVUVUpET19udXJBX0hrYmtGZEJUbG9UeEZZdmZZVXNLVnM2QjlsSUNWYTVvT1ZWcnlFZFdGTjM2RmxWZWl4cVhzZVkycWx2dzJYMHRPTzNTSTVpcDM5ZGlZWS1lYVhLUDEySXUwMA?oc=5",
+        "title": "US escalates sanctions on Iran, targets ‘shadow banking’ networks",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc3lGVWNUci1oN2FycENOck0ycGdzSERqSkJxdFYxRXFTVWxVRzkwNDlrc0ZOX28zODlIbjNmZnRkazFIR3JPNUlZNkFjR093UXZSX0VRdVlWZDZXWVBkbjN3TDFoemxGalQzV0NWazFnRGc2SjI4dTltMThaZG5GT213Vm93RlFvRnBqVGpMSGJRRWhuUHkta1pYeXp1RFJTOXRQX2hoY9IBrAFBVV95cUxPMklWbllGblFTbkk4b2FLY1lRRTl5U2p6cmFNVnFob2c4MWpBd1hvdHRndlFDVkRFZVkyTGVHOFR2QnRpaHk5REFsX2hLZVV5MXgtRFBjNWNUWEZGXzR5c3EyajlmaHNEQkliM2k2Sk5qR21WYWExMlFZWlhlSkZqM2hXSW9lekV6Wm9zQjRsOXZWa05McXRINEtLMzluVTRYRENlMUNYWGdWLUJs?oc=5",
         "domain": "www.aljazeera.com",
         "publisher": "Al Jazeera",
         "publisher_url": "https://www.aljazeera.com",
         "language": "",
-        "seendate": "20261123T233134Z",
+        "seendate": "20261123T213729Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU proposes sweeping new Russia sanctions targeting banks, crypto and sports events",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObllxQlM5RHVhX2JKUXVMZ1htRnlTWk1rZ01EeWtVaVpoal9HSlJGN2w5QXBLX3ctS1ZDOUJraHI5ODFiR0ZmWF9aTU9YdmstOHdyX0FSODVNRkhGdEo4RmJvNFVDNWk5bmtScXVmLTFzUG92U2tFU0NHZjk1dXhPNURjcEYwZWF5MTRLc2tIQV9fckJBZFBodkllOFo0NFQ5SXRxX2RubVl3SGNLZXU3S0Y2MnNra00?oc=5",
+        "domain": "www.whec.com",
+        "publisher": "WHEC.com",
+        "publisher_url": "https://www.whec.com",
+        "language": "",
+        "seendate": "20261127T202802Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Experts urge European governments to shield ICC from US sanctions",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNENJbGQ0YXBFY3Fsb2lXTl9XVGdTU0s5TWxNQTVfSEpBWnJZRW1VaVY1WGhybFFBNEs1OC1OZzlLWFFleUcyMUM1WEROaTE4blNoWkpzU0dfbmpmcGRWSGdvUDh1TERnMG0yTVF6aTZ5b2tfOERlRGZQck5ET3ctZ0NYR3NCRnc2LU1kUW1aVVFTMzVRaXdOaUxNZm0zY0xwaE9RZ0ZFUlc?oc=5",
+        "domain": "www.aa.com.tr",
+        "publisher": "Anadolu Ajansı",
+        "publisher_url": "https://www.aa.com.tr",
+        "language": "",
+        "seendate": "20261127T183346Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "OFAC Iran-sanctioned tanker crosses US blockade",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcno3NGFjNkRGSW1tRWpkVTFVN1c2bzBmR3o5ZktZMVF1RzdMOXhzTEFBVWJYQ0dVQkU3aDJzMTlzZnBNRVhqbG1sZTVPSFM0bFl6TTFfcFYzT2pFNGZjSmRLLUwwY0tYME5kUUtidkk3YmlPSkVQTzJKdER1dU9mSS1wbDRiQnM4UDJ2ZDBzOE9WZjQ?oc=5",
+        "domain": "www.seatrade-maritime.com",
+        "publisher": "Seatrade Maritime News",
+        "publisher_url": "https://www.seatrade-maritime.com",
+        "language": "",
+        "seendate": "20261127T095936Z",
         "source": "GoogleNews"
       },
       {
@@ -379,6 +379,16 @@
         "source": "GoogleNews"
       },
       {
+        "title": "When Sanctions Evasion Becomes An AML Problem: Lessons From The A7 Network",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRTR6eC1waVRIMF94Q2Rpa18zTXpZNjJxMEpUa3dnQnhKQTZMZ2RPLTRiamVQSE5WUXhtVnpDSVRNZkRfdEJUX1JmMlh6ZHZVNU1TMnZPT0ZPbGhMZkdROUFDRzhLTERocGNTajBOMmJQeGhHbTBxbFZ0MldIaTVuRUxZemVfUGY3TXFHLTh2R1pOekVwVGp4X0JxZFZvT2tjRUo2RTZWSHlxTnVkV1dQRFdVeVI3UVc5RnNoYjJIYXhuTC1Xc0tIS0hUcUQzSEJCdGNoRXMza0psai1zai1FcWkteE8?oc=5",
+        "domain": "www.legal500.com",
+        "publisher": "Legal 500",
+        "publisher_url": "https://www.legal500.com",
+        "language": "",
+        "seendate": "20261127T234825Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "‘Symbolic’: Why did UK sanction Yemen’s Houthis amid attacks on Saudi?",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMGFNV09TZ3MzTkR6VjMwbFFjN05mRlpYNG9kX3Y0RUt2RTRRYkxZU3I2S05pQ3FwWHZ1WHlZZlVrb2lScHdoQzNQTURyQ0pNT2xtUUIzNDViOFdFbGZPX1RZa3pYS2k4QXoxUk03Q0U2T1hGVEd5Nm54NnZrR3lWc0ZTbDN0QlZVR29VZ2doZjNqZlJ6SHdMVGNCQUFLaElCZERjNEJ4ZzdXRTjSAbABQVVfeXFMTmNOM0tubjJXdkpRZ1hvSEp0aHhQcm1pcklJQ3c1ZXh6Ml9ua21FMGtFd0RJb21SUm5tN3dmdHJLeHZvZUFQcWY5c0s3QVZpT2tkdGs5SmpoS056ckI3MzBfRlpqb3VDTXgzeVBINFJCWFJrejB3RURSYjZYMTBWdWxMQmtnb3dESzlLVXQ3YUwyM2EycVFmQVJCSl90eGhGdllyZ3hNU0RmZTAwVDJELVI?oc=5",
         "domain": "www.aljazeera.com",
@@ -386,16 +396,6 @@
         "publisher_url": "https://www.aljazeera.com",
         "language": "",
         "seendate": "20261126T121340Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Australia sanctions two men over Iran-directed arson attacks on Melbourne synagogue, Sydney eatery",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EVFhrX3BRQzlsWjl0cHY1UzROaldHZDZLLWx0N0laRmR1ZmFFbGNudlg5X0JnZzdTZmNpMS16SERUbnc1YU5xWExJVnlEX1BUcHRROTh4TWI?oc=5",
-        "domain": "www.jpost.com",
-        "publisher": "The Jerusalem Post",
-        "publisher_url": "https://www.jpost.com",
-        "language": "",
-        "seendate": "20261127T082103Z",
         "source": "GoogleNews"
       },
       {
@@ -409,13 +409,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Iran’s ‘self-sanctions’ compound pressure from US blockade, critics say",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ObDlsWkZ4V2daSklXMHozRzBsMEZVaU5UMWJHVURqWDdqTzRGTkRzc2dXU1pNallnbXBmZ2UxQktlWUpIRjFiRU5RNDNXSzE2OWc?oc=5",
-        "domain": "www.iranintl.com",
-        "publisher": "Iran International",
-        "publisher_url": "https://www.iranintl.com",
+        "title": "Burbank Sanctions 30 Advertising Kiosks",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSDB2TGphbnlrQlA2SXpIZE56RmpPZC0tdWRIbUdRbHBlYW84LWMyblVOMkdWVXFoNVR1VGpHRFRGZ0g3SHU4YUhFSEs0WjdMNHFsR3RWWHNvWTQ3dUF0YWhjeGVWTlFGZDVQSldib1A5WENfVEZRcDduV3c2YkdldEZJS1BSaHJyNE1GdVoxRGV3NWxCaXotTk1IaG04SWZSbGhxYWQzQ1BVM21CUm1FMWV6S3lIUUg4eFBmU2QyZHlSV3U3djFwLWtHaUhWZw?oc=5",
+        "domain": "outlooknewspapers.com",
+        "publisher": "Outlook Newspapers",
+        "publisher_url": "https://outlooknewspapers.com",
         "language": "",
-        "seendate": "20261126T202400Z",
+        "seendate": "20261127T143000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "The United States Sanctions The International Criminal Court",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzFJRFlDR2xJRkd0SE55SENibVd6SWhmVjY3UVNFNGR0cTBDLUt2YXR1NmVRMGF5WDBkMXh0VFlPU2RPbDEzcWZ6Z0I1YmlYUmlXVUVGT0ZwWGlnakhBVzlxa2JScDlubm03c3VFSXZheEtLT282cUJ5SVJEaGc1Z3BVMUQzMjQ?oc=5",
+        "domain": "theowp.org",
+        "publisher": "The Organization for World Peace",
+        "publisher_url": "https://theowp.org",
+        "language": "",
+        "seendate": "20261127T183035Z",
         "source": "GoogleNews"
       },
       {
@@ -429,13 +439,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "ECB eyes tokenized collateral amid stricter Russia sanctions",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNEdNckFkNHFOTk1IWk1KRElHQ09mdlhlZ0p3NERiLS1sRHphRTRJMkROQWxtU2RGMlVoTTF1YXl4ZE1qN25Hb2NHeDFSaWZvVllRSjE3dm0waUVSZ1MyM1dUR0dSdEd6YjBYNjJOZ1hjUFE1SUFSc1Q5SVd5dldlYWFuV3JUbTJLbWc?oc=5",
-        "domain": "coingeek.com",
-        "publisher": "CoinGeek",
-        "publisher_url": "https://coingeek.com",
+        "title": "Iran’s ‘self-sanctions’ compound pressure from US blockade, critics say",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ObDlsWkZ4V2daSklXMHozRzBsMEZVaU5UMWJHVURqWDdqTzRGTkRzc2dXU1pNallnbXBmZ2UxQktlWUpIRjFiRU5RNDNXSzE2OWc?oc=5",
+        "domain": "www.iranintl.com",
+        "publisher": "Iran International",
+        "publisher_url": "https://www.iranintl.com",
         "language": "",
-        "seendate": "20261127T120000Z",
+        "seendate": "20261126T202400Z",
         "source": "GoogleNews"
       },
       {
@@ -449,13 +459,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Trade, gold and culture: Russian envoy pushes for closer ties with Hong Kong",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTXZ1OE9jcElUaGtXWkx0SFYwemhQZnJhb1lpZE1ZS0taenEyVU1QMHZpYnlTQUN4T2VMRm5QNzlmTmNPeVpEdDIzc2Z5RC1rNTlwQUVMYWtoM29vT29peExqWHo0LVRpVXhlRW1Qbkw5cHJ3WDM0S3hMMDgxVHhQTElmNTJxeTFwQ3Z5d3JWTW5JV3N1Yk5JMzRvRXpnSW1tYzl5VDU2SU9BYUJfc0JYZEpDOHJCZFBLZy1SV3drQ3A3aTZ1T2pSNXU4TWsyci1m0gHQAUFVX3lxTE13eWtUWW1DWmFfUnNGamhwWW1fUWJKUklwYTZXNGw4M3FlSnkwcmQzbUY0RnMyUnlBNFVzVkJ2aUxHMjN0Y1Zpdy1qMVN6X2tkX0hwQkJ2bDFsbnBjTEVrdV9lejlpZ2xDSXZxMXZ0MnZPOHpoM0F3Nm9UVDdCekloeFJyUk5PMFFSUjBCVUFVNWhKNUljRmlMelU5em84TGRrTXZZQVdadGEyNHhvTHh4VmdyLXJZOE9BTjNBbFdUVzd6VXZEMTNTRUpka1BzQ0M?oc=5",
-        "domain": "www.scmp.com",
-        "publisher": "South China Morning Post",
-        "publisher_url": "https://www.scmp.com",
+        "title": "U.S. Jury Convicts Huawei on Counts Including Iran Sanctions Violations and Conspiring to Steal Trade Secrets",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa3dvWkllX1hmWVMtM3ZnUF91TWJkMkNXUTJUdVFWQ3RvSkxKSk0xNWZWT3o1b2VKSkw4Y3E2VWFFMTVfS2xlSV9HU2twa0dBMlMtVnpXOGZxVzZrYlQybThib3Nhc1V2MzdNeXpOMW1OR3RTWHJMQ3FvUGxWZXFOdTlyRVIyOW1H?oc=5",
+        "domain": "www.latintimes.com",
+        "publisher": "Latin Times",
+        "publisher_url": "https://www.latintimes.com",
         "language": "",
-        "seendate": "20261128T010011Z",
+        "seendate": "20261127T120741Z",
         "source": "GoogleNews"
       },
       {
@@ -479,58 +489,58 @@
         "source": "GoogleNews"
       },
       {
-        "title": "BCSC sanctions pump-and-dump players",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWjZueC13NGQzX2U5MjgtZ2pMd2JEaWtMeFhIaU9UNGhOZUtYVHZmdHVnZXlYZWxENW84ZUVib0tBVVdqZk02V3pMNW9mX2RNNEwtclZSM2FFRWdNSGU3aERqUlZRejhGZC01UFdwMlotLTdiMlRqemdTdlhIczMweElLTmNZNDFGZGVYaFprWTZIMjg?oc=5",
-        "domain": "www.investmentexecutive.com",
-        "publisher": "Investment Executive",
-        "publisher_url": "https://www.investmentexecutive.com",
+        "title": "Guilty: Huawei faces steep penalties for stealing T-Mobile, Cisco trade secrets",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQUhsQW44MDBZYV9uLUN1ZkJRNHdXQ2xZcjg2ZjhIYXpZWXk5bkNFbG5LM0lJTmRmUHBhRDdoY3lLQXBXZTJ4X2kzcWlMd2pUdlVhQll1MTNUVlNaQ2Zhdmp0WVJPb2tWaEIxTlB0ZVNXbjdURDFoekNRZ2hPVjllOGxUQm5yelduY3JhYVg5YUNGaUJNb1BFWjgyaXZEaDkyb3VZMGtMTmpJWUNUM0VLM0tVVU4xMDBY?oc=5",
+        "domain": "arstechnica.com",
+        "publisher": "Ars Technica",
+        "publisher_url": "https://arstechnica.com",
         "language": "",
-        "seendate": "20261127T201511Z",
+        "seendate": "20261125T163345Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Marseille risk UEFA sanctions after Europa League tie violence",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOekZsSGIySGo0ZUw1TUJVNTFzRnpqYlFhdWxfbDdYWW81Q3VtV3M3UGxFbU5waUlINDVGQlcwMVdPZlR6Nm5UVDd6bFROR2xHeEhBNFhwdzBueXBZYWhlM3plQzhMYms0d2dpS2w2SFRBY2MzbXlqM1hoS0NUaWR4YXpfYkVjbzMzYzFvSVJaeTVyQWQ4ODVUU1pubDZpSzRn?oc=5",
-        "domain": "egyptian-gazette.com",
-        "publisher": "Egyptian Gazette",
-        "publisher_url": "https://egyptian-gazette.com",
+        "title": "Huawei Advances AI Semiconductor Trio Amid U.S. Sanctions",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGw2ZEdLeHQzUzZiUnlXc1FWX19yS1ktNVR6bWRtcE1HUW5YVGdBNUh1RmpzNzd0T2RsakVBMXNUNlBoOE1pOFY3SW5vWFNsZ1pITUFtZ05ucldNRFY5TlJrTmxrQTFZVnh4c0VibnBVMVZOVTdMa1FYWmY5QWVqT3NBREYtTzlr?oc=5",
+        "domain": "www.chosun.com",
+        "publisher": "조선일보",
+        "publisher_url": "https://www.chosun.com",
         "language": "",
-        "seendate": "20261127T140407Z",
+        "seendate": "20261127T204941Z",
         "source": "GoogleNews"
       },
       {
-        "title": "LA’s city attorney used tax dollars to pay her court penalty. A complaint claims that’s illegal",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MdVNCTmNYTnppUlYwVFQ1anFja0hYSHdXN3lqSVNpSTZybzNKWFg1SXl3bXNKQVdpZzNjXzNpalVIRUhUVjRBWVYwdkFTdGUxY3BVUndSZEY4OU5oNGhNR1RpTVVab042Y1gxZXpSR0s?oc=5",
-        "domain": "laist.com",
-        "publisher": "LAist",
-        "publisher_url": "https://laist.com",
+        "title": "War, Sanctions Leave 53,000 Iranian Applicants Out of This Year's Hajj",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSVZISVo1TTBVUnRkMm4zczU5VVJPSVNYME9rdWRlTTQxdkRCTGdCNHUweVUzT29VbndURk9rNmhkbGVrR0o5a1BPbzVJYnFDWnhSdGZBU1RTWkFVamFvWTM3c1lLVF9jbUxIWDZTM1NMUGcwZzVwdzNDeC1JNmdMaXl1bVROYjA0ZnhYOWpfOW9BNzZjbHhXaW9BREx1cHUya2NfREtvSQ?oc=5",
+        "domain": "iranwire.com",
+        "publisher": "IranWire",
+        "publisher_url": "https://iranwire.com",
         "language": "",
-        "seendate": "20261127T130000Z",
+        "seendate": "20261127T160729Z",
         "source": "GoogleNews"
       },
       {
-        "title": "U.S. jury convicts Huawei of fraud, Iran sanctions violations",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZV9tZUx0bDdvbVFBWEo5LWk2RWdPUGU2aGhDWGhQLV9kNUh2U2pqNzluQjRkM0ZRRVpyWkhJWmFkZlluc3lYd2xvMTg5WUNSdGYxRmhfakVkTzhFZmFxVHF2V3ZxNFlVOFNVc2ZTSnRUTG42SjZjSGhwdWViX3Y3dktXLW7SAYoBQVVfeXFMTTJiX3hFaGZpdklHSVhEc1pROUJlTmdLcDhVelQ3SzdPVDY3VHIxMV9tQzNYSE5yQ3lubXBXckVIeW1qSE9FSk1iTXNJSDFsWS1ZMlAySFIxQmEwc2dlQ1RNRUZuSWpTNm5EQnpld01valZQLU4zbHgzUEVRTEJUYzNrTS1XT0FrNzRB?oc=5",
-        "domain": "www.upi.com",
-        "publisher": "upi",
-        "publisher_url": "https://www.upi.com",
+        "title": "Ukraine has imposed sanctions on manufacturers of Russian drones",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ1dTVWZoMnFqX2lITmxyUFBCcFM5eVJONTJ5dHROMERyN2FUUHhxaHVERUpRMDloMjFvOXRWRlFfcFVDWERKaFRvLTZWOWFLejZCVUZFOVl5bGo5TXlwNHJZUUQ1X1doMURZN0Q2TG9Nc1NydmdOYjRHdmJrSC11RUlEcmo2TVRvdmZkdDJENA?oc=5",
+        "domain": "ua.news",
+        "publisher": "UA.NEWS",
+        "publisher_url": "https://ua.news",
         "language": "",
-        "seendate": "20261125T070725Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US tries to restrict Chinese offshore computing capacity",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbDItUGs1MHYxMjl6MUNVVEdqRWNEUlBZbW5GdDRaU2tUWHlITUhVeVdDTTF6RXYwYnJFU2JvcmNuOVZJc0swZ1NLcXJicjJaRUFfbkdYVC1aT0Y4Z0Y2RkpfcUhPSmQ2LVkxME0za2hqWmxyUmVVRjhVUHZVSHpzajhhMXRwcWc5UWFKNWxCYnUzVnRCdU54QTBfaGZNM0Fh0gGgAUFVX3lxTFBOZEczY1BEcktVRHU3bHVtYXFQeGlhTGVsSV94TERod3FFamRrU0V5WmRRQ0lXNjZjSUlEWGFNaXVSeUdxLUk0a3o1TXJ0NW94bmlmZUNDQ2dsU0p6Nzd2QjZQUUlJYnVKVHVmNXA5T1MxYXNROEEyU0RzVnlIT3RmeEdENGtEWVBkeHQ5X3lJS21JTlhkZHlBQURNUjJCMFU?oc=5",
-        "domain": "www.dw.com",
-        "publisher": "DW.com",
-        "publisher_url": "https://www.dw.com",
-        "language": "",
-        "seendate": "20261126T210557Z",
+        "seendate": "20261128T152645Z",
         "source": "GoogleNews"
       }
     ]
   },
   "events": [
+    {
+      "title": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+      "domain": "www.reuters.com",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "language": "",
+      "seendate": "20261128T170343Z",
+      "source": "GoogleNews"
+    },
     {
       "title": "A Guide to Trump’s Second-Term Sanctions",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVVN0LXVRSlBzd1RLaHY4MzFCYmc4ZXA3R09rdWhaVy1wVy1seS1UVDhxd1RLWnkxYmJPT2JPV2h4RkhJSVB6R19oQW9GeUtfRU5KR3Z4d2MwVE9JQjRlMWlKdTRfRnU5MzMzaTFPb1llbHBuZ3ppalJjOUtjRzA5Q085NUtfM0cyLThrTVBnSURDMmZ4NEc1Yg?oc=5",
@@ -542,43 +552,63 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Europe more likely to impose sanctions than US, says study",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT0daNGhuZ1A0VDFCc0lFeTRidTBpcVE1ejBlSkNsbTFqckRBZDMzLVlIVWJkTTBoMFFvbDdGbUhrOENvUUtYZGthX1k5cGYzYTlodW1kcll3bWtaUm5ZVG5YQUE4SjAwcmtva2xXLU1HYmtlMzNSMmVCaGc4UWswa3R3MTR1dDFuYWZsa01fdFY3Ym1uY0tmMDdsemR3VF93?oc=5",
-      "domain": "www.complianceweek.com",
-      "publisher": "Compliance Week",
-      "publisher_url": "https://www.complianceweek.com",
+      "title": "Australia sanctions alleged IRGC proxies over Melbourne synagogue, Sydney arson",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EVFhrX3BRQzlsWjl0cHY1UzROaldHZDZLLWx0N0laRmR1ZmFFbGNudlg5X0JnZzdTZmNpMS16SERUbnc1YU5xWExJVnlEX1BUcHRROTh4TWI?oc=5",
+      "domain": "www.jpost.com",
+      "publisher": "The Jerusalem Post",
+      "publisher_url": "https://www.jpost.com",
       "language": "",
-      "seendate": "20261128T004821Z",
+      "seendate": "20261128T171554Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Can EU sanctions tie lawyers’ hands? Court adviser backs ban on legal advice to Russians",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdTV5dXhtTTBNOGVkaEVPNm1MRmxDQmNVbl9aLUE0NmpDY3ozd1hOd0lLejJMTFQ4Y2FnQ1B1RURHdVVHNUJQbjJBRUxFOTJrbzRfUkhUbWQ2OWcwQUFIS3d5LTBVMHl1LVV2eTlLN0VRX0FLd2laRmNHRWttM0VndThGcnVRdkEwaGNWem83bjlRc3hST3VQWll2NTAxYk1wV3RNcE9OYVY?oc=5",
-      "domain": "euperspectives.eu",
-      "publisher": "EU Perspectives",
-      "publisher_url": "https://euperspectives.eu",
+      "title": "Turkish aviation firm to shut down over US sanctions for Iran ties",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zakRSbjJoS001X1VjbGJMSEoydVlSaTduVU1jelJoQWc3Q1FRejdSQWNUc2YtODFEbXowNWlQcTBtMUp1REZEMmUwVFZFbnRYYmc?oc=5",
+      "domain": "www.iranintl.com",
+      "publisher": "Iran International",
+      "publisher_url": "https://www.iranintl.com",
       "language": "",
-      "seendate": "20261128T041533Z",
+      "seendate": "20261128T134459Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Experts urge European governments to shield ICC from US sanctions",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNENJbGQ0YXBFY3Fsb2lXTl9XVGdTU0s5TWxNQTVfSEpBWnJZRW1VaVY1WGhybFFBNEs1OC1OZzlLWFFleUcyMUM1WEROaTE4blNoWkpzU0dfbmpmcGRWSGdvUDh1TERnMG0yTVF6aTZ5b2tfOERlRGZQck5ET3ctZ0NYR3NCRnc2LU1kUW1aVVFTMzVRaXdOaUxNZm0zY0xwaE9RZ0ZFUlc?oc=5",
-      "domain": "www.aa.com.tr",
-      "publisher": "Anadolu Ajansı",
-      "publisher_url": "https://www.aa.com.tr",
+      "title": "Oil Prices Rise After Washington Tightens Sanctions on Iran: 7 outlets compared",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSnZ0NkZ6S0ZkTG5JQnBDdDkxWHYtMVFjbXlJM2p4WF9tM3piQVJRcUdLRWVHejN4NVpVSU0tbWlpRnV2YzdSdlR3RjBwdW9yNVJwTHllS21oX3Z6cnBOaVZROTY0TlZaZEZ4VDFGanVIOEIxek5EcURLRjM4d3k2ck81bFhjZGFQMXl5NXRGRkZJdGZnOHNxTWROSFhrODVqenNhZ0ZsbmFNb1lWSmhUSmpVMkF3c0FiVU40MEEtU0llT3JsVVZKRDIwLXJNQQ?oc=5",
+      "domain": "newscord.org",
+      "publisher": "NewsCord",
+      "publisher_url": "https://newscord.org",
       "language": "",
-      "seendate": "20261127T183346Z",
+      "seendate": "20261128T173831Z",
       "source": "GoogleNews"
     },
     {
-      "title": "EU proposes sweeping new Russia sanctions targeting banks, crypto and sports events",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObllxQlM5RHVhX2JKUXVMZ1htRnlTWk1rZ01EeWtVaVpoal9HSlJGN2w5QXBLX3ctS1ZDOUJraHI5ODFiR0ZmWF9aTU9YdmstOHdyX0FSODVNRkhGdEo4RmJvNFVDNWk5bmtScXVmLTFzUG92U2tFU0NHZjk1dXhPNURjcEYwZWF5MTRLc2tIQV9fckJBZFBodkllOFo0NFQ5SXRxX2RubVl3SGNLZXU3S0Y2MnNra00?oc=5",
-      "domain": "www.whec.com",
-      "publisher": "WHEC.com",
-      "publisher_url": "https://www.whec.com",
+      "title": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOODdvLWJOV01leFQzQTRIN0VuWV9hNXRzbjJWc2dWWV9JNDY3M1N0aXJkLVJVLTJJYzJjd2RmYzR1aTkxTzllQ2pfbUFRSGQ4dWxaLTNocVNaQkFwZ0ZOVlZEblhvSkFPZTJ5NTNiLWUzZnNNajQzM0k3TnZWdjBydnJWRFdyQnFUYVozSV90WGFydTRna3hSbElHWXN3aU12QjZ5LTFZSFgzMFFxX0FEeW1TSlNUWkttRWJoTkFmSnRZZw?oc=5",
+      "domain": "www.investing.com",
+      "publisher": "Investing.com",
+      "publisher_url": "https://www.investing.com",
       "language": "",
-      "seendate": "20261127T202802Z",
+      "seendate": "20261128T184849Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Australia sanctions Iranian agents suspected of directing antisemitic attacks",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNcDVjU2ZBNXF3Q3BJbDYzcDZ4OEF5Vk5SdWRORHVDQmxRdkpJQlV0NU9ULXJ4c0VnZ0ZmTW8yV2JpTWVlOE80b2gxeEJFdU1HSHVqUUhtTGRWVkc0UlZCWE8ta1d6RGgydTQ3ajJndjhSdTFXaHRVUktfMEhmdFR6UEl2eWFDckYzcXlGUnlxSmY0R3BzMHJvUUV3NGFOR2Z3b2hBdkZLVW9kNXFIQjQ2dWFiYUQwaEVfVzB1ckttLUNXdjFfb1VlajFVdS1CbWZLVTQyYXAxTFJsZmNaT3VVVFVvWGpheGstUG1Za0ZwS2k0U3A4SzlHVTdGbUxSX0JPMTZfR0QxUng1NzlBMXFvM1JzcWpyMVhQM0E?oc=5",
+      "domain": "www.haaretz.com",
+      "publisher": "Haaretz",
+      "publisher_url": "https://www.haaretz.com",
+      "language": "",
+      "seendate": "20261128T065900Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Zelenskyy sanctions Russian drone makers and military industry suppliers",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6TUhpY01tTlZfYzJpX3RzWWdMQnFndzQwSGFLRXlzLWFZcmxGSnQ3cGJvczVsSTB6czNreTNnWUZFSHNsRGROcUNSRVp0SWtIREQyZHd4RHR4Zy1LZWloZEFHaWvSAXBBVV95cUxOTVFNSjk5V2FBX0lpRGZKSzktanIxSWxYcDUxWFBDdVFaVnZwQ2hkR0J2ejFaZXNaTUdjZGpKVHpzVzFUeXdHZVBGRHZZTGNHbXR4Y2RiSndvWmdoTkV1MXg3N0tTeFFlWWZuWlFFSEVR?oc=5",
+      "domain": "www.pravda.com.ua",
+      "publisher": "Українська правда",
+      "publisher_url": "https://www.pravda.com.ua",
+      "language": "",
+      "seendate": "20261128T153400Z",
       "source": "GoogleNews"
     },
     {
@@ -602,33 +632,23 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Bulgaria holding EU's 22nd Russia sanctions package hostage in bid to extract concessions",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRnlCU2lZWjJWYW1mSk91dHFObkFhX1FpekQzVkJHakRhVm5pamlJR2R1WlR0T2FsSEtFZXBNLW1hbWxlYU9SSy1NbG5WWHpESDF6MkhtUUdfdm95bWhNekIxU2hNSGZxSEZzZmRWV1VaZnpUaC0yZUQ3SFQtSnBnUXBiczUyS1Q0OGdZU3hEYlpoaWNhV2wzZWRPbmE1ODZWREhyLVZEUHVYWEx3azRoZm9RLUx0eGN6?oc=5",
-      "domain": "kyivindependent.com",
-      "publisher": "The Kyiv Independent",
-      "publisher_url": "https://kyivindependent.com",
+      "title": "Europe more likely to impose sanctions than US, says study",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT0daNGhuZ1A0VDFCc0lFeTRidTBpcVE1ejBlSkNsbTFqckRBZDMzLVlIVWJkTTBoMFFvbDdGbUhrOENvUUtYZGthX1k5cGYzYTlodW1kcll3bWtaUm5ZVG5YQUE4SjAwcmtva2xXLU1HYmtlMzNSMmVCaGc4UWswa3R3MTR1dDFuYWZsa01fdFY3Ym1uY0tmMDdsemR3VF93?oc=5",
+      "domain": "www.complianceweek.com",
+      "publisher": "Compliance Week",
+      "publisher_url": "https://www.complianceweek.com",
       "language": "",
-      "seendate": "20261127T162840Z",
+      "seendate": "20261128T004821Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Life on the blacklist: 'When sanctions hit, I realized we must be doing something right'",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQzVTdGZOTFVmcVlkYWR0VEFGdERfRXdtci0wRWNsU2N6MGpXTTh3YmVyY1puVDBxWUZpd1pDdUZxajE4ZWVWdXF0THJLb3k5SHlJNmx4X2l3VFBjUVRzakFfVE1GMFktcWJDdDBFdUVDN1FnbjlfTEJlTDd1T0duQ0FoVDRXcXB1MWVzUDl3bzczUS1jRUNNV1dWVFN4a3JrTEVLNHMtNmNSdGdMY0FURHBvdkYzaDZiZHN4bDZQdVdNQQ?oc=5",
-      "domain": "www.israelhayom.com",
-      "publisher": "Israel Hayom",
-      "publisher_url": "https://www.israelhayom.com",
+      "title": "Iran's rial nears 3 million per dollar as U.S. sanctions and naval blockade bite",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UaFJiYnBSMnVaZnR0WTRDUll2eGNHS1hUaE1EYjJFVUdtRnBqQkx4SmllQ0c0Ulp3eEdSNG84U3huMEpUdDZsMjlMTDhCQmxEVHFELTd2T3ZFdnBaRlNMUV9vbktVMG56RTcxai1KTHdwQU03ZUE?oc=5",
+      "domain": "finance.biggo.com",
+      "publisher": "BigGo Finance",
+      "publisher_url": "https://finance.biggo.com",
       "language": "",
-      "seendate": "20261127T211954Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "North Korea expels Swiss diplomat over sanctions weeks after office reopening",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNUNWNUd3TUtJYTY3OEc0TGI5U1NhNDdFREhNdzVxU3pnV2ZoaDgybzlaS0lvbVRXNWVxeG5uZFRRVEswT2s3V25GLWppMEJtLUZvSTJ3UVVVTE8tMUtGVFVSempYNmhyMmdjTXJGb0RGTFdMcVc0ZTJaUkVENC1tWk1Mbl9LYlBGZUYyRUJqejhCRXdyWGdhVVdxNnJjRTA1dlVmdUxHd0JOalNrWXBLQ2hGQktJalJjQmhqMkVBT1ZNWlFqa2xWeHFiMWdaRmZtRV9EYkNibTczZw?oc=5",
-      "domain": "www.reuters.com",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "language": "",
-      "seendate": "20261126T102941Z",
+      "seendate": "20261128T190500Z",
       "source": "GoogleNews"
     },
     {
@@ -642,43 +662,23 @@
       "source": "GoogleNews"
     },
     {
-      "title": "The United States Sanctions The International Criminal Court",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzFJRFlDR2xJRkd0SE55SENibVd6SWhmVjY3UVNFNGR0cTBDLUt2YXR1NmVRMGF5WDBkMXh0VFlPU2RPbDEzcWZ6Z0I1YmlYUmlXVUVGT0ZwWGlnakhBVzlxa2JScDlubm03c3VFSXZheEtLT282cUJ5SVJEaGc1Z3BVMUQzMjQ?oc=5",
-      "domain": "theowp.org",
-      "publisher": "The Organization for World Peace",
-      "publisher_url": "https://theowp.org",
+      "title": "Zelensky imposes sanctions on Russian drone makers and military-industrial suppliers",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWEhUTG5zU1l1Y0N3c0JDLWVDVnp4U0x0T3RPRlBJOHFZMWJwd3d5V1lLOGxCbER3em10ekxQZUZqcmdYQzUwNU90UFNhbVpjTU4xRDZrd2N3MHBQU19TeGdVWU43ZEZXaVBfS3ZZMktabWEtRXNhd200andLeEhKanBWaU9VUFJNTDJJajRR?oc=5",
+      "domain": "mezha.net",
+      "publisher": "Mezha.net",
+      "publisher_url": "https://mezha.net",
       "language": "",
-      "seendate": "20261127T183035Z",
+      "seendate": "20261128T154237Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Over 200 US lawmakers to back sanctions bill over West Bank settler violence, sources say",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtckd2c1p2VTVRTUlYYUgxc2Rvd0V5OE41UnFOcE1HaVk4VEpDa0lBaFV1aURqTHdycmNkX1l4M2dtZzdaZk0tcEduRHUwdVZUU3dnWV9xbXAzNjBzVkp0eDIwcWE?oc=5",
-      "domain": "www.jpost.com",
-      "publisher": "The Jerusalem Post",
-      "publisher_url": "https://www.jpost.com",
+      "title": "Bulgaria holding EU's 22nd Russia sanctions package hostage in bid to extract concessions",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRnlCU2lZWjJWYW1mSk91dHFObkFhX1FpekQzVkJHakRhVm5pamlJR2R1WlR0T2FsSEtFZXBNLW1hbWxlYU9SSy1NbG5WWHpESDF6MkhtUUdfdm95bWhNekIxU2hNSGZxSEZzZmRWV1VaZnpUaC0yZUQ3SFQtSnBnUXBiczUyS1Q0OGdZU3hEYlpoaWNhV2wzZWRPbmE1ODZWREhyLVZEUHVYWEx3azRoZm9RLUx0eGN6?oc=5",
+      "domain": "kyivindependent.com",
+      "publisher": "The Kyiv Independent",
+      "publisher_url": "https://kyivindependent.com",
       "language": "",
-      "seendate": "20261127T200814Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "When Sanctions Evasion Becomes An AML Problem: Lessons From The A7 Network",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRTR6eC1waVRIMF94Q2Rpa18zTXpZNjJxMEpUa3dnQnhKQTZMZ2RPLTRiamVQSE5WUXhtVnpDSVRNZkRfdEJUX1JmMlh6ZHZVNU1TMnZPT0ZPbGhMZkdROUFDRzhLTERocGNTajBOMmJQeGhHbTBxbFZ0MldIaTVuRUxZemVfUGY3TXFHLTh2R1pOekVwVGp4X0JxZFZvT2tjRUo2RTZWSHlxTnVkV1dQRFdVeVI3UVc5RnNoYjJIYXhuTC1Xc0tIS0hUcUQzSEJCdGNoRXMza0psai1zai1FcWkteE8?oc=5",
-      "domain": "www.legal500.com",
-      "publisher": "Legal 500",
-      "publisher_url": "https://www.legal500.com",
-      "language": "",
-      "seendate": "20261127T234825Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Australia Sanctions Alleged Iranian Agents Suspected of Directing Antisemitic Attacks",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQREpVdVNvU0EwbGhYVUdpUVdpUVJZMGpFV1plSW5NczV3anBPdDdyYjkwMUVVbFlBMml1N1FnRTNDSEY5SHBoNmtadjJ3clQtSEwzUHZxS1h6UXpGSWo5dF9OaVY0UTBzci1uWkRTOElYcFA3QlRRNXBWYmhsZldaaEtVZjZxaWlLa01rZWNldDNoQlhZb2xTcWV5ZGQwTXp2dUZvei1mZUF3ZHExQkg2T1lzNVNIWXJqTmxuRFdB?oc=5",
-      "domain": "www.algemeiner.com",
-      "publisher": "Algemeiner.com",
-      "publisher_url": "https://www.algemeiner.com",
-      "language": "",
-      "seendate": "20261127T165400Z",
+      "seendate": "20261127T162840Z",
       "source": "GoogleNews"
     }
   ],
