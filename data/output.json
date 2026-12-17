@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-16T23:56:56.468664+00:00",
+    "generated": "2026-12-17T05:38:26.472031+00:00",
     "mode": "live",
     "sources": [
       "news_articles"
@@ -23,19 +23,19 @@
     },
     {
       "label": "Distinct news domains",
-      "value": "34"
+      "value": "36"
     }
   ],
   "live_data": {
     "news_articles": [
       {
-        "title": "DR Congo conflict: Paul Kagame blasts EU over sanctions on Rwanda minister",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pckZubVVaWDd1dGJ6MlBleWhKMXNaWUlXbjVhSFdMdGV4UXZuZkhzR3pDN2ptVVlRTnA4cUN1czE1WHZrWnN0OGtnUzN2a3RNdzJOcHI4OUFNRUE?oc=5",
-        "domain": "www.bbc.com",
-        "publisher": "BBC",
-        "publisher_url": "https://www.bbc.com",
+        "title": "Hearing on Terrion Arnold’s request for sanctions is set for January 12",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa0FjN2h3Tmg0SjN5R2p6SHIzd1ZSQjQ0ekJ6bG96ZXludjAtb3VGc3g5WXk2Rzl2WVExc1ZOTUhvRFpCQkRUV1Q4MXJpM0p1c1h1MnB6X3MwM2FBV25iZC10RDFMVlNiT1RvM1FlRkxzZVlLYjd5M0xOWm5GRzlUdlh3OFU1QWVfbUxSQndJaUJ2bkNEZ2NyM0N2UlB1YVdqWG1nT2c1dnotSFdpUHZRQlNCOWl5cHVtYTVEQzNqZDc0SEdrM2d3VE53LTI?oc=5",
+        "domain": "www.nbcsports.com",
+        "publisher": "NBC Sports",
+        "publisher_url": "https://www.nbcsports.com",
         "language": "",
-        "seendate": "20261216T073840Z",
+        "seendate": "20261217T044435Z",
         "source": "GoogleNews"
       },
       {
@@ -49,13 +49,33 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Treasury Sanctions Bahamas-Based Cocaine Smuggling Network",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHZsNlZoTkNpSHc3Zm1VbFpXcXZ6V2lFY3ZIMldoWWFqcld1Y1g2RTM1SjA0RFZpMS02blpHTENvRGR0NFRZQzJlQjQwODhXaTNubmx2V0lDZlhpUEpWSGZWM2tlX3VraU5qOUNvemVjejhrOE5sUUtmUTY2STJONkZLbDFGdlZBaHlGNXNfMGg5YmpabmMxcVZNWE5Ddw?oc=5",
+        "domain": "maritime-executive.com",
+        "publisher": "The Maritime Executive",
+        "publisher_url": "https://maritime-executive.com",
+        "language": "",
+        "seendate": "20261217T005800Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Trump administration imposes sanctions on Bahamas drug-trafficking network",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUEt6ZnlqT0tDelozU1dQaFZvLWdhZEVGdE12SHdUQkEwWnotOEV5UGZRUFVwZ242b0dSR3BGTnN0SnJJa1h6UHQyZ0NtTmdJQmlEc3FGZWZ3RHRoRmZhQ2gxY2FLWmdfd2tEdGVaU29mcmlmdTl6QzRuVXBILURpZTFwYjNGd1Y5eHfSAYoBQVVfeXFMTkhmbjBiN0hUUTZoc3l1MVRremF5ZVZvazFTNG9QNHRib3RKX3hFdlliUXNfX0x0TkxrVWtIMVhwSkx0R0pxQ1VhRnQzSVRLeVJXUEhzc2lRYUhYQ0JGQ2ZWZWZYZi0tQ1RLc25CSVd3eXlJcmxBUTZiRnMyRUhKV21fSVpuX0c5ZHBn?oc=5",
         "domain": "www.miamiherald.com",
         "publisher": "Miami Herald",
         "publisher_url": "https://www.miamiherald.com",
         "language": "",
-        "seendate": "20261216T173220Z",
+        "seendate": "20261216T173200Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "DR Congo conflict: Paul Kagame blasts EU over sanctions on Rwanda minister",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pckZubVVaWDd1dGJ6MlBleWhKMXNaWUlXbjVhSFdMdGV4UXZuZkhzR3pDN2ptVVlRTnA4cUN1czE1WHZrWnN0OGtnUzN2a3RNdzJOcHI4OUFNRUE?oc=5",
+        "domain": "www.bbc.com",
+        "publisher": "BBC",
+        "publisher_url": "https://www.bbc.com",
+        "language": "",
+        "seendate": "20261216T073840Z",
         "source": "GoogleNews"
       },
       {
@@ -69,16 +89,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "US imposes sanctions on Bahamas-based cocaine trafficking network",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWoxbF9haU0ydU1PV1A1TFNoZVpRNXdubGZIVWFHT09FMEJIdURZcFBfMkEwUGtHNWEtZWhTRUxES1NJbHVFQk53Mkk0SDg1WkdxSk5McTNMNm5qWlVhbHh3YnFZd2liclpFMFpRZlNCYjZtOGJnSW5OaFhuekdiQ3VLc1hzTzUwVDBpU3F2NFZzQnJOQkhHSW5mUDJoc25pOXJCRGtR?oc=5",
-        "domain": "aa.com.tr",
-        "publisher": "Anadolu Ajansı",
-        "publisher_url": "https://aa.com.tr",
-        "language": "",
-        "seendate": "20261216T182613Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNTZoTC0zdll1LTRrc2p1eWJPR0czVmpWZEtsZVQ1clBLZWZUaXVONlFrV2NELVBXSHFWeWtBbXA0QW5xdEtDYmV6SUtkSFpLZE5ldDdFYWdXbm9pM0lfUUtHRWxUM2RJTXlHOTBRNGl1V09RUUx0Y0V6WnBUbzk0SDB4R0lPeVVRMFBZQUVxT05MTG5HWFVB?oc=5",
         "domain": "www.nytimes.com",
@@ -89,43 +99,33 @@
         "source": "GoogleNews"
       },
       {
-        "title": "On the Strait of Hormuz, Oman Becomes Iran’s Sanctions Loophole",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2UtYXFxRnlFVm1DbWRvTW9QOXV0bFNNYXJsbmRocHBJX0hZOW1jc2VyazlXdmd3azNFV1o3NUUxZmh3dGRFS2JKNGszcFI1UGJFa2tzTTFmRkljOHNIVnV1aWlEQ3QxYVZEbWlaMU1OTnp2QUN6OTRyd1BBcVJTVXJBZE1GTmVOZ0lsQWUwMk9tUQ?oc=5",
-        "domain": "inkstickmedia.com",
-        "publisher": "Inkstick Media",
-        "publisher_url": "https://inkstickmedia.com",
+        "title": "EU parliament seeks further Myanmar sanctions after genocide verdict",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYkU0dU54VjU1YkFhYmRnX0VOMnp5TUlBSHU1d2s4MTQ1MFZTZkN5UWtoeUJMOFJPTDNIaDZ2RGpuM1VoNVFSZ3VwWm9TZ3UwbWgtTDZzM3pxLU8yN1hQbmVKWjFOaFZoekhrR1psOExpVTNfZm10QlYwbFFNeEVMSUtvcEFuZDJiRU1tcENrRG5MY0N3T0NDODhRaWxrZkIxbEE?oc=5",
+        "domain": "www.japantimes.co.jp",
+        "publisher": "The Japan Times",
+        "publisher_url": "https://www.japantimes.co.jp",
         "language": "",
-        "seendate": "20261216T094115Z",
+        "seendate": "20261217T025300Z",
         "source": "GoogleNews"
       },
       {
-        "title": "US Sanctions 17 People, Six Firms, Alleging Ties to Bahamas Drug Ring",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlFBWGZGU1RlcnUwdG4zUkFIRVNOTWc3Y2tXTGMzRlFteTI2LW9saTdUc2o0d2pmX2JKcW9NUE9sanE1TFFIQVlkcjBmbFFWUC1XeGdrM1NDeC1hTXFrWmoxUllZRENRMFdka05xU00xQ0x2RHQ4aUs1YVFfR1dNemJWa3FiUnlWXzJGUFZXTWNITW5Ka0d6Q2RPU1JKcVdQcmpYQ2JJa2dIMVVHa0UzYjI4bTF4V1Nhdlc3S1NB?oc=5",
-        "domain": "www.usnews.com",
-        "publisher": "U.S. News & World Report",
-        "publisher_url": "https://www.usnews.com",
+        "title": "US imposes sanctions on Bahamas-based cocaine trafficking network",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWoxbF9haU0ydU1PV1A1TFNoZVpRNXdubGZIVWFHT09FMEJIdURZcFBfMkEwUGtHNWEtZWhTRUxES1NJbHVFQk53Mkk0SDg1WkdxSk5McTNMNm5qWlVhbHh3YnFZd2liclpFMFpRZlNCYjZtOGJnSW5OaFhuekdiQ3VLc1hzTzUwVDBpU3F2NFZzQnJOQkhHSW5mUDJoc25pOXJCRGtR?oc=5",
+        "domain": "aa.com.tr",
+        "publisher": "Anadolu Ajansı",
+        "publisher_url": "https://aa.com.tr",
         "language": "",
-        "seendate": "20261216T224400Z",
+        "seendate": "20261216T182613Z",
         "source": "GoogleNews"
       },
       {
-        "title": "ICC judge on US sanctions: The court needs Europe's help",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNWlpSG9wbFMyMnN4aGhqdHpNa3hmcHVjMDFHSlhUSmRMVURHdmZXZzBzM0VPRlN5V182ZXhXc24wZjBEZ3FmVUh4cmtsX3ZNdElEaFh4UnJYbVpXN2hCOEJwa2lmRlI4VS1FUnRpOTYybTRlU3JIRVZPVjQyTWNRY1Y4c01va3Vxb3VhUjVVcVBTTERwa2c?oc=5",
-        "domain": "www.dw.com",
-        "publisher": "DW.com",
-        "publisher_url": "https://www.dw.com",
+        "title": "EU Slaps Sanctions on Iranian State Actors Linked to Cyberattacks on Supermarkets",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX3daU1ktcWNxQjE3bzJidWFFMllJQkFhdW95U0Q5QVltaHRLSGk4NnN5RnVsTi12SmVZb0VvUzlUNVcxNlptOUNJRmlVVWZZR2wzLWhFRXQ1MlJuUTFJNUlvc3RneXhkMVBzNzdZcENoZHdrZm1wbjJkNk1RMXlCZElCamJ5dXNENGtYN2xWVUF2VUVhbi1ob3o3eUxRNzc1dl9HNkVYNkZVWnViQjloN1VNaUZtOUR5LUJ2T2tIMGNoOTdCZkVKSzc2QzJ4YmZqVWc?oc=5",
+        "domain": "www.foodmanufacturing.com",
+        "publisher": "Food Manufacturing",
+        "publisher_url": "https://www.foodmanufacturing.com",
         "language": "",
-        "seendate": "20261216T155751Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Democratic Rep. Henry Cuellar faces ethics sanctions over payments to his wife",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRlJjRENmY2oxbVhoNWp4cm1IRlZGZ2Q1U05pREVPZHhwZ2N0MWU5OVloSDh5cW1MLUNDOEVhRDU1dlVST0ZqR0pFRC16WW53MFRyTnVmMktsT2dudFlaaXpsdV8tdmFaWTVFNlJOc01zMFlIMWtEeEZCWi1pR2xzdDlqeFlHb1ZSRy1EaE95Yk1UVFhfNkVGb3VnU0ZVT19LajhMNQ?oc=5",
-        "domain": "www.dallasnews.com",
-        "publisher": "Dallas News",
-        "publisher_url": "https://www.dallasnews.com",
-        "language": "",
-        "seendate": "20261216T232615Z",
+        "seendate": "20261216T170214Z",
         "source": "GoogleNews"
       },
       {
@@ -159,16 +159,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xaURlSG51MnJrYm5UVUdWUGlWenpmQVhCQ1A5c25VREgyWWVXLUVxSDRfLW03bzlRM1BiYkJrWVJ2N0ZmOTRlUDlRak1lM00tSEZoU2xWdDJvQzQ?oc=5",
-        "domain": "www.bbc.com",
-        "publisher": "BBC",
-        "publisher_url": "https://www.bbc.com",
-        "language": "",
-        "seendate": "20261216T112138Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "EU states agree on new sanctions against Russia, target Moscow's answer to Starlink",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcElOa001RzlkbEpuXzVGMzVrOTZwSEdjQlZnRVBBbGxvdHRYcV9tY2toSmQ0b1dVbjZGQktTRXJBb1BGWmRSQkJOSk1yOXg1NzhGY1lfbi1kOU4yNGZtMUJfOXRhaS1IQURRMFo4cUxMX1UwVTFKUTF1WExaZGxqUlcxYmE3M0ZKaW1ST3Y2ekRsNFB0bnFuRFA0VUtFV0Y4TlJKVUJwVWs2Yy04MktKSVpUSE1vX0w5cUFUZWx1SUJ1amp0SkVLS2pWcmZ2TnpuTHByWQ?oc=5",
         "domain": "www.reuters.com",
@@ -179,13 +169,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU slaps Russia with new sanctions: No flag, no anthem at sports events in within the European Union",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOblFIWE4zNmxwQUdCS3pWMU5VZmt0NWw0dzdIeFlVRDJqdU9FX21xVDVIeTM2cGNWMjZTOHZocDRzTTNDSkZQOXU0UzQteGswaGVXVHpCektFY3dpMVo4ZWotNHVsQ3ZCb1pkaThGYnp5QlM3NFZwUnY4UXJxNXJhNmVOWGQ5Wko0UU9sM3huNDZTMjVJ0gGUAUFVX3lxTFBWSzRvbWQ0WUVTak9oM3BuX1kxQjlobk5fbDRncFE2RVZFOWtma2tSX1gwNl93R3FZUUJHbDh0ZlpoYThsai1SSGlYU1VjdnN5U2pfbkRVaUEwZHBOc2RXTU1ncm0zeTZCaDg1Y1BfNU1lWUNCT3pQTlRuOTg4cHNvLTFGVkYweEVobk4zTDhMZWxzaTc?oc=5",
-        "domain": "www.dw.com",
-        "publisher": "DW.com",
-        "publisher_url": "https://www.dw.com",
+        "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xaURlSG51MnJrYm5UVUdWUGlWenpmQVhCQ1A5c25VREgyWWVXLUVxSDRfLW03bzlRM1BiYkJrWVJ2N0ZmOTRlUDlRak1lM00tSEZoU2xWdDJvQzQ?oc=5",
+        "domain": "www.bbc.com",
+        "publisher": "BBC",
+        "publisher_url": "https://www.bbc.com",
         "language": "",
-        "seendate": "20261216T064135Z",
+        "seendate": "20261216T112138Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU reaffirms support for Ukraine, backs 22nd sanctions package against Russia",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOU1qM0NPMG51c3o3QTV3eE00UnJYOGlPV2lGX2ozTV9qNXF3QUN0T2Z3cG9odHR6YzlHRWlQbVpkeU0zaS1ZOU80NjYxY3d6Y1VkSUt1RVhaMExCVnhSWFZrY0tkMXFheFZ4ZjMxQ3ZBdEdNS184NGRBSEdlelVWNWlaYmhjdFhObVlMQUhCQnZSc2FtRFdvbUhNQ3BxZGJoWl9iMjN6Q1c2SThzMDgzeTdRMGJfRjg?oc=5",
+        "domain": "www.aa.com.tr",
+        "publisher": "Anadolu Ajansı",
+        "publisher_url": "https://www.aa.com.tr",
+        "language": "",
+        "seendate": "20261217T033613Z",
         "source": "GoogleNews"
       },
       {
@@ -199,16 +199,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU sanctions on Russian athletes deepen crisis in international sport",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTZHenRnZGl0Yjg2SjNDd0pWc3lKMG5FbmFpVFV4dlYxaGtQb08wdzlpMXYxcXZ4ZVM2cHFGekp0RjYyVU8wS0xwd3lZekFmeTNTNGhZV1JnVy1NV2cwTFdfRy1zWEVMazliNGFyNmZjS2xfRHBlYS1relItdG96Q3h5TXNPQWxuWWZua19fSDk3cDRkRjBoYXk4RmFiR3BwRVgycE9Fb0tqY00?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
-        "language": "",
-        "seendate": "20261214T141132Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "EU adopts sanctions against Iran over French supermarket cyber attack",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS19EMFVONXJNR1RDcU50bWdDRjJEMTdjbnBhU084SFEtUzFLbnNJcUhDaHkyMlViVXUyazNfa2U4TVNBTjJtMEhSOHpENldtX3VBTDNIYWlaMHdrcEViUk9WMkoxT1FOU25aR1pXelh1QUl1VEMwcl96OUVFT1k2TDB4ZUMtb3RBR1ZDQmJSc0h4NHhfMHNtdVhjTzZxaDNDb19NZS1ROGpZUk9GVGdsSkUxNzIyM1JpbEh0OGdSckI?oc=5",
         "domain": "www.reuters.com",
@@ -216,6 +206,16 @@
         "publisher_url": "https://www.reuters.com",
         "language": "",
         "seendate": "20261214T121424Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU sanctions on Russian athletes deepen crisis in international sport",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTZHenRnZGl0Yjg2SjNDd0pWc3lKMG5FbmFpVFV4dlYxaGtQb08wdzlpMXYxcXZ4ZVM2cHFGekp0RjYyVU8wS0xwd3lZekFmeTNTNGhZV1JnVy1NV2cwTFdfRy1zWEVMazliNGFyNmZjS2xfRHBlYS1relItdG96Q3h5TXNPQWxuWWZua19fSDk3cDRkRjBoYXk4RmFiR3BwRVgycE9Fb0tqY00?oc=5",
+        "domain": "www.reuters.com",
+        "publisher": "Reuters",
+        "publisher_url": "https://www.reuters.com",
+        "language": "",
+        "seendate": "20261214T141132Z",
         "source": "GoogleNews"
       },
       {
@@ -229,23 +229,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Do NCAA sanctions scare anyone anymore?",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZExwdW11SFZuQ3pxakNvNlU1azZKSVhOSklkQWx2a1FtZV9BclpxUjkwVGNtQnBDc3hWQ2xHM1lSM1JmR0FWSmpmcU9jQXpQSEVlRnIwRk55RlcyMmNicUlPSDJlQ3dZLVdkWVZPX1F2X1R6SXhBU3pwYmtWUXF0cGVTb3R1UTNlWjdNdw?oc=5",
-        "domain": "sports.yahoo.com",
-        "publisher": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
+        "title": "EU Keeps Venezuela Sanctions in Place as Spain Delays Decision on Delcy Rodríguez",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObVphaEpmbVphVGQ2MU5Bc2NtTlYwcTE1ZEdDeDJtQ01XVjFmUS0xN1NUZEFocXBhZFBHQnRwX0RTaU5GVXNxTGdfa3g2TElSZ2IxYkZRdklpczR5YUdwOGllREw3ZExnZENMdWtRcGZxY0tRV2djaXNiSEtBU2hqVi04WG1lR0Zi?oc=5",
+        "domain": "www.latintimes.com",
+        "publisher": "Latin Times",
+        "publisher_url": "https://www.latintimes.com",
         "language": "",
-        "seendate": "20261216T175810Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Is the ISDS threat against EU sanctions overblown? Mikhail Fridman’s delisting and the lessons from Emergofin v Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdzZISTN3Tm55MS05OVZ0YUdNS2M5S2YyWDBvckhfVHphYVFrSmZvTEhaOXdyUV9rdnZGQm5lbjNfbUZuTEE0YnJGZ0RzbHZOLU5BaTQycnlrN051eDVMU0ZUbkpPcjhJeDdBQTdFNjB3MEw1TWxiQWRqQms5bmJZbWZKdDRFdUVTdzQ2c0tnSzZ0dndfemJPUDlrMTFJQm1xTjdEUVZuWGZhVzBQSWJDdTV4bFJsblJjQWZIanJMUWVtUXBBMEtwNGFaSVRJVllQYkJ3bmtnQjZDLUk?oc=5",
-        "domain": "www.ejiltalk.org",
-        "publisher": "EJIL: Talk!",
-        "publisher_url": "https://www.ejiltalk.org",
-        "language": "",
-        "seendate": "20261216T140618Z",
+        "seendate": "20261217T050022Z",
         "source": "GoogleNews"
       },
       {
@@ -269,13 +259,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "European Union sanctions Iranian cyber unit over attacks on critical infrastructure",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSEZLM0ZPbnVleUltS2prSkd0NjNiNnBrdWxxSFRiUWQ3UmdVakstekZnVjRuTkwwSFlYSU9oeGUyMGVHR21JTW9NeGpvLWlmaVRMdFNORWFLbVVzUmVKS1JEdnQyXzBLRkxXZnZ3YXVVS09TTVN0U2xhNnhVLUVHRy1nRWlQS055Y1JiLUw5NzZ6a3hLSmcyLWhCVS1kbmozQjVOSXBQN1RKU0ZzblFnME8wVQ?oc=5",
-        "domain": "www.scworld.com",
-        "publisher": "SC Media",
-        "publisher_url": "https://www.scworld.com",
+        "title": "Progressive caucus chair Casar calls for vote on Israel arms embargo in Dem-led Congress",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWTFBZXhsV0xUdXZqUm5yTmJBUGxYSlVuaUhOVXM1cVdybmhnNGwweTZvZ3VHZzR5Y1VFRHdCT3pZYlR4TW8zMlpfTjVzbFJLSTJJTmYtSWhnSExqZ2dwNWtqYmhKcGhTWFdFbG03bjJTVWJIWG96MUM5V05qdGo3MUdvQk1MRlU3SGNvUg?oc=5",
+        "domain": "jewishinsider.com",
+        "publisher": "Jewish Insider",
+        "publisher_url": "https://jewishinsider.com",
         "language": "",
-        "seendate": "20261216T161650Z",
+        "seendate": "20261216T235922Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "On the Strait of Hormuz, Oman Becomes Iran’s Sanctions Loophole",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2UtYXFxRnlFVm1DbWRvTW9QOXV0bFNNYXJsbmRocHBJX0hZOW1jc2VyazlXdmd3azNFV1o3NUUxZmh3dGRFS2JKNGszcFI1UGJFa2tzTTFmRkljOHNIVnV1aWlEQ3QxYVZEbWlaMU1OTnp2QUN6OTRyd1BBcVJTVXJBZE1GTmVOZ0lsQWUwMk9tUQ?oc=5",
+        "domain": "inkstickmedia.com",
+        "publisher": "Inkstick Media",
+        "publisher_url": "https://inkstickmedia.com",
+        "language": "",
+        "seendate": "20261216T094115Z",
         "source": "GoogleNews"
       },
       {
@@ -289,33 +289,53 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Treasury sanctions massive alleged Caribbean cocaine network located 50 miles from US shore",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUTVJRmFUT1ZsRm9zbDNVcW9xQS15VEh2ZDFRZ1ZqZWcwejF5NU5ZZFg5ZmJEMzlmYXRHNXMxcTc3TW9lSkpRblM4NlJGaWJCR3VJSjA3TzlvUklOelhrVmg5eFdzWGtlZW5RdGs0UVRWSFFtMjJZazkxNUhiMmJBUmhLR3UxQVFDQlpnMkp0VHpya0FpY1o5dnJ3QmVtTVB3YTRybGxLVFlOOGtoQkZMdmQyWQ?oc=5",
-        "domain": "www.foxnews.com",
-        "publisher": "Fox News",
-        "publisher_url": "https://www.foxnews.com",
+        "title": "Rep. Henry Cuellar faces potential ethics sanctions over payments to his wife",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRlJjRENmY2oxbVhoNWp4cm1IRlZGZ2Q1U05pREVPZHhwZ2N0MWU5OVloSDh5cW1MLUNDOEVhRDU1dlVST0ZqR0pFRC16WW53MFRyTnVmMktsT2dudFlaaXpsdV8tdmFaWTVFNlJOc01zMFlIMWtEeEZCWi1pR2xzdDlqeFlHb1ZSRy1EaE95Yk1UVFhfNkVGb3VnU0ZVT19LajhMNQ?oc=5",
+        "domain": "www.dallasnews.com",
+        "publisher": "Dallas News",
+        "publisher_url": "https://www.dallasnews.com",
         "language": "",
-        "seendate": "20261216T183820Z",
+        "seendate": "20261216T232617Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Russian Oligarch's Wife Secures Sanctions List Removal",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNWpKbnJNSEhYTU5sY1lFUEcwemhaNFU0TjJ1Xy1QZUhtbndRZnhveDJWUXNYTjFqajVSR3M0QzVlVjd0SjQ1bXl0ZllaYmItbVFfZlB6TFdoOTVDLUoxdnhfSTJrS0NJb21Wa0pWdW9OaWU2VEE2TzAxa1ZBRDRtcHJ5alBvMEtkVlhDWTBPNW8xbWZHZmRfNjdR0gFWQVVfeXFMT2wteEh1LTJXcHVSLUN6Q0NsaXVfN3pvb0xUTEY1XzJ5aG9WTjNqS0lTcm9zVDUzbExaeDM2RmJseW14NDBfc19SbWRmdVAweTlWellmQ1E?oc=5",
-        "domain": "www.law360.com",
-        "publisher": "Law360",
-        "publisher_url": "https://www.law360.com",
+        "title": "US sanctions major Bahamian drug trafficking network with links to Jamaica, Haiti",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLVpXbXQtMUc0dk9mUVk3ZVd2YVZRajRvZXZnNkJBclc2Q0RrNjRsNmVGMFFYVXdGQUl3dFp5SEdXY19uYXhPUjFtTnVORGdqX0lhV1VtZFhaTUNpNldqc2JBeWJkcFRMLUNCUVMxa3FsS3lISHUyM09qeXlRY0ZjNEhtdUZTYUhVVUMwaVcxWjBKeHUzV0c3ZU5fTTFfMy1EMDNzdkNBTmFIZWdxQ3FOWXVYR3VTcGJ4R0hKMWJrOUtmQndE?oc=5",
+        "domain": "www.caribbeannationalweekly.com",
+        "publisher": "Caribbean National Weekly",
+        "publisher_url": "https://www.caribbeannationalweekly.com",
         "language": "",
-        "seendate": "20261216T165736Z",
+        "seendate": "20261217T001652Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Oil-rich Iran concludes 5-country diplomatic push in Africa as it seeks new economic and political alliances amid US, EU sanctions",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeFR5SnFHRmhvWmtCbENENDkyaFJJOUJ3NXJRWWtTNExfaHhsaGV2RV81SWVHVjBBYy1KMzVaQjJPVTloanY5ekRFek1ZN09oSm1ZOWswNXZRNDdjSkZEMG5nUDR5ZGdFbkpRSFY2TS1fU00ydmlxamFhUFJOandOQWt4TVdSQ2w4S0xzQzJ2Ym1SU0dfZVlwWGp1ckpfNFBfbG5JVWNyTldnTldYRFN3U3B4UnVkZF9tX1dUTEphdzVCOU1oS2FsdTVlRXRjNWR2MXl1RFlIbC0?oc=5",
-        "domain": "africa.businessinsider.com",
-        "publisher": "Business Insider Africa",
-        "publisher_url": "https://africa.businessinsider.com",
+        "title": "Is the ISDS threat against EU sanctions overblown? Mikhail Fridman’s delisting and the lessons from Emergofin v Ukraine",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdzZISTN3Tm55MS05OVZ0YUdNS2M5S2YyWDBvckhfVHphYVFrSmZvTEhaOXdyUV9rdnZGQm5lbjNfbUZuTEE0YnJGZ0RzbHZOLU5BaTQycnlrN051eDVMU0ZUbkpPcjhJeDdBQTdFNjB3MEw1TWxiQWRqQms5bmJZbWZKdDRFdUVTdzQ2c0tnSzZ0dndfemJPUDlrMTFJQm1xTjdEUVZuWGZhVzBQSWJDdTV4bFJsblJjQWZIanJMUWVtUXBBMEtwNGFaSVRJVllQYkJ3bmtnQjZDLUk?oc=5",
+        "domain": "www.ejiltalk.org",
+        "publisher": "EJIL: Talk!",
+        "publisher_url": "https://www.ejiltalk.org",
         "language": "",
-        "seendate": "20261216T210144Z",
+        "seendate": "20261216T140618Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Do NCAA sanctions scare anyone anymore?",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZExwdW11SFZuQ3pxakNvNlU1azZKSVhOSklkQWx2a1FtZV9BclpxUjkwVGNtQnBDc3hWQ2xHM1lSM1JmR0FWSmpmcU9jQXpQSEVlRnIwRk55RlcyMmNicUlPSDJlQ3dZLVdkWVZPX1F2X1R6SXhBU3pwYmtWUXF0cGVTb3R1UTNlWjdNdw?oc=5",
+        "domain": "sports.yahoo.com",
+        "publisher": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "language": "",
+        "seendate": "20261216T175810Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "European Union sanctions Iranian cyber unit over attacks on critical infrastructure",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSEZLM0ZPbnVleUltS2prSkd0NjNiNnBrdWxxSFRiUWQ3UmdVakstekZnVjRuTkwwSFlYSU9oeGUyMGVHR21JTW9NeGpvLWlmaVRMdFNORWFLbVVzUmVKS1JEdnQyXzBLRkxXZnZ3YXVVS09TTVN0U2xhNnhVLUVHRy1nRWlQS055Y1JiLUw5NzZ6a3hLSmcyLWhCVS1kbmozQjVOSXBQN1RKU0ZzblFnME8wVQ?oc=5",
+        "domain": "www.scworld.com",
+        "publisher": "SC Media",
+        "publisher_url": "https://www.scworld.com",
+        "language": "",
+        "seendate": "20261216T161650Z",
         "source": "GoogleNews"
       },
       {
@@ -329,63 +349,43 @@
         "source": "GoogleNews"
       },
       {
-        "title": "The Stain of Sanctions: A Judge’s Warning on AI in Court Filings",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSlBRMTVpWVd3U2JKTDQ5MkRtRTRYYlA2RDEwdkJZcS14S01XM1NVUVlSbXk2N0FidTlQQzhGYnlwZjJhN0pnTDdHaVBlRnM5WUp0ZnlFdE1UcmJyQkFiamhZZzhoOWJ4RExteVhjYWU0OG4yRjBiNzZDUmF5WVR3MHpHRm5zMkhRMm92bkFDZGJuaHZpTktEMjQ1RExfLVFyUWduLTR4cXNzN2dJbkhhR1RB?oc=5",
-        "domain": "www.law.com",
-        "publisher": "Law.com",
-        "publisher_url": "https://www.law.com",
+        "title": "Britain Sanctions Four South Sudanese Leaders as Violence and Humanitarian Crisis Worsen",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRVlPMnl0cFdwajJtTDlUaFZwS2YyQmxKQVdyTWVac1RFTWpKdi05UmZsNWNUeHh6R3plcVRKbGJwQU5QaGZLNS1TS1NSWnZHVmh3N2JJVlVMWjh5bFYyUC1kd0xOMVlTdUY3UGFiQzkxd19MM0UwSjNmRDY1UTE1R0NFMnM3Zw?oc=5",
+        "domain": "www.latintimes.com",
+        "publisher": "Latin Times",
+        "publisher_url": "https://www.latintimes.com",
         "language": "",
-        "seendate": "20261216T141444Z",
+        "seendate": "20261217T030328Z",
         "source": "GoogleNews"
       },
       {
-        "title": "France's Macron offers Russia sanctions relief for an armistice in Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWZuQ1BMOW5hUHVsZG1Gcjh0eDlnZXNCRTRRZkdtZWtuTkw5T3BWMjBCWG5ydVN0WU1HbWwwVEtKcmZfZXN3b1BxcW9pV0dXRWVfc0JSUHBEaDdOVTJwSTFERmlzVHNmM2k4NU5VMW02QmgySk85cWpFR0RxNlBkdWxuczhUMnZFa3ctUVB5bHJWQ1JDSnUtUU93WQ?oc=5",
+        "title": "EU slaps Russia with new sanctions: No flag, no anthem at sports events in within the European Union",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOblFIWE4zNmxwQUdCS3pWMU5VZmt0NWw0dzdIeFlVRDJqdU9FX21xVDVIeTM2cGNWMjZTOHZocDRzTTNDSkZQOXU0UzQteGswaGVXVHpCektFY3dpMVo4ZWotNHVsQ3ZCb1pkaThGYnp5QlM3NFZwUnY4UXJxNXJhNmVOWGQ5Wko0UU9sM3huNDZTMjVJ0gGUAUFVX3lxTFBWSzRvbWQ0WUVTak9oM3BuX1kxQjlobk5fbDRncFE2RVZFOWtma2tSX1gwNl93R3FZUUJHbDh0ZlpoYThsai1SSGlYU1VjdnN5U2pfbkRVaUEwZHBOc2RXTU1ncm0zeTZCaDg1Y1BfNU1lWUNCT3pQTlRuOTg4cHNvLTFGVkYweEVobk4zTDhMZWxzaTc?oc=5",
+        "domain": "www.dw.com",
+        "publisher": "DW.com",
+        "publisher_url": "https://www.dw.com",
+        "language": "",
+        "seendate": "20261216T064135Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "US sanctions Cambodian security firms over scam compound abuses",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMjVuSUlwTUdRNDF6NUI1UUk0cW1LTmQwYlNKNXY4NnFvcHlZd2tlQXZ5TUNnbnZsTF85a2VNWExoWVphLU5oeDBZb2paT0habG10dHY3cllfYl9WTUpDVm9XREtMNUttWVlhMTA5UWt5ZzAzSllHREpheGdHSlBOMFV2NnVCVDlycU1iM1o2UlA2VEFFM3c?oc=5",
         "domain": "www.yahoo.com",
         "publisher": "Yahoo",
         "publisher_url": "https://www.yahoo.com",
         "language": "",
-        "seendate": "20261216T100612Z",
+        "seendate": "20261217T032100Z",
         "source": "GoogleNews"
       },
       {
-        "title": "ICC Urges EU to Shield It From U.S. Sanctions With Blocking Statute",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdHBOM0JMOFA0b3JOVTJXMlE5RTBmOEdFRnRHbXpJWU1MZDBKajc5bFExbnIwOExtT2RwYUNGbTVqSkdPMWtIX3FXcF9CWWMtRmREZExuWHRPaVNfdENVVkRzeUxWeGlPQTVkc2tpV0JsQldpV2RfZ1J0TW9BQzdST25BeXJtbUxHdmdIZTFweGdpbFBPR1MwZE1Qd1NnaFVnb2RMUkVB?oc=5",
-        "domain": "www.wsj.com",
-        "publisher": "WSJ",
-        "publisher_url": "https://www.wsj.com",
+        "title": "Treasury sanctions massive alleged Caribbean cocaine network located 50 miles from US shore",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUTVJRmFUT1ZsRm9zbDNVcW9xQS15VEh2ZDFRZ1ZqZWcwejF5NU5ZZFg5ZmJEMzlmYXRHNXMxcTc3TW9lSkpRblM4NlJGaWJCR3VJSjA3TzlvUklOelhrVmg5eFdzWGtlZW5RdGs0UVRWSFFtMjJZazkxNUhiMmJBUmhLR3UxQVFDQlpnMkp0VHpya0FpY1o5dnJ3QmVtTVB3YTRybGxLVFlOOGtoQkZMdmQyWQ?oc=5",
+        "domain": "www.foxnews.com",
+        "publisher": "Fox News",
+        "publisher_url": "https://www.foxnews.com",
         "language": "",
-        "seendate": "20261216T163300Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "'They Broke No Rule': 11th Circuit Urged to Undo Sanctions Over Judge-Shopping Allegations",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdWlOdEgwenNwbWxETHl0dGFLUnZhUGFxTUVWejlCZ1JGQWhnc1F0Yk9rM0JVZVBpNXY4YWJnLVBTZ3VKMGRqbDY1N2ppdVlKUzl4OEVybmlwUzdzN0hDS2dpSk80dnJnZXpYSEx4cDNEY0VLRjlhd21tOW04Slpoc1N6NnRGR1NsaHVwTHk1V3RFLTJGUjBsNmpJQkhuNXk3R3lzQWEyeXRqalNnWUdobDJrNEVsTzhkUnkydTk2Nktld3ltc3FfbFRramVTWk55WlZOOQ?oc=5",
-        "domain": "www.law.com",
-        "publisher": "Law.com",
-        "publisher_url": "https://www.law.com",
-        "language": "",
-        "seendate": "20261216T161937Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU to lift innovation funding sanctions following Lapid-Kallas meeting",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02dUFrNk1hSWhKUkpaRk15THA2QlQ1VjRlWlVWRWVSMk1FQmczaWZVbXR6YnFIaGtZRTVLT1YtSm50bmJPX2hCQW1TTXRfd0F2My1BdUJCczBIOC1OSWln?oc=5",
-        "domain": "www.jpost.com",
-        "publisher": "The Jerusalem Post",
-        "publisher_url": "https://www.jpost.com",
-        "language": "",
-        "seendate": "20261215T144245Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "COMMODITIES 2027: Russian oil output faces further decline; sanctions squeeze producers",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNemtsRXp2QTh5ZE1vX1o5X0ZGaEZ1RmZ1RXNaRzFLTTNnTkEyLWtKNF9JNTE0d2FOT0RrU1hfTjZqU0k2bENETy01c2Z4SHlpU3ZVZFNHa0REWXp1S3VZTGpTcUJQeXpQUWJyN0VZSXZSSEJWbGgtWHk2bDN3V3Q1V2xLNUxmUE9sUmtaWnJENUNLN1UxRzROYnlhcVNWcjRvLW0wNHlmNzJwRC0tbmpOV2ZKc2UxQ0NvTXB6WWJHa0hhczRwUFMyV3lja2ZpVlJGY3U0ZWRIUjFBbExoWmtORmVtY1RfMWpDR05nNUtOMmdOdFBkeFE?oc=5",
-        "domain": "www.spglobal.com",
-        "publisher": "S&P Global",
-        "publisher_url": "https://www.spglobal.com",
-        "language": "",
-        "seendate": "20261216T052353Z",
+        "seendate": "20261216T183820Z",
         "source": "GoogleNews"
       },
       {
@@ -399,23 +399,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU slaps sanctions on Iranian state actors linked to cyberattacks on supermarkets",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX1hIMm5hZk8wU2hsR0VyNGcwcDFUajhkY3FScUR5TmNHbEZ6d1o4QTdZVWNDdVpIQ0dLWDJ3UXlXZkVIR2NpZlVyRnN3Zk1vZHlpNEhXMTdEbU1xbURUVTlfR0FPS3lfd0laVHZHR0kwaFpZTG53QWxyY1IyeEJOZUxhVHR4cENDekdwQ2VNTlhPVTJNZUEybE83SWZ4WGxoTlhULQ?oc=5",
-        "domain": "apnews.com",
-        "publisher": "AP News",
-        "publisher_url": "https://apnews.com",
+        "title": "EU to lift innovation funding sanctions following Lapid-Kallas meeting",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02dUFrNk1hSWhKUkpaRk15THA2QlQ1VjRlWlVWRWVSMk1FQmczaWZVbXR6YnFIaGtZRTVLT1YtSm50bmJPX2hCQW1TTXRfd0F2My1BdUJCczBIOC1OSWln?oc=5",
+        "domain": "www.jpost.com",
+        "publisher": "The Jerusalem Post",
+        "publisher_url": "https://www.jpost.com",
         "language": "",
-        "seendate": "20261214T115200Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "The EU's 22nd sanctions package. Unity against Russia, disagreement over visas",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcmtMdUNWMkxxenNtdzk5enRqRnlQRkNXcloyaVFRZXF3MkVXQVUzUmJQRVpuT25WUnJWbS1RTzVxVlVJT3NPZUZfekQxWVVuSHhaVDJESE1XeEZxUktwOXBWVjE1S014TWdvZU1adllCNThZT09zN0FRbjdER2pBSGRpeUM3ZVVXaFZLMC1GLVZOc2tfMG5XaXA0T00tVEFFSkpKQkJhXzFkUDVzdGc?oc=5",
-        "domain": "defence24.com",
-        "publisher": "Defence24.com",
-        "publisher_url": "https://defence24.com",
-        "language": "",
-        "seendate": "20261216T060005Z",
+        "seendate": "20261215T144245Z",
         "source": "GoogleNews"
       },
       {
@@ -439,23 +429,33 @@
         "source": "GoogleNews"
       },
       {
-        "title": "U.S. Comprehensive Export Administration Regulations Embargo Against Syria Lifted",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUFNxWGVhV2U3Vi12aG5YWGd2VFFUWm1ZMmdrWVI1MlZIbXJJTm5Mb2xzSWhHZnRMbWxyUTl5ZGxSbmxfclJIaUVjUXpJeF80TUl3Qk1IcElVejFaaVVveU1UN19oYzRZb0RxSlYxYnNvNEpoR1ZLaG5jT3RYTnhBLTlWcGZoaURhLUVHR01KTXZ1UThET1NWTjRzRUQ2MUpiMktSY2tGRE5vaFJTVm5EOXlVUTVQajlVRzhTS05UVndDci1HOG5uNnBZWEVCRlJ6ODA4UVRENjB1QQ?oc=5",
-        "domain": "www.legal500.com",
-        "publisher": "Legal 500",
-        "publisher_url": "https://www.legal500.com",
+        "title": "Russian Oligarch's Wife Secures Sanctions List Removal",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNWpKbnJNSEhYTU5sY1lFUEcwemhaNFU0TjJ1Xy1QZUhtbndRZnhveDJWUXNYTjFqajVSR3M0QzVlVjd0SjQ1bXl0ZllaYmItbVFfZlB6TFdoOTVDLUoxdnhfSTJrS0NJb21Wa0pWdW9OaWU2VEE2TzAxa1ZBRDRtcHJ5alBvMEtkVlhDWTBPNW8xbWZHZmRfNjdR0gFWQVVfeXFMT2wteEh1LTJXcHVSLUN6Q0NsaXVfN3pvb0xUTEY1XzJ5aG9WTjNqS0lTcm9zVDUzbExaeDM2RmJseW14NDBfc19SbWRmdVAweTlWellmQ1E?oc=5",
+        "domain": "www.law360.com",
+        "publisher": "Law360",
+        "publisher_url": "https://www.law360.com",
         "language": "",
-        "seendate": "20261216T082225Z",
+        "seendate": "20261216T165736Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Visa Sanctions: How the US, UK and EU Use Visas as Diplomatic Leverage",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJMkZHSlhCZGhVZmNIdERRaHBaa2dRX0t5TEtjU3Bmb19NcF82bUZjM0Y1SG1ZT0dlMm1wdHZLYUxvb3Y0ZjJ2NDhVRDNXVnFBR05ESzdveks3ZlN1aDBSVg?oc=5",
-        "domain": "www.diplomacyandlaw.com",
-        "publisher": "Diplomacy and Law",
-        "publisher_url": "https://www.diplomacyandlaw.com",
+        "title": "Oil-rich Iran concludes 5-country diplomatic push in Africa as it seeks new economic and political alliances amid US, EU sanctions",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeFR5SnFHRmhvWmtCbENENDkyaFJJOUJ3NXJRWWtTNExfaHhsaGV2RV81SWVHVjBBYy1KMzVaQjJPVTloanY5ekRFek1ZN09oSm1ZOWswNXZRNDdjSkZEMG5nUDR5ZGdFbkpRSFY2TS1fU00ydmlxamFhUFJOandOQWt4TVdSQ2w4S0xzQzJ2Ym1SU0dfZVlwWGp1ckpfNFBfbG5JVWNyTldnTldYRFN3U3B4UnVkZF9tX1dUTEphdzVCOU1oS2FsdTVlRXRjNWR2MXl1RFlIbC0?oc=5",
+        "domain": "africa.businessinsider.com",
+        "publisher": "Business Insider Africa",
+        "publisher_url": "https://africa.businessinsider.com",
         "language": "",
-        "seendate": "20261216T172741Z",
+        "seendate": "20261216T210144Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "The Stain of Sanctions: A Judge’s Warning on AI in Court Filings",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSlBRMTVpWVd3U2JKTDQ5MkRtRTRYYlA2RDEwdkJZcS14S01XM1NVUVlSbXk2N0FidTlQQzhGYnlwZjJhN0pnTDdHaVBlRnM5WUp0ZnlFdE1UcmJyQkFiamhZZzhoOWJ4RExteVhjYWU0OG4yRjBiNzZDUmF5WVR3MHpHRm5zMkhRMm92bkFDZGJuaHZpTktEMjQ1RExfLVFyUWduLTR4cXNzN2dJbkhhR1RB?oc=5",
+        "domain": "www.law.com",
+        "publisher": "Law.com",
+        "publisher_url": "https://www.law.com",
+        "language": "",
+        "seendate": "20261216T141444Z",
         "source": "GoogleNews"
       },
       {
@@ -469,23 +469,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "U.S. Imposes Sanctions on a Drug Trafficking Network Based in the Bahamas",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSUtndE1wUTNHY1VnaWFkbkpBdTRoR2lOc044Z2kxbDl3eHpNRzdmcHhfRFhpaHB4cGhIOHptREtCODJObEtqa0xDVTNFY3QxVlR0RE02bXA0SGhGT09iNTEya1VIcThvZlJQVXdmTnJvaWh2RnJINWNUODdxbC1VOUhiTG4xUlFKSTVSQkFqRTAxNFNKSXRyYXNhMlRGNkVKQUttX2lUamJhLTBrWlZPVEJRVzhfUkk5dkR1aWk3Y292dW5qb0c2cmZIcw?oc=5",
-        "domain": "voz.us",
-        "publisher": "voz.us",
-        "publisher_url": "https://voz.us",
-        "language": "",
-        "seendate": "20261216T183540Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "U.S. Sanctions Southeast Asian Entities Tied to Scam Compounds",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdkQ2X1o1dmNhY2RqanYyaGpkOEtNYnhfczk5NGtpd2dJd0EyNkQwd3NyZThXNEo3OWc5WjduT1o2UVMtaDVXQVY0TF9tbkw0X29zdk5jaXAyN3p5SkV3d20zUFZ5U1BxQ2FZZWN5ZmE4ZVpiMTVDeVB3ZUo1SXd2aGFIZGRVWnNrLTM4MUVxX3ZLdmtlTWQtQXNQcExEVVE?oc=5",
+        "title": "ICC Urges EU to Shield It From U.S. Sanctions With Blocking Statute",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdHBOM0JMOFA0b3JOVTJXMlE5RTBmOEdFRnRHbXpJWU1MZDBKajc5bFExbnIwOExtT2RwYUNGbTVqSkdPMWtIX3FXcF9CWWMtRmREZExuWHRPaVNfdENVVkRzeUxWeGlPQTVkc2tpV0JsQldpV2RfZ1J0TW9BQzdST25BeXJtbUxHdmdIZTFweGdpbFBPR1MwZE1Qd1NnaFVnb2RMUkVB?oc=5",
         "domain": "www.wsj.com",
         "publisher": "WSJ",
         "publisher_url": "https://www.wsj.com",
         "language": "",
-        "seendate": "20261216T134700Z",
+        "seendate": "20261216T163300Z",
         "source": "GoogleNews"
       },
       {
@@ -499,6 +489,26 @@
         "source": "GoogleNews"
       },
       {
+        "title": "'They Broke No Rule': 11th Circuit Urged to Undo Sanctions Over Judge-Shopping Allegations",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdWlOdEgwenNwbWxETHl0dGFLUnZhUGFxTUVWejlCZ1JGQWhnc1F0Yk9rM0JVZVBpNXY4YWJnLVBTZ3VKMGRqbDY1N2ppdVlKUzl4OEVybmlwUzdzN0hDS2dpSk80dnJnZXpYSEx4cDNEY0VLRjlhd21tOW04Slpoc1N6NnRGR1NsaHVwTHk1V3RFLTJGUjBsNmpJQkhuNXk3R3lzQWEyeXRqalNnWUdobDJrNEVsTzhkUnkydTk2Nktld3ltc3FfbFRramVTWk55WlZOOQ?oc=5",
+        "domain": "www.law.com",
+        "publisher": "Law.com",
+        "publisher_url": "https://www.law.com",
+        "language": "",
+        "seendate": "20261216T161937Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "France's Macron offers Russia sanctions relief for an armistice in Ukraine",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWZuQ1BMOW5hUHVsZG1Gcjh0eDlnZXNCRTRRZkdtZWtuTkw5T3BWMjBCWG5ydVN0WU1HbWwwVEtKcmZfZXN3b1BxcW9pV0dXRWVfc0JSUHBEaDdOVTJwSTFERmlzVHNmM2k4NU5VMW02QmgySk85cWpFR0RxNlBkdWxuczhUMnZFa3ctUVB5bHJWQ1JDSnUtUU93WQ?oc=5",
+        "domain": "www.yahoo.com",
+        "publisher": "Yahoo",
+        "publisher_url": "https://www.yahoo.com",
+        "language": "",
+        "seendate": "20261216T100612Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "A Guide to Trump’s Second-Term Sanctions",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVVN0LXVRSlBzd1RLaHY4MzFCYmc4ZXA3R09rdWhaVy1wVy1seS1UVDhxd1RLWnkxYmJPT2JPV2h4RkhJSVB6R19oQW9GeUtfRU5KR3Z4d2MwVE9JQjRlMWlKdTRfRnU5MzMzaTFPb1llbHBuZ3ppalJjOUtjRzA5Q085NUtfM0cyLThrTVBnSURDMmZ4NEc1Yg?oc=5",
         "domain": "www.cfr.org",
@@ -509,36 +519,26 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Judge Sanctions Camp Mystic Owners, Lawyers for Bad Faith in Flood Death Lawsuit",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNzN1Wlc0NHljN0pacTVMd1F5eTlFT1I1V0ZHZDJLb25sUnlwSmJUNEpreE9wdDBNVFJfcU43MVprYlR2Mk50N3AwZElFVFZjbVJxQXk1eEZiNy01dDJZUm1LdFhGOGhHODMxYjlHY1hOMm1iS0tuQ0pkOGtycWRIdnZUNDdFVVpFSlV1U2RVdXZ0NDFEV2hzclhSSW9WekFOdVN6VXl3b01jYkhxTi1TZmZxOC1EZmZNcG5fWlhoS3A?oc=5",
-        "domain": "www.law.com",
-        "publisher": "Law.com",
-        "publisher_url": "https://www.law.com",
+        "title": "Trump administration undermines international justice with latest ICC sanctions and rhetoric on Iran",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY3laMG84SWUtN29VOGJGVnV5eXc5ZkdIUmNWVXBaZ2xtSTluQ3lrMXdvaVdGSU8tR0RDMzZWM0hPMk1PVkpZdGxTbFhmOTVobTlEMFJvcUhLenJVMGd0M2t5b2JpN0s3WnhiSzJtLVVqcmNnZl80eHdKT3F0eXpzazFaeEJGR2lheHUxSlV5WG5iS0prVjZibDBVRDQzTzRNeVNJU05ySFBOM3NMcU1RbjJIWU1nVnBrQ254eTZ5SDQ?oc=5",
+        "domain": "www.ibanet.org",
+        "publisher": "International Bar Association | IBA",
+        "publisher_url": "https://www.ibanet.org",
         "language": "",
-        "seendate": "20261216T203628Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Associated Press: US Sanctions South Sudan’s Vice President Over Abuses",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2wzalFUMXJiUGtIdXVlZ09yY0FTVnMxNHdNQUYzZ1FYeGx1MXRVRWl3SzRBQ0ItOTg0VnI0UHNROEhLcVpuWWpNYjJoVURQQ2hEQ08teFJSM04wUXRWSVJtS18zVFZaN05kcjhRakJoN0JWYjhfRmY2aEFWTVRHZ3ZRYTJCV3JPNTA3YWZTNEh4NnJselY4?oc=5",
-        "domain": "thesentry.org",
-        "publisher": "https://thesentry.org/",
-        "publisher_url": "https://thesentry.org",
-        "language": "",
-        "seendate": "20261216T155116Z",
+        "seendate": "20261214T080000Z",
         "source": "GoogleNews"
       }
     ]
   },
   "events": [
     {
-      "title": "DR Congo conflict: Paul Kagame blasts EU over sanctions on Rwanda minister",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pckZubVVaWDd1dGJ6MlBleWhKMXNaWUlXbjVhSFdMdGV4UXZuZkhzR3pDN2ptVVlRTnA4cUN1czE1WHZrWnN0OGtnUzN2a3RNdzJOcHI4OUFNRUE?oc=5",
-      "domain": "www.bbc.com",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
+      "title": "Hearing on Terrion Arnold’s request for sanctions is set for January 12",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa0FjN2h3Tmg0SjN5R2p6SHIzd1ZSQjQ0ekJ6bG96ZXludjAtb3VGc3g5WXk2Rzl2WVExc1ZOTUhvRFpCQkRUV1Q4MXJpM0p1c1h1MnB6X3MwM2FBV25iZC10RDFMVlNiT1RvM1FlRkxzZVlLYjd5M0xOWm5GRzlUdlh3OFU1QWVfbUxSQndJaUJ2bkNEZ2NyM0N2UlB1YVdqWG1nT2c1dnotSFdpUHZRQlNCOWl5cHVtYTVEQzNqZDc0SEdrM2d3VE53LTI?oc=5",
+      "domain": "www.nbcsports.com",
+      "publisher": "NBC Sports",
+      "publisher_url": "https://www.nbcsports.com",
       "language": "",
-      "seendate": "20261216T073840Z",
+      "seendate": "20261217T044435Z",
       "source": "GoogleNews"
     },
     {
@@ -552,13 +552,33 @@
       "source": "GoogleNews"
     },
     {
+      "title": "Treasury Sanctions Bahamas-Based Cocaine Smuggling Network",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHZsNlZoTkNpSHc3Zm1VbFpXcXZ6V2lFY3ZIMldoWWFqcld1Y1g2RTM1SjA0RFZpMS02blpHTENvRGR0NFRZQzJlQjQwODhXaTNubmx2V0lDZlhpUEpWSGZWM2tlX3VraU5qOUNvemVjejhrOE5sUUtmUTY2STJONkZLbDFGdlZBaHlGNXNfMGg5YmpabmMxcVZNWE5Ddw?oc=5",
+      "domain": "maritime-executive.com",
+      "publisher": "The Maritime Executive",
+      "publisher_url": "https://maritime-executive.com",
+      "language": "",
+      "seendate": "20261217T005800Z",
+      "source": "GoogleNews"
+    },
+    {
       "title": "Trump administration imposes sanctions on Bahamas drug-trafficking network",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUEt6ZnlqT0tDelozU1dQaFZvLWdhZEVGdE12SHdUQkEwWnotOEV5UGZRUFVwZ242b0dSR3BGTnN0SnJJa1h6UHQyZ0NtTmdJQmlEc3FGZWZ3RHRoRmZhQ2gxY2FLWmdfd2tEdGVaU29mcmlmdTl6QzRuVXBILURpZTFwYjNGd1Y5eHfSAYoBQVVfeXFMTkhmbjBiN0hUUTZoc3l1MVRremF5ZVZvazFTNG9QNHRib3RKX3hFdlliUXNfX0x0TkxrVWtIMVhwSkx0R0pxQ1VhRnQzSVRLeVJXUEhzc2lRYUhYQ0JGQ2ZWZWZYZi0tQ1RLc25CSVd3eXlJcmxBUTZiRnMyRUhKV21fSVpuX0c5ZHBn?oc=5",
       "domain": "www.miamiherald.com",
       "publisher": "Miami Herald",
       "publisher_url": "https://www.miamiherald.com",
       "language": "",
-      "seendate": "20261216T173220Z",
+      "seendate": "20261216T173200Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "DR Congo conflict: Paul Kagame blasts EU over sanctions on Rwanda minister",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pckZubVVaWDd1dGJ6MlBleWhKMXNaWUlXbjVhSFdMdGV4UXZuZkhzR3pDN2ptVVlRTnA4cUN1czE1WHZrWnN0OGtnUzN2a3RNdzJOcHI4OUFNRUE?oc=5",
+      "domain": "www.bbc.com",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "language": "",
+      "seendate": "20261216T073840Z",
       "source": "GoogleNews"
     },
     {
@@ -572,16 +592,6 @@
       "source": "GoogleNews"
     },
     {
-      "title": "US imposes sanctions on Bahamas-based cocaine trafficking network",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWoxbF9haU0ydU1PV1A1TFNoZVpRNXdubGZIVWFHT09FMEJIdURZcFBfMkEwUGtHNWEtZWhTRUxES1NJbHVFQk53Mkk0SDg1WkdxSk5McTNMNm5qWlVhbHh3YnFZd2liclpFMFpRZlNCYjZtOGJnSW5OaFhuekdiQ3VLc1hzTzUwVDBpU3F2NFZzQnJOQkhHSW5mUDJoc25pOXJCRGtR?oc=5",
-      "domain": "aa.com.tr",
-      "publisher": "Anadolu Ajansı",
-      "publisher_url": "https://aa.com.tr",
-      "language": "",
-      "seendate": "20261216T182613Z",
-      "source": "GoogleNews"
-    },
-    {
       "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNTZoTC0zdll1LTRrc2p1eWJPR0czVmpWZEtsZVQ1clBLZWZUaXVONlFrV2NELVBXSHFWeWtBbXA0QW5xdEtDYmV6SUtkSFpLZE5ldDdFYWdXbm9pM0lfUUtHRWxUM2RJTXlHOTBRNGl1V09RUUx0Y0V6WnBUbzk0SDB4R0lPeVVRMFBZQUVxT05MTG5HWFVB?oc=5",
       "domain": "www.nytimes.com",
@@ -592,43 +602,33 @@
       "source": "GoogleNews"
     },
     {
-      "title": "On the Strait of Hormuz, Oman Becomes Iran’s Sanctions Loophole",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2UtYXFxRnlFVm1DbWRvTW9QOXV0bFNNYXJsbmRocHBJX0hZOW1jc2VyazlXdmd3azNFV1o3NUUxZmh3dGRFS2JKNGszcFI1UGJFa2tzTTFmRkljOHNIVnV1aWlEQ3QxYVZEbWlaMU1OTnp2QUN6OTRyd1BBcVJTVXJBZE1GTmVOZ0lsQWUwMk9tUQ?oc=5",
-      "domain": "inkstickmedia.com",
-      "publisher": "Inkstick Media",
-      "publisher_url": "https://inkstickmedia.com",
+      "title": "EU parliament seeks further Myanmar sanctions after genocide verdict",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYkU0dU54VjU1YkFhYmRnX0VOMnp5TUlBSHU1d2s4MTQ1MFZTZkN5UWtoeUJMOFJPTDNIaDZ2RGpuM1VoNVFSZ3VwWm9TZ3UwbWgtTDZzM3pxLU8yN1hQbmVKWjFOaFZoekhrR1psOExpVTNfZm10QlYwbFFNeEVMSUtvcEFuZDJiRU1tcENrRG5MY0N3T0NDODhRaWxrZkIxbEE?oc=5",
+      "domain": "www.japantimes.co.jp",
+      "publisher": "The Japan Times",
+      "publisher_url": "https://www.japantimes.co.jp",
       "language": "",
-      "seendate": "20261216T094115Z",
+      "seendate": "20261217T025300Z",
       "source": "GoogleNews"
     },
     {
-      "title": "US Sanctions 17 People, Six Firms, Alleging Ties to Bahamas Drug Ring",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlFBWGZGU1RlcnUwdG4zUkFIRVNOTWc3Y2tXTGMzRlFteTI2LW9saTdUc2o0d2pmX2JKcW9NUE9sanE1TFFIQVlkcjBmbFFWUC1XeGdrM1NDeC1hTXFrWmoxUllZRENRMFdka05xU00xQ0x2RHQ4aUs1YVFfR1dNemJWa3FiUnlWXzJGUFZXTWNITW5Ka0d6Q2RPU1JKcVdQcmpYQ2JJa2dIMVVHa0UzYjI4bTF4V1Nhdlc3S1NB?oc=5",
-      "domain": "www.usnews.com",
-      "publisher": "U.S. News & World Report",
-      "publisher_url": "https://www.usnews.com",
+      "title": "US imposes sanctions on Bahamas-based cocaine trafficking network",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWoxbF9haU0ydU1PV1A1TFNoZVpRNXdubGZIVWFHT09FMEJIdURZcFBfMkEwUGtHNWEtZWhTRUxES1NJbHVFQk53Mkk0SDg1WkdxSk5McTNMNm5qWlVhbHh3YnFZd2liclpFMFpRZlNCYjZtOGJnSW5OaFhuekdiQ3VLc1hzTzUwVDBpU3F2NFZzQnJOQkhHSW5mUDJoc25pOXJCRGtR?oc=5",
+      "domain": "aa.com.tr",
+      "publisher": "Anadolu Ajansı",
+      "publisher_url": "https://aa.com.tr",
       "language": "",
-      "seendate": "20261216T224400Z",
+      "seendate": "20261216T182613Z",
       "source": "GoogleNews"
     },
     {
-      "title": "ICC judge on US sanctions: The court needs Europe's help",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNWlpSG9wbFMyMnN4aGhqdHpNa3hmcHVjMDFHSlhUSmRMVURHdmZXZzBzM0VPRlN5V182ZXhXc24wZjBEZ3FmVUh4cmtsX3ZNdElEaFh4UnJYbVpXN2hCOEJwa2lmRlI4VS1FUnRpOTYybTRlU3JIRVZPVjQyTWNRY1Y4c01va3Vxb3VhUjVVcVBTTERwa2c?oc=5",
-      "domain": "www.dw.com",
-      "publisher": "DW.com",
-      "publisher_url": "https://www.dw.com",
+      "title": "EU Slaps Sanctions on Iranian State Actors Linked to Cyberattacks on Supermarkets",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX3daU1ktcWNxQjE3bzJidWFFMllJQkFhdW95U0Q5QVltaHRLSGk4NnN5RnVsTi12SmVZb0VvUzlUNVcxNlptOUNJRmlVVWZZR2wzLWhFRXQ1MlJuUTFJNUlvc3RneXhkMVBzNzdZcENoZHdrZm1wbjJkNk1RMXlCZElCamJ5dXNENGtYN2xWVUF2VUVhbi1ob3o3eUxRNzc1dl9HNkVYNkZVWnViQjloN1VNaUZtOUR5LUJ2T2tIMGNoOTdCZkVKSzc2QzJ4YmZqVWc?oc=5",
+      "domain": "www.foodmanufacturing.com",
+      "publisher": "Food Manufacturing",
+      "publisher_url": "https://www.foodmanufacturing.com",
       "language": "",
-      "seendate": "20261216T155751Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Democratic Rep. Henry Cuellar faces ethics sanctions over payments to his wife",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRlJjRENmY2oxbVhoNWp4cm1IRlZGZ2Q1U05pREVPZHhwZ2N0MWU5OVloSDh5cW1MLUNDOEVhRDU1dlVST0ZqR0pFRC16WW53MFRyTnVmMktsT2dudFlaaXpsdV8tdmFaWTVFNlJOc01zMFlIMWtEeEZCWi1pR2xzdDlqeFlHb1ZSRy1EaE95Yk1UVFhfNkVGb3VnU0ZVT19LajhMNQ?oc=5",
-      "domain": "www.dallasnews.com",
-      "publisher": "Dallas News",
-      "publisher_url": "https://www.dallasnews.com",
-      "language": "",
-      "seendate": "20261216T232615Z",
+      "seendate": "20261216T170214Z",
       "source": "GoogleNews"
     },
     {
@@ -662,16 +662,6 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xaURlSG51MnJrYm5UVUdWUGlWenpmQVhCQ1A5c25VREgyWWVXLUVxSDRfLW03bzlRM1BiYkJrWVJ2N0ZmOTRlUDlRak1lM00tSEZoU2xWdDJvQzQ?oc=5",
-      "domain": "www.bbc.com",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "language": "",
-      "seendate": "20261216T112138Z",
-      "source": "GoogleNews"
-    },
-    {
       "title": "EU states agree on new sanctions against Russia, target Moscow's answer to Starlink",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcElOa001RzlkbEpuXzVGMzVrOTZwSEdjQlZnRVBBbGxvdHRYcV9tY2toSmQ0b1dVbjZGQktTRXJBb1BGWmRSQkJOSk1yOXg1NzhGY1lfbi1kOU4yNGZtMUJfOXRhaS1IQURRMFo4cUxMX1UwVTFKUTF1WExaZGxqUlcxYmE3M0ZKaW1ST3Y2ekRsNFB0bnFuRFA0VUtFV0Y4TlJKVUJwVWs2Yy04MktKSVpUSE1vX0w5cUFUZWx1SUJ1amp0SkVLS2pWcmZ2TnpuTHByWQ?oc=5",
       "domain": "www.reuters.com",
@@ -679,6 +669,16 @@
       "publisher_url": "https://www.reuters.com",
       "language": "",
       "seendate": "20261214T174938Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xaURlSG51MnJrYm5UVUdWUGlWenpmQVhCQ1A5c25VREgyWWVXLUVxSDRfLW03bzlRM1BiYkJrWVJ2N0ZmOTRlUDlRak1lM00tSEZoU2xWdDJvQzQ?oc=5",
+      "domain": "www.bbc.com",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "language": "",
+      "seendate": "20261216T112138Z",
       "source": "GoogleNews"
     }
   ],
