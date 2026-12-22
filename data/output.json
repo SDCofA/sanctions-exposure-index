@@ -1,12 +1,14 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-22T00:23:31.301055+00:00",
-    "mode": "live",
+    "generated": "2026-12-22T13:51:04.018445+00:00",
+    "mode": "partial",
     "sources": [
       "news_articles"
     ],
-    "source_notes": [],
+    "source_notes": [
+      "News fetch failed; showing a retained sample less than 24 hours old."
+    ],
     "version": "2.0.0",
     "methodology": {
       "scope": "topical news sample",
