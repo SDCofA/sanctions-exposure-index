@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-23T22:48:29.858854+00:00",
+    "generated": "2026-12-24T05:52:44.034646+00:00",
     "mode": "live",
     "sources": [
       "news_articles"
@@ -23,11 +23,21 @@
     },
     {
       "label": "Distinct news domains",
-      "value": "43"
+      "value": "41"
     }
   ],
   "live_data": {
     "news_articles": [
+      {
+        "title": "America’s 20-Year Sanctions Strategy Is No Longer Stopping Its Adversaries",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WZWk1ZldFaV96dFBQVXdTcXQ1NVRxVU16cF81TFlMRThhSWp4azM5TU96dVdiX3Nzc3d2SEQ4cFhENVZMTUtUS2VoaFlYY3Z5dkFkSVV6VWVXUU9wX2hVTktIa3V4UzFjS0VxMDd3?oc=5",
+        "domain": "www.wsj.com",
+        "publisher": "WSJ",
+        "publisher_url": "https://www.wsj.com",
+        "language": "",
+        "seendate": "20261223T204518Z",
+        "source": "GoogleNews"
+      },
       {
         "title": "Highlight Reel: Risky Business? Financial Exclusion, Humanitarian Action & Sanctions",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSXFxTTlEN19WSnJ5eWRWMER4UG9XOUk3TEJkTnhKM2tDa0hnbjVfTkM0dWdMd2haZUVCaXQtaWZrX2ZkOTNVamU0VFpmMHR5a19MNFlrTDBFV19pbW9VSGpMTDJCaWR5ajY1c0wyaVA1YWJNbmVYUkU0WmRiQXhIV01vbGpvclVRQUVsMHdqalBpSWF2YVdreW9xTlY3Z0Y5bGlFaWk5RXEzNFdvaDk2TWFLOGVZMzNwVk1KSGpWZw?oc=5",
@@ -36,16 +46,6 @@
         "publisher_url": "https://charityandsecurity.org",
         "language": "",
         "seendate": "20261223T182717Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "The Alternative Sanctions Department with the Washington County State’s Attorney’s Office will be Closed on Monday, December 28, 2026",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcHNzWnB5azlEVU5kUmZyc2UtXzZLYlBmdXdjWEs5aFRRLUhwVVJYUXFGamFyNzNTQ2RfZkpJN0ZPakt2OVFNaUF2N0JEMXRHZ0hXajk1MTBDQXQ1SVN4X2gwTmM1OXBBeF9wOGRrLUNyczVMU2I0QVQ5ZHJqTzZPZHFaa1JDZkFJWVp1bjlwMWc1VjlJN0tQOWw2N3hjWHpSa2ZUQU96dWQ1WGNWM1RZUy1CZ1dkMUtkdTVkTGdkYVpTNzJ1NzFteENzTklOUUd4X2ZSYl9PSFRoQ0ViNUpUN0RsT2ZMV1RpQ2t3VlFETDdwdHc?oc=5",
-        "domain": "www.washco-md.net",
-        "publisher": "Washington County, MD",
-        "publisher_url": "https://www.washco-md.net",
-        "language": "",
-        "seendate": "20261223T151211Z",
         "source": "GoogleNews"
       },
       {
@@ -59,23 +59,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "America’s 20-Year Sanctions Strategy Is No Longer Stopping Its Adversaries",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WZWk1ZldFaV96dFBQVXdTcXQ1NVRxVU16cF81TFlMRThhSWp4azM5TU96dVdiX3Nzc3d2SEQ4cFhENVZMTUtUS2VoaFlYY3Z5dkFkSVV6VWVXUU9wX2hVTktIa3V4UzFjS0VxMDd3?oc=5",
-        "domain": "www.wsj.com",
-        "publisher": "WSJ",
-        "publisher_url": "https://www.wsj.com",
+        "title": "The Alternative Sanctions Department with the Washington County State’s Attorney’s Office will be Closed on Monday, December 28, 2026",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcHNzWnB5azlEVU5kUmZyc2UtXzZLYlBmdXdjWEs5aFRRLUhwVVJYUXFGamFyNzNTQ2RfZkpJN0ZPakt2OVFNaUF2N0JEMXRHZ0hXajk1MTBDQXQ1SVN4X2gwTmM1OXBBeF9wOGRrLUNyczVMU2I0QVQ5ZHJqTzZPZHFaa1JDZkFJWVp1bjlwMWc1VjlJN0tQOWw2N3hjWHpSa2ZUQU96dWQ1WGNWM1RZUy1CZ1dkMUtkdTVkTGdkYVpTNzJ1NzFteENzTklOUUd4X2ZSYl9PSFRoQ0ViNUpUN0RsT2ZMV1RpQ2t3VlFETDdwdHc?oc=5",
+        "domain": "www.washco-md.net",
+        "publisher": "Washington County, MD",
+        "publisher_url": "https://www.washco-md.net",
         "language": "",
-        "seendate": "20261222T020000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Burnley have transfer embargo lifted",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaV94bEhxa0lhLVZFR3NGd3ZFMFRvemw4YUh1bkVLcUNPTkVQckd0N0dZd1NRZ2hpQTd5N3VZNUFJN25QRDhIempVS1Fvdlk3akU1Q2N4SGNUWTRMTU1LRlFDOXJfVWRhOE1ONGRLUks2S05LX2oyeHREeEx5a19tWjU4Uk9SWHBKVHh6TDFJUjJNRzVlTmVBU3pMaE4?oc=5",
-        "domain": "sports.yahoo.com",
-        "publisher": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "language": "",
-        "seendate": "20261223T111056Z",
+        "seendate": "20261223T151211Z",
         "source": "GoogleNews"
       },
       {
@@ -86,6 +76,26 @@
         "publisher_url": "https://www.reuters.com",
         "language": "",
         "seendate": "20261222T193153Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "US judge rules part of Trump's ICC sanctions violates First Amendment",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcF91ekVYRkhzRVdQNEFQYlNRSmc5eHRkcE5DWnN1RUk0b0FJY0JxMG9zRE9ZeHFJZTc2YmNqTnFqV3hkUVotTWxESjJjSEkzVDJ4VGRKWXcwX2dRcDU0SFNjZmFySzlLM3VrcDk2R1g0RmFkeHBNYmc4WU8zajdNVHF4b0ZYV2xKUDFuSGc2ZjFQMjhtU3plTWVxN2x1VWpnaUF3RlVRdW1zQQ?oc=5",
+        "domain": "aa.com.tr",
+        "publisher": "Anadolu Ajansı",
+        "publisher_url": "https://aa.com.tr",
+        "language": "",
+        "seendate": "20261223T223527Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Burnley have transfer embargo lifted",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaV94bEhxa0lhLVZFR3NGd3ZFMFRvemw4YUh1bkVLcUNPTkVQckd0N0dZd1NRZ2hpQTd5N3VZNUFJN25QRDhIempVS1Fvdlk3akU1Q2N4SGNUWTRMTU1LRlFDOXJfVWRhOE1ONGRLUks2S05LX2oyeHREeEx5a19tWjU4Uk9SWHBKVHh6TDFJUjJNRzVlTmVBU3pMaE4?oc=5",
+        "domain": "sports.yahoo.com",
+        "publisher": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "language": "",
+        "seendate": "20261223T111056Z",
         "source": "GoogleNews"
       },
       {
@@ -109,13 +119,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU Moves To Restore Funding and Research Ties With Israel, Reconsiders Sanctions",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUWFkd0NmcG16MTJ2WVQ1d3B4VW9LaGxDTTBwMldHcWVaVmFXNU5yX05fTjVPNHFMUlRWNWs5SjM4dEYtbXFuQ2xBTWtoZEd4Z2NOdWNPTy1tSFZWYWFNZVlTRTNjRzRnN3RISDNaU0VkY1lnV3BmMUIzaXJKY1dtcXFGdmI5MWp6LVloRC14LXJ4eFhRdzVVLWdWR0NkNmdyVWhNUUhrbHpyaV9idG1TZktqcmllUQ?oc=5",
-        "domain": "themedialine.org",
-        "publisher": "The Media Line",
-        "publisher_url": "https://themedialine.org",
+        "title": "Security Council 1533 Sanctions Committee Amends One Entity on Its Sanctions List",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YZExMM1NGYXlkd3Y0NGZYWnhRT19mQUpxWk9fcWZxUW81T3NpcEVxWXRtRVk5RUVDOWJ5VHpaclN0alpxSWx5dk8tVXhyUGppTjVDSk9EQQ?oc=5",
+        "domain": "press.un.org",
+        "publisher": "UN Meetings Coverage and Press Releases",
+        "publisher_url": "https://press.un.org",
         "language": "",
-        "seendate": "20261223T170617Z",
+        "seendate": "20261222T223225Z",
         "source": "GoogleNews"
       },
       {
@@ -129,113 +139,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Zelensky’s ‘Long-Range Kinetic Sanctions’ With an Eye on Victory",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96bEpZSHNHMDJSU25DMDdNdk9OMUc3VXpxNFRHNDMzX2haa2JrclpHempBNlItbkI5c2g3TzRTX3I5UHBCRk1zcS1nRDA4VDg?oc=5",
-        "domain": "www.kyivpost.com",
-        "publisher": "Kyiv Post",
-        "publisher_url": "https://www.kyivpost.com",
+        "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzFHdVVNaDZ3X3c4S1Z3dnhiRkRvbXg1elg3QUI2ZmdRY1oySjluWGY4cVB5LVctX3o1QzE0QzAwbno3cEZkRlBub2wyNmJpc2RWREs1d283TkNxQ1JGUzY0bDJuWW80ZWd2OHpUNmpRM0JFMmc0dWhHNzB1S2c2MVNJZTNfNFVXM1VQcmRueUYzd3dYZEVUNjEtbWtqRVhaOFJVaGoyRWZYVTNB0gGyAUFVX3lxTE5QVzZXTWlxa1I0Vk1xQWRqUjNPWDE0OGN6dmtCa252dDI5a2x2Ymw4RjZGUDVlLTVMZFNGUVlfWFZFNGNXNmdfejF5d0U2T1YwSVlHWVVwRnlicmlPUm0ySHdmZ09Zc09pUHZwMUJQY2FRS2pMbkNiekdJTkpFM3JRNXM0cWNUdDA5NmI1U0F3cUtLd2h0RjVUNGdjeVJIcWNsQ3hFRy1aVkJRWDRUYlJ3S2c?oc=5",
+        "domain": "www.aljazeera.com",
+        "publisher": "Al Jazeera",
+        "publisher_url": "https://www.aljazeera.com",
         "language": "",
-        "seendate": "20261223T142624Z",
+        "seendate": "20261218T230157Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Sanctions Watch December 2026: Cuba, Russia, Iran, and More",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ONVhoNl9nbWl4eFViR0hTbWZBMWNibTd3VGFRX2RtN2p0em5FXzFHYWhTb0paX2VXNWRtaU5TaVptWV81YnFQclp3ZWhlNHVwa2FTWTdVSlNLbjctcC1oaVluc1M1M2lzUE14Tw?oc=5",
-        "domain": "cepr.net",
-        "publisher": "Center for Economic and Policy Research",
-        "publisher_url": "https://cepr.net",
+        "title": "EU Moves To Restore Funding and Research Ties With Israel, Reconsiders Sanctions",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUWFkd0NmcG16MTJ2WVQ1d3B4VW9LaGxDTTBwMldHcWVaVmFXNU5yX05fTjVPNHFMUlRWNWs5SjM4dEYtbXFuQ2xBTWtoZEd4Z2NOdWNPTy1tSFZWYWFNZVlTRTNjRzRnN3RISDNaU0VkY1lnV3BmMUIzaXJKY1dtcXFGdmI5MWp6LVloRC14LXJ4eFhRdzVVLWdWR0NkNmdyVWhNUUhrbHpyaV9idG1TZktqcmllUQ?oc=5",
+        "domain": "themedialine.org",
+        "publisher": "The Media Line",
+        "publisher_url": "https://themedialine.org",
         "language": "",
-        "seendate": "20261223T140747Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Security Council 1533 Sanctions Committee Amends One Entity on Its Sanctions List",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YZExMM1NGYXlkd3Y0NGZYWnhRT19mQUpxWk9fcWZxUW81T3NpcEVxWXRtRVk5RUVDOWJ5VHpaclN0alpxSWx5dk8tVXhyUGppTjVDSk9EQQ?oc=5",
-        "domain": "press.un.org",
-        "publisher": "UN Meetings Coverage and Press Releases",
-        "publisher_url": "https://press.un.org",
-        "language": "",
-        "seendate": "20261222T223225Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Today in History January 2 | 1974, Arab Oil Embargo, Energy Crisis, National Speed Limit, & United States",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVF6MEFGU1VzdzhvaVp1ejhWLVVoQXhlejBCUDdUT3NVaDhOM0R4QmpoOWsyeUtXLUhmdzNWRDFLeF9mWUwzaXVKb0I2ZzBvQV8xM2JCRGtqUVhhMUhELWVYUk9JaWJFU1g3SVZtNUFRUHhsYTA2ZzZqazB4ZGdJdG9GdkVDQWlmbGNrYllfTUdZaXF4eGYtaA?oc=5",
-        "domain": "www.britannica.com",
-        "publisher": "Britannica",
-        "publisher_url": "https://www.britannica.com",
-        "language": "",
-        "seendate": "20261223T193128Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "North Korean labor in Russia and the diplomatic cost of European sanctions",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOXNZU18wN2hXZXZ6dXd4YlZGRGUxd3BGUUIzZHFzUGFpNTdybTYtMUJSMzJTUnFJOFY0OW9PMnhEQ21Ja3M1dUpEbnJwcWJ1VEJxR3Q3amRJT2RiV3lfaThoc25mRXl1Q0JRaWVpc2FPQ096ZDBERThPdlBGZjlRc2JCVjhtNGd6dy1rQS1pV0E0T3dsRHlHVWhTaG14ZjdYdmt0ZDk2VW9HZw?oc=5",
-        "domain": "www.nknews.org",
-        "publisher": "NK News",
-        "publisher_url": "https://www.nknews.org",
-        "language": "",
-        "seendate": "20261223T022121Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Poland's president just vetoed a law against Russia's sanctions cheats, and a minister says he picked the wrong side",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQVBIVXAxQjYtYmE5YXViWFlLQkhYZllZZmY1QzdTTEowYzltWk9ZaTd3NmZ5dWhsX0dQNzJwamUybmhrdzJnTDBkZU1WWHYyT3RiMVdSUUxSTHEyVHNHa0p5anBRUUFQbHhwUHhaV3Y4NzJKVFdRdmdiSm44MGI5NVZrNXo4YWtKUGdvblItcnYxX2ZsWHU0YUY0OW5zOTlIakRGTVA0MGNreVlhT1VNU1A3QklSTm5YNG1IS1hKeWptNmJYS290OUF6dkc1bE9FZld5OTlXOVVKem5udTdIRzlFcl9aNnB5?oc=5",
-        "domain": "euromaidanpress.com",
-        "publisher": "Euromaidan Press",
-        "publisher_url": "https://euromaidanpress.com",
-        "language": "",
-        "seendate": "20261223T123934Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "China rejects new US sanctions on Iran, vows to protect its companies’ interests",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSEFlNVZzQ0h4UGRya094QnVqZWNWOTRma3Y2ZkxpVXdqNkZsRVBWVEpTdzRDbGVyX0E3MW5GUHE0VWpOOUNuajZSQnhJdnhic0hsWGs1MVRCUV9SeGJOMHBvRTRSQXB5UFpYNlUzUXhHWXhUaDV2Mnh2NUppV2NuMWIxYk1UdnZnNzV4bmVpUDUtZGpYNGFzc29zNHp1SXVNUXphZ0VFeE9BNG1KNEVvMG5ocUxlY1I5M0lFUlVlVdIBxAFBVV95cUxPV0JFYkNjR3M4a0hCLUVySFRhTWJPSXJlZE1TcjBMal9YS3hTdnJXSjd0eTFiVUpBWlQxQVBzdmo3WVY3bHRreHVia0Y5eHlVdXloandPTktydk9VckcwQ2tMZlVQUlVlckZFZVEtcjVhU09DbFF1bmppTGxyamxBZmlnUFpGYWcyMC1RS2JVb1I1UjRIal95QUgxLUVlbElwdlNURnJVaVEwZG9zQnh5eXV3SnY5bl9Ienl5bWZfck1aNnph?oc=5",
-        "domain": "www.middleeastmonitor.com",
-        "publisher": "Middle East Monitor",
-        "publisher_url": "https://www.middleeastmonitor.com",
-        "language": "",
-        "seendate": "20261223T145400Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "U.S. Economic Sanctions Haven’t Fazed Its Global Adversaries",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWFpLVRNY1dxcVJsNkRuaklnWWpOTEJYU0RvMDFrcGdXdDFUZ0t1UDhwYXJHWC0yQ3c5QkktSklacEZWV1hSSHJtdWcwU1pWakFFdEdxcGMzc21GN1B0YkFGVFRwU2dhdFVvSm41QzFLTENfYjlnTE4zSGx4eGx3UDhvSnliUDZiRUlyWi04SFZnYTdlS1FqMVZYT1Jqc3VCTXI0ZGh0QzE?oc=5",
-        "domain": "www.wsj.com",
-        "publisher": "WSJ",
-        "publisher_url": "https://www.wsj.com",
-        "language": "",
-        "seendate": "20261223T113600Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Burnley have EFL transfer embargo lifted after filing late accounts",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObkRfckU4SXZ5YjBPWjM3SXRkSktZaFVoX0h1ak1DWGxmR0QtM0xBMF9DOXFjbVNhb3FjM0VHdHYtRXI2V2xzeDZmNVVpZENqeU0zTUdOdlJJRTVxemd4NEFFdWR6VFlCT05xTEs4NG9fV2ZSTXRlSnFhU244Q09aTzc4OTVZUXdYNjlhYk1ubWc0ZWRpNkt2SXRrUGFSTXRzSmc?oc=5",
-        "domain": "sports.yahoo.com",
-        "publisher": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "language": "",
-        "seendate": "20261223T121335Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US Treasury lifts sanctions on six companies and nine tankers",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
-        "language": "",
-        "seendate": "20261219T091743Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Persia Internat'l Bank Administrators Given Sanctions License",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcllCWUlSa3pYTHVfeEJzNERHcmJqYjhwTjgtaTcwOVUtelZYanJaT3FrblpoeEVnbVRJRTlXVnk5VlpEY2FZejJ6OXhfZ1lHY1hwRlNNSlIyR0ZsMHJZQjZhakNTUUY5UHgyQWw0ZWxqNGdQdlZ1aW1JRkVEbHhMd2ZuZHZhQjBlbVFZYVEtYlBoaXpkTHBsXzRqRWs0R25KMUxj0gFWQVVfeXFMUElWeHd4R1hRVmY5eks4OUljSEVXQkw5UllqR0YtY01INHZSU2s2RG1aOGNCTlRBcFBmVUFrcmRPa3ZLY21ZVUhXMWFmN3hqdzdZdHpKYmc?oc=5",
-        "domain": "www.law360.com",
-        "publisher": "Law360",
-        "publisher_url": "https://www.law360.com",
-        "language": "",
-        "seendate": "20261223T175403Z",
+        "seendate": "20261223T170617Z",
         "source": "GoogleNews"
       },
       {
@@ -246,6 +166,16 @@
         "publisher_url": "https://www.artnews.com",
         "language": "",
         "seendate": "20261221T175600Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Sanctions Watch December 2026: Cuba, Russia, Iran, and More",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ONVhoNl9nbWl4eFViR0hTbWZBMWNibTd3VGFRX2RtN2p0em5FXzFHYWhTb0paX2VXNWRtaU5TaVptWV81YnFQclp3ZWhlNHVwa2FTWTdVSlNLbjctcC1oaVluc1M1M2lzUE14Tw?oc=5",
+        "domain": "cepr.net",
+        "publisher": "Center for Economic and Policy Research",
+        "publisher_url": "https://cepr.net",
+        "language": "",
+        "seendate": "20261223T140747Z",
         "source": "GoogleNews"
       },
       {
@@ -269,23 +199,53 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzFHdVVNaDZ3X3c4S1Z3dnhiRkRvbXg1elg3QUI2ZmdRY1oySjluWGY4cVB5LVctX3o1QzE0QzAwbno3cEZkRlBub2wyNmJpc2RWREs1d283TkNxQ1JGUzY0bDJuWW80ZWd2OHpUNmpRM0JFMmc0dWhHNzB1S2c2MVNJZTNfNFVXM1VQcmRueUYzd3dYZEVUNjEtbWtqRVhaOFJVaGoyRWZYVTNB0gGyAUFVX3lxTE5QVzZXTWlxa1I0Vk1xQWRqUjNPWDE0OGN6dmtCa252dDI5a2x2Ymw4RjZGUDVlLTVMZFNGUVlfWFZFNGNXNmdfejF5d0U2T1YwSVlHWVVwRnlicmlPUm0ySHdmZ09Zc09pUHZwMUJQY2FRS2pMbkNiekdJTkpFM3JRNXM0cWNUdDA5NmI1U0F3cUtLd2h0RjVUNGdjeVJIcWNsQ3hFRy1aVkJRWDRUYlJ3S2c?oc=5",
-        "domain": "www.aljazeera.com",
-        "publisher": "Al Jazeera",
-        "publisher_url": "https://www.aljazeera.com",
+        "title": "U.S. Economic Sanctions Haven’t Fazed Its Global Adversaries",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWFpLVRNY1dxcVJsNkRuaklnWWpOTEJYU0RvMDFrcGdXdDFUZ0t1UDhwYXJHWC0yQ3c5QkktSklacEZWV1hSSHJtdWcwU1pWakFFdEdxcGMzc21GN1B0YkFGVFRwU2dhdFVvSm41QzFLTENfYjlnTE4zSGx4eGx3UDhvSnliUDZiRUlyWi04SFZnYTdlS1FqMVZYT1Jqc3VCTXI0ZGh0QzE?oc=5",
+        "domain": "www.wsj.com",
+        "publisher": "WSJ",
+        "publisher_url": "https://www.wsj.com",
         "language": "",
-        "seendate": "20261218T230157Z",
+        "seendate": "20261223T113600Z",
         "source": "GoogleNews"
       },
       {
-        "title": "In Iran, war and U.S. sanctions lead to medicine shortages",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOblRBcFVjblZyUDhQZ3VLSEV3Y1czUnlOeDRMYUlzdTdNNXJ6dF9fUF9RTEpQcUdHLVZKWUQxamRydGZwTTQzNWUxWTlFZDBmckFVRDVnZS01aDRZbVZjaWc4cGl2Qk1GMW1Makd2alVIYXVGYlMtcHdlSXlUWWNvdHA2TDBCQjZHcVRYVzF1SWFGNDlWTWNtMU5iSmVWYlFVcXBV?oc=5",
-        "domain": "www.npr.org",
-        "publisher": "NPR",
-        "publisher_url": "https://www.npr.org",
+        "title": "US Treasury lifts sanctions on six companies and nine tankers",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
+        "domain": "www.reuters.com",
+        "publisher": "Reuters",
+        "publisher_url": "https://www.reuters.com",
         "language": "",
-        "seendate": "20261221T220145Z",
+        "seendate": "20261219T091743Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Burnley have EFL transfer embargo lifted after filing late accounts",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObkRfckU4SXZ5YjBPWjM3SXRkSktZaFVoX0h1ak1DWGxmR0QtM0xBMF9DOXFjbVNhb3FjM0VHdHYtRXI2V2xzeDZmNVVpZENqeU0zTUdOdlJJRTVxemd4NEFFdWR6VFlCT05xTEs4NG9fV2ZSTXRlSnFhU244Q09aTzc4OTVZUXdYNjlhYk1ubWc0ZWRpNkt2SXRrUGFSTXRzSmc?oc=5",
+        "domain": "sports.yahoo.com",
+        "publisher": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "language": "",
+        "seendate": "20261223T121335Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "U.S. sanctions lose force as North Korea, China, Russia, Iran align",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON3RPUU1zU1FMd0k5eTlQVTdyTUh3Z0FTYllXTnU1MGdfNE1Rd0Y3eVV1ZFQyQlVBU2FZSWp4Vkl5SmhSWGV3aEk3WUhMb0VWQ0phUFV5Y3N4eGNfQjBwQnZDSXpQYWlXbGo5RzUtZWZGd250a3V1MGpFWVVOMWhqLWRTd2tHRm04Wm440gGQAUFVX3lxTE82Q05rdWo2R19Uc1dtWjRoTWRYbDQ4TWNOdF9EdmU5VmdOR3RCMFBYTE5LcnRuUmtpNVNIdkJiTXdYZnRreUtaWFVWb2dyQWk1RFN4Z3ZSRkZ1OUlCUW8zZUZBMGNCQXBCOGMwUk9vQmpXNXNhTHRCTWNiYW14TGV3emhkQWIwMXZsYmgwY2Ixag?oc=5",
+        "domain": "www.upi.com",
+        "publisher": "upi",
+        "publisher_url": "https://www.upi.com",
+        "language": "",
+        "seendate": "20261223T230152Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Zelensky’s ‘Long-Range Kinetic Sanctions’ With an Eye on Victory",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96bEpZSHNHMDJSU25DMDdNdk9OMUc3VXpxNFRHNDMzX2haa2JrclpHempBNlItbkI5c2g3TzRTX3I5UHBCRk1zcS1nRDA4VDg?oc=5",
+        "domain": "www.kyivpost.com",
+        "publisher": "Kyiv Post",
+        "publisher_url": "https://www.kyivpost.com",
+        "language": "",
+        "seendate": "20261223T142624Z",
         "source": "GoogleNews"
       },
       {
@@ -299,6 +259,16 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Today in History January 2 | 1974, Arab Oil Embargo, Energy Crisis, National Speed Limit, & United States",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVF6MEFGU1VzdzhvaVp1ejhWLVVoQXhlejBCUDdUT3NVaDhOM0R4QmpoOWsyeUtXLUhmdzNWRDFLeF9mWUwzaXVKb0I2ZzBvQV8xM2JCRGtqUVhhMUhELWVYUk9JaWJFU1g3SVZtNUFRUHhsYTA2ZzZqazB4ZGdJdG9GdkVDQWlmbGNrYllfTUdZaXF4eGYtaA?oc=5",
+        "domain": "www.britannica.com",
+        "publisher": "Britannica",
+        "publisher_url": "https://www.britannica.com",
+        "language": "",
+        "seendate": "20261223T193128Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Chile threatens sanctions over mining spill",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkRJZWtpZXRPeTBYWHVoQlBNTE4xVzNsWDY4YTV1S3ZVaEg0Ri1ndi1Nb0FpNm14TnYxRTVuZi10Y2RIc0p4YUFMb25IYVN1TzlHMmh4SV85Z2YzN1NZQXBHTEk5ZzJDeExZdkhySmQ2ZlhLZmd1TUxmdTFBYnRoeUJpWm5ySmtiTTlTTlBRMA?oc=5",
         "domain": "www.semafor.com",
@@ -309,13 +279,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Billionaire Roman Abramovich Accused of Helping Russia Skirt Sanctions",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUd5UjlWMnRURmdwWVBzU0xSWnJhdGdyMmEyY1BEZnZES0J0R1RTTVlKdmtGUHpJZ0lQaVgxOG80OEhrOXF4cGM4YnIyZElCZzBBMkYyYUJsT0tpeFlSTU1aSE9vTTNxcGlRWjV2bWdkWS15RWFLLU5WcEt0X3ZieDdhSERJckpoWjV6endQRUlENENPWWZXWQ?oc=5",
-        "domain": "www.artforum.com",
-        "publisher": "Artforum",
-        "publisher_url": "https://www.artforum.com",
+        "title": "In Iran, war and U.S. sanctions lead to medicine shortages",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOblRBcFVjblZyUDhQZ3VLSEV3Y1czUnlOeDRMYUlzdTdNNXJ6dF9fUF9RTEpQcUdHLVZKWUQxamRydGZwTTQzNWUxWTlFZDBmckFVRDVnZS01aDRZbVZjaWc4cGl2Qk1GMW1Makd2alVIYXVGYlMtcHdlSXlUWWNvdHA2TDBCQjZHcVRYVzF1SWFGNDlWTWNtMU5iSmVWYlFVcXBV?oc=5",
+        "domain": "www.npr.org",
+        "publisher": "NPR",
+        "publisher_url": "https://www.npr.org",
         "language": "",
-        "seendate": "20261222T170737Z",
+        "seendate": "20261221T220145Z",
         "source": "GoogleNews"
       },
       {
@@ -329,6 +299,46 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Billionaire Roman Abramovich Accused of Helping Russia Skirt Sanctions",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUd5UjlWMnRURmdwWVBzU0xSWnJhdGdyMmEyY1BEZnZES0J0R1RTTVlKdmtGUHpJZ0lQaVgxOG80OEhrOXF4cGM4YnIyZElCZzBBMkYyYUJsT0tpeFlSTU1aSE9vTTNxcGlRWjV2bWdkWS15RWFLLU5WcEt0X3ZieDdhSERJckpoWjV6endQRUlENENPWWZXWQ?oc=5",
+        "domain": "www.artforum.com",
+        "publisher": "Artforum",
+        "publisher_url": "https://www.artforum.com",
+        "language": "",
+        "seendate": "20261222T170737Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "China rejects new US sanctions on Iran, vows to protect its companies’ interests",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSEFlNVZzQ0h4UGRya094QnVqZWNWOTRma3Y2ZkxpVXdqNkZsRVBWVEpTdzRDbGVyX0E3MW5GUHE0VWpOOUNuajZSQnhJdnhic0hsWGs1MVRCUV9SeGJOMHBvRTRSQXB5UFpYNlUzUXhHWXhUaDV2Mnh2NUppV2NuMWIxYk1UdnZnNzV4bmVpUDUtZGpYNGFzc29zNHp1SXVNUXphZ0VFeE9BNG1KNEVvMG5ocUxlY1I5M0lFUlVlVdIBxAFBVV95cUxPV0JFYkNjR3M4a0hCLUVySFRhTWJPSXJlZE1TcjBMal9YS3hTdnJXSjd0eTFiVUpBWlQxQVBzdmo3WVY3bHRreHVia0Y5eHlVdXloandPTktydk9VckcwQ2tMZlVQUlVlckZFZVEtcjVhU09DbFF1bmppTGxyamxBZmlnUFpGYWcyMC1RS2JVb1I1UjRIal95QUgxLUVlbElwdlNURnJVaVEwZG9zQnh5eXV3SnY5bl9Ienl5bWZfck1aNnph?oc=5",
+        "domain": "www.middleeastmonitor.com",
+        "publisher": "Middle East Monitor",
+        "publisher_url": "https://www.middleeastmonitor.com",
+        "language": "",
+        "seendate": "20261223T145400Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Persia Internat'l Bank Administrators Given Sanctions License",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcllCWUlSa3pYTHVfeEJzNERHcmJqYjhwTjgtaTcwOVUtelZYanJaT3FrblpoeEVnbVRJRTlXVnk5VlpEY2FZejJ6OXhfZ1lHY1hwRlNNSlIyR0ZsMHJZQjZhakNTUUY5UHgyQWw0ZWxqNGdQdlZ1aW1JRkVEbHhMd2ZuZHZhQjBlbVFZYVEtYlBoaXpkTHBsXzRqRWs0R25KMUxj0gFWQVVfeXFMUElWeHd4R1hRVmY5eks4OUljSEVXQkw5UllqR0YtY01INHZSU2s2RG1aOGNCTlRBcFBmVUFrcmRPa3ZLY21ZVUhXMWFmN3hqdzdZdHpKYmc?oc=5",
+        "domain": "www.law360.com",
+        "publisher": "Law360",
+        "publisher_url": "https://www.law360.com",
+        "language": "",
+        "seendate": "20261223T175403Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Poland's president just vetoed a law against Russia's sanctions cheats, and a minister says he picked the wrong side",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQVBIVXAxQjYtYmE5YXViWFlLQkhYZllZZmY1QzdTTEowYzltWk9ZaTd3NmZ5dWhsX0dQNzJwamUybmhrdzJnTDBkZU1WWHYyT3RiMVdSUUxSTHEyVHNHa0p5anBRUUFQbHhwUHhaV3Y4NzJKVFdRdmdiSm44MGI5NVZrNXo4YWtKUGdvblItcnYxX2ZsWHU0YUY0OW5zOTlIakRGTVA0MGNreVlhT1VNU1A3QklSTm5YNG1IS1hKeWptNmJYS290OUF6dkc1bE9FZld5OTlXOVVKem5udTdIRzlFcl9aNnB5?oc=5",
+        "domain": "euromaidanpress.com",
+        "publisher": "Euromaidan Press",
+        "publisher_url": "https://euromaidanpress.com",
+        "language": "",
+        "seendate": "20261223T123934Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Burnley placed under transfer embargo by EFL after late filing of accounts",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2hDa1VyMzhhQ0NkRHNKQUdnbVpwbXpaRDVkQ2pUeGRUak9iU1kyTVBfSUYybl9wNkxEMnE4UXV4TVdYWTZnVTY4VGlPeU9tMXd2YkcyZmc0Q0Jsb2Z2VDlueGEzUzJPWHRoQy12TFROazBqeEliRlowWTE1WVRLbDl4VUlrRFcx?oc=5",
         "domain": "www.nytimes.com",
@@ -339,33 +349,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Sanctions now cover a fifth of global crude tanker capacity",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc0psbEE5NmM4YTM3bkJSS1RGZ3QtUkZsenVWRWUyNUZyZU95MHpjYkZCek9STnc2MHpKbl91dkgxUElvai1jcFdnMUFvV2dmZ0piTTRjcEhpQU95QXF2TG92UURselNaaEVGd09XS0U3cFhpQUpBcmwtZlpsWVl5cEpTNDB6Q2pwZkE?oc=5",
-        "domain": "splash247.com",
-        "publisher": "Splash247",
-        "publisher_url": "https://splash247.com",
+        "title": "North Korean labor in Russia and the diplomatic cost of European sanctions",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOXNZU18wN2hXZXZ6dXd4YlZGRGUxd3BGUUIzZHFzUGFpNTdybTYtMUJSMzJTUnFJOFY0OW9PMnhEQ21Ja3M1dUpEbnJwcWJ1VEJxR3Q3amRJT2RiV3lfaThoc25mRXl1Q0JRaWVpc2FPQ096ZDBERThPdlBGZjlRc2JCVjhtNGd6dy1rQS1pV0E0T3dsRHlHVWhTaG14ZjdYdmt0ZDk2VW9HZw?oc=5",
+        "domain": "www.nknews.org",
+        "publisher": "NK News",
+        "publisher_url": "https://www.nknews.org",
         "language": "",
-        "seendate": "20261223T205806Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "European People’s Party calls for EU sanctions against those persecuting Christians",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbjdzcV9FelJFV2pHZGJzbEpzYVF6TXdzZy1zVDMta0Zadm1mQzdEZHRYQVNydThHd1JQOGxBTmVsaUkyZjg4OS1Nb2wya3ZCY1pBTGJMRkx1eXdYRkdlTVdxN1cxZk95am84R29TQXBTMXdPMHNVTzhrZXA4VDVBOE10RmxHRjM4TU1DeG12YWFOaWRNTGZSSWg0ellyaEgwNXJFTUp6d0VDS1pfWE9ESmRkZDZCS0MwcGpJelJhRGhXS3ItWWc?oc=5",
-        "domain": "www.thecatholicthing.org",
-        "publisher": "The Catholic Thing",
-        "publisher_url": "https://www.thecatholicthing.org",
-        "language": "",
-        "seendate": "20261223T050553Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Trump Seeks Sanctions Against BBC After Judge Rebukes Both Sides",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45cThlVDBsLWNuMElfaXZDRDVNLUVVb1IzYVNHV05XTnNhaDJLOEhwUVJuLTNYbHJtNmN4M2lCbUtsWUxCc3lLNE5lQW44T0tBZElFdk1CM2xsOUxvZFUzMFJqa0thZzcyQlRhQm15VVpXVjBK?oc=5",
-        "domain": "www.newsweek.com",
-        "publisher": "Newsweek",
-        "publisher_url": "https://www.newsweek.com",
-        "language": "",
-        "seendate": "20261221T131200Z",
+        "seendate": "20261223T022121Z",
         "source": "GoogleNews"
       },
       {
@@ -379,13 +369,93 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Fencing events moved from Europe over EU sanctions on Russia",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNElQRVlsVFhVRUNEWVpIYkVpTHgyekJlblFVVU9ZTWZBRFhqUHZ0bnpEX3pFRUhpVTVPNGtGTUR0Ykxtc1pBbnpJakV1NFBxMUtsUkxRWi05VFQxQllCSVBRclRadU5VdVNNSXhfd3NtWXc4cldieUwxVzdjR1lpb3VDUnhQcm5ORnJNR2Z0TzRRUFNkcWV1aFpkUXRVQW9KN2xVdkxrN0wyMkhYM1JXRWtWajRtUEJzd2pPQVZVWmVER3F3Mk5KaXVWbkkzTVE?oc=5",
-        "domain": "www.lemonde.fr",
-        "publisher": "Le Monde.fr",
-        "publisher_url": "https://www.lemonde.fr",
+        "title": "Trump Seeks Sanctions Against BBC After Judge Rebukes Both Sides",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45cThlVDBsLWNuMElfaXZDRDVNLUVVb1IzYVNHV05XTnNhaDJLOEhwUVJuLTNYbHJtNmN4M2lCbUtsWUxCc3lLNE5lQW44T0tBZElFdk1CM2xsOUxvZFUzMFJqa0thZzcyQlRhQm15VVpXVjBK?oc=5",
+        "domain": "www.newsweek.com",
+        "publisher": "Newsweek",
+        "publisher_url": "https://www.newsweek.com",
         "language": "",
-        "seendate": "20261223T083852Z",
+        "seendate": "20261221T131200Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Alabama lawyers appeal judge-shopping sanctions in case over transgender medical care",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRlBMeWZXODBJT0J3OGlGVzEzOUthWEJuNDRDTHppeUEwcXVCTko0ZnZmU0VyY1JOSUFkdzQzSi03NFVPcUMzRUZZb09zb1JkTGhNaDVJU0pGR3kwSEVJYnpTSDUzUTdySE01cmhvbENXZEhWQTkwQWdyamtVN1lRaDVGOEs3ellEUGhnRkFTOGlmX0cwdmlmUW1SckhEWkkzRmdvTkIxQ0RmSnVUbGN6bktaX3dSM1JxN2pvMXhqc3g?oc=5",
+        "domain": "www.alreporter.com",
+        "publisher": "Alabama Political Reporter",
+        "publisher_url": "https://www.alreporter.com",
+        "language": "",
+        "seendate": "20261222T123000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Sanctions now cover a fifth of global crude tanker capacity",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc0psbEE5NmM4YTM3bkJSS1RGZ3QtUkZsenVWRWUyNUZyZU95MHpjYkZCek9STnc2MHpKbl91dkgxUElvai1jcFdnMUFvV2dmZ0piTTRjcEhpQU95QXF2TG92UURselNaaEVGd09XS0U3cFhpQUpBcmwtZlpsWVl5cEpTNDB6Q2pwZkE?oc=5",
+        "domain": "splash247.com",
+        "publisher": "Splash247",
+        "publisher_url": "https://splash247.com",
+        "language": "",
+        "seendate": "20261223T205806Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Why Proposed Date for Man City Sanctions Could Be Wrong",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43cEZCaTk0d1NxUW0tVmdJbFBUZGk1d2d6U3BhVjE0YWVuOGZOU0NmVVZqbkhUM2Z5YzJoMWdaSFZkRmlWaXZNbW44MTZtbmdlWHNwNC0tZ3hES19aVHQyNGhDVXk4VWxaQ2k5WlRyWTE2X2RYQ0JB?oc=5",
+        "domain": "www.si.com",
+        "publisher": "Sports Illustrated",
+        "publisher_url": "https://www.si.com",
+        "language": "",
+        "seendate": "20261222T112535Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Eisenkot and Burnham seek closer ties despite UK sanctions",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnNnBGbEVULUJVeDZSU3A3YjdLZk9veHJKenc5UmVIQU1IRGl2amMxZUtZR1dJaWZXTmVQSE5mRndELVRUOUpXMHN5b1JYY2VhY1dYWkR6cGZQdw?oc=5",
+        "domain": "www.israelnationalnews.com",
+        "publisher": "Israel National News",
+        "publisher_url": "https://www.israelnationalnews.com",
+        "language": "",
+        "seendate": "20261224T032611Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "European Aquatics Responds To EU Sanctions Against Russia",
+        "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxOQ1ExR2EtUVJQYm1qTHIxUk9ZVEhTNFZfNWl2dG80aE5rLXYwVGlKR1ZLVktBM1c3YVZqdW9QYU83OHJfRkpmZGFpVjFhcy15by1lLV8zV3JjOGhZRnFVZVR0Wi1CZ3U3V2ZZdTduOUJVWlRNVGZ6THQ3VzVZNnZaVHNLMEZBaUpvWWdscEszMm1YR2g4clVNWkxCeno2bWU0OHdWeHM2bkZub0FTTWZ5NWN1OUFlbkYtem1oLTNuaDN4TEc0MHA1UmNfV3Y3YUVUV2hJS1YtODB1V0VCay1kU3NwTUxpUGdUSENwcU1HMHMwN0c1WUk0VjNJa01leFBSM3VRM0lpMGs3ckVTQjJicGhQdnNwQm8wYTFPM2l5UTVSYjdLci04cDJSdFdzeUxJX0QzaFZqRGpidlRMWVVpWS1GdllVZXdWN2oyeFZZeDFUQnk4MENOMm1FamNjX2NOTlBrZWZtaGJhcG9HZkQtTWROc3lNWC1XNHV0QlQxN0tRUEF5ZzB6OEJkeG5CRmt3ZGRTMmZlX0MxeEo1X2JiYkx1Qk5xZ29acHN6LUJnc2FzMWFVNkR4NGxPTmpzVDRlQl9JM2JvTE95TXRxNVNVWVpicFA2MEdCTDdDU1BfNlg0RThncXhuR0p5c3BwbEtiSWhKVjVmV3JGRG00UmxvRXU0UXFkNXh3VllHNm9FSlBOSTNkR3E0?oc=5",
+        "domain": "www.swimmingworldmagazine.com",
+        "publisher": "Swimming World",
+        "publisher_url": "https://www.swimmingworldmagazine.com",
+        "language": "",
+        "seendate": "20261224T000800Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Record Crypto Sanctions Failed to Stem $59.9 Billion in Flows to Blacklisted Entities This Year",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZZGNSeWl2ME9PYjEtOENVd0ZIU0xyeXg2YmlTMzUwLXVmU0RHanVZOWd2Z1hqZjFsc1BVR2ZTZjhpME4xeDc1NXA3UllYYmRZbnhqSA?oc=5",
+        "domain": "en.bloomingbit.io",
+        "publisher": "bloomingbit",
+        "publisher_url": "https://en.bloomingbit.io",
+        "language": "",
+        "seendate": "20261224T013053Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Security Council Sanctions Committee concerning South Sudan Discusses Interim Report of Panel of Experts",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvZi1LRVpMU1M1alFHdm10V1E2RldKUUpMUUQ3RXkxMkItYmdIOUlhS1drNzNaMmR2djFQeU9VejNtSURPandySzJmTmFUeGdWZFU3Qk5CTQ?oc=5",
+        "domain": "press.un.org",
+        "publisher": "UN Meetings Coverage and Press Releases",
+        "publisher_url": "https://press.un.org",
+        "language": "",
+        "seendate": "20261221T050000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "International Fencing Federation moves tournaments out of EU over Russia sanctions",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXN6VWlFR3NlNEtaX2dVdGk4ZFlsSENGODFYQlM2TVNLc0xZV2tLdDZqd01ZcTdtRDlHYTg0Rk95dVBnRHFvLURKQ2dkTXlUd3JrakdUR2JIczBUYWE4aTNub3M3bXFsSWR3WDhKbmFUUGNSUmk2SkphSnFjYUZWcVVmQWtxNzI5MXljVEhKODVVNWU0TVZPdVF4a2JIeW9lV1JIc1hsUXZUVUZWNENUWQ?oc=5",
+        "domain": "kyivindependent.com",
+        "publisher": "The Kyiv Independent",
+        "publisher_url": "https://kyivindependent.com",
+        "language": "",
+        "seendate": "20261223T001100Z",
         "source": "GoogleNews"
       },
       {
@@ -396,6 +466,36 @@
         "publisher_url": "https://www.wsj.com",
         "language": "",
         "seendate": "20261223T133000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "“The NCAA’s silence has been deafening” - Lawyer demands sanctions against Rowan and Iowa State in Seth Clevenger doping scandal",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNckFCWjJDVk1aNjNOZUtlTHROZ1FzWVZhZG96dDBLbWNwR3VaMEYyQnJldkliNzhfdjRiVUN5azB2QUE3QjRFSFpFTFVha200TW4yRlBtN3IwYWwxWVBpcWpURHFnSTVGdlhVTUxxT25aMnp2dUZKTjYzdVdGNFJ2a2Q4UXltTGd2ZExaR1FkMnlScHhUeUFJOGg5NVRXSkgzSXpSTno1UWJFNjhJNjFxZzRJcUk1MFJUTmp6WEttc1l2cFktWWRhR1BCUVBqUFJYQXhJcWJEVkk1VnBycUttaTFHLXB5ZVF2eEtDUUp5MTEzR00?oc=5",
+        "domain": "www.letsrun.com",
+        "publisher": "LetsRun.com",
+        "publisher_url": "https://www.letsrun.com",
+        "language": "",
+        "seendate": "20261223T203749Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Why are tensions high between the US and Cuba right now?",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYW1MTW5TaV9sSUhOeDJyZ2pBblFzS0JGb0NnamI4QVRNZXMtZXVDUXo2ZG1HNlVLbUpwbV9kSHZFOFU0RlRDWlZrV21xMl8wb2JWUHRrNkdNSjA?oc=5",
+        "domain": "www.bbc.com",
+        "publisher": "BBC",
+        "publisher_url": "https://www.bbc.com",
+        "language": "",
+        "seendate": "20261223T145802Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Burnley: Championship club under EFL transfer embargo for filing accounts late",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1USnp2cDdibldwamdIemRteEMxaDBDWDdrQU5sMl96SXhubHdydFNwb0ExQ1BZendYQmhPcHR1Z3NXV3ZSRTZUc1pZUjFaU0tVdFlXRWVYay02OUhLOUN6ZzMxckQ5UlRD?oc=5",
+        "domain": "www.bbc.com",
+        "publisher": "BBC",
+        "publisher_url": "https://www.bbc.com",
+        "language": "",
+        "seendate": "20261221T190341Z",
         "source": "GoogleNews"
       },
       {
@@ -419,118 +519,28 @@
         "source": "GoogleNews"
       },
       {
-        "title": "“The NCAA’s silence has been deafening” - Lawyer demands sanctions against Rowan and Iowa State in Seth Clevenger doping scandal",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNckFCWjJDVk1aNjNOZUtlTHROZ1FzWVZhZG96dDBLbWNwR3VaMEYyQnJldkliNzhfdjRiVUN5azB2QUE3QjRFSFpFTFVha200TW4yRlBtN3IwYWwxWVBpcWpURHFnSTVGdlhVTUxxT25aMnp2dUZKTjYzdVdGNFJ2a2Q4UXltTGd2ZExaR1FkMnlScHhUeUFJOGg5NVRXSkgzSXpSTno1UWJFNjhJNjFxZzRJcUk1MFJUTmp6WEttc1l2cFktWWRhR1BCUVBqUFJYQXhJcWJEVkk1VnBycUttaTFHLXB5ZVF2eEtDUUp5MTEzR00?oc=5",
-        "domain": "www.letsrun.com",
-        "publisher": "LetsRun.com",
-        "publisher_url": "https://www.letsrun.com",
+        "title": "Fencing events moved from Europe over EU sanctions on Russia",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNElQRVlsVFhVRUNEWVpIYkVpTHgyekJlblFVVU9ZTWZBRFhqUHZ0bnpEX3pFRUhpVTVPNGtGTUR0Ykxtc1pBbnpJakV1NFBxMUtsUkxRWi05VFQxQllCSVBRclRadU5VdVNNSXhfd3NtWXc4cldieUwxVzdjR1lpb3VDUnhQcm5ORnJNR2Z0TzRRUFNkcWV1aFpkUXRVQW9KN2xVdkxrN0wyMkhYM1JXRWtWajRtUEJzd2pPQVZVWmVER3F3Mk5KaXVWbkkzTVE?oc=5",
+        "domain": "www.lemonde.fr",
+        "publisher": "Le Monde.fr",
+        "publisher_url": "https://www.lemonde.fr",
         "language": "",
-        "seendate": "20261223T203749Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Alabama lawyers appeal judge-shopping sanctions in case over transgender medical care",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRlBMeWZXODBJT0J3OGlGVzEzOUthWEJuNDRDTHppeUEwcXVCTko0ZnZmU0VyY1JOSUFkdzQzSi03NFVPcUMzRUZZb09zb1JkTGhNaDVJU0pGR3kwSEVJYnpTSDUzUTdySE01cmhvbENXZEhWQTkwQWdyamtVN1lRaDVGOEs3ellEUGhnRkFTOGlmX0cwdmlmUW1SckhEWkkzRmdvTkIxQ0RmSnVUbGN6bktaX3dSM1JxN2pvMXhqc3g?oc=5",
-        "domain": "www.alreporter.com",
-        "publisher": "Alabama Political Reporter",
-        "publisher_url": "https://www.alreporter.com",
-        "language": "",
-        "seendate": "20261222T123000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "One hundred years of sanctions for ten footballers: a new blow in the war against match-fixing in Mexico",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVWJTeXdKcDZMa2dIUkxyd0llVVNlSU96SHZUSkEwLWlBeEtuZUZWYjUyN1FMc1hnbnprUTJYN0NwSDl1V1FhNU1uRURuNXhlYlRTRkEzSmlZb1FxMi0wc2VxUVZrLVk2TmFfanZGQ2tvRGFzdzhjbDFSRHJPRndRaHY2bUNUS0k5bEhoX1dmajVBd0o2cUhQUXk5WE85NGoxbmpHejRMcmN2TUwwV3lyNkxTT0xoRDBXcl9SM3VJZ1B2TTNKLVFBc3U1bjhYd0Rvd0Y0TUE3TE1PaG1vY3psYU9wLWs2Y1hHVWhaNENrNmJXazjSAfMBQVVfeXFMTlZvRmRJZ1VncXVqMVZBeEtfeGp1dkJvUENHS09nNFVoUUg3dzRBcFlpalVKTmZ2eGxhNU5ydC1aX2NCUktIUldWRnN2TjBTVzVEMTdHNVNsWUZKWGtCTHpYRHlSME9aZkJvNkgtaHpXQXJsOFBXTlZvU3NtRlNFOWtsMVpJUWlyVy1vVTVaNzFSN1hrNGRSOVhvdWo2cFhOR3ZFeGFDa1phRWpnT0FRZkl2MjJ2cmZhdjkzRVp0alZ0a0lOVVhHbEg5eG9KOXNOVnBOeXdGeW5MeEJWV2t5WlAzUnh5Qm9HQ1hEMjZKYkJqZExZ?oc=5",
-        "domain": "www.marca.com",
-        "publisher": "MARCA",
-        "publisher_url": "https://www.marca.com",
-        "language": "",
-        "seendate": "20261223T110928Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Cuba's president tells of 'ruthless' US sanctions at Christmas",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdTAtWWNPeU4tLVJaQVA1eE9LN2RlRFZjMzVEVHZtV0xxTUJFTFFQY0hjUkQ1UEt5R190T3MwU0ltemVYVnMtWHNpRE5DQW5vZ3VubXZVUTNPSUZGczNhTGtpM1lSeFVCR0JkZGZoR3RiNFdEdXlVbmR2M3RQelI3WFdUSm50OV8yWFhmb0xQM1hOdnY2?oc=5",
-        "domain": "news.sky.com",
-        "publisher": "Sky News",
-        "publisher_url": "https://news.sky.com",
-        "language": "",
-        "seendate": "20261223T150239Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Appeals Court Upholds Sanctions Against Foreman",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmpFQjJHcktiNDRQQXJQc2J0c2V5dUVSQXNiQXRfSkNzRW5FOC13RlJqbEhDU3VJLTBrWFBNXzFMaS1GcExhOUNSMTBTSmxqeGRnNjdqRjFlWmo1TlBkSXlXSEpDYWtCcVBxejRHQUVfUUtPNl93Y1dpUEpwcS1IVWZXeUw?oc=5",
-        "domain": "pro.stateaffairs.com",
-        "publisher": "State Affairs Pro",
-        "publisher_url": "https://pro.stateaffairs.com",
-        "language": "",
-        "seendate": "20261223T170210Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "International Fencing Federation moves tournaments out of EU over Russia sanctions",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXN6VWlFR3NlNEtaX2dVdGk4ZFlsSENGODFYQlM2TVNLc0xZV2tLdDZqd01ZcTdtRDlHYTg0Rk95dVBnRHFvLURKQ2dkTXlUd3JrakdUR2JIczBUYWE4aTNub3M3bXFsSWR3WDhKbmFUUGNSUmk2SkphSnFjYUZWcVVmQWtxNzI5MXljVEhKODVVNWU0TVZPdVF4a2JIeW9lV1JIc1hsUXZUVUZWNENUWQ?oc=5",
-        "domain": "kyivindependent.com",
-        "publisher": "The Kyiv Independent",
-        "publisher_url": "https://kyivindependent.com",
-        "language": "",
-        "seendate": "20261223T001100Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Why Proposed Date for Man City Sanctions Could Be Wrong",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43cEZCaTk0d1NxUW0tVmdJbFBUZGk1d2d6U3BhVjE0YWVuOGZOU0NmVVZqbkhUM2Z5YzJoMWdaSFZkRmlWaXZNbW44MTZtbmdlWHNwNC0tZ3hES19aVHQyNGhDVXk4VWxaQ2k5WlRyWTE2X2RYQ0JB?oc=5",
-        "domain": "www.si.com",
-        "publisher": "Sports Illustrated",
-        "publisher_url": "https://www.si.com",
-        "language": "",
-        "seendate": "20261222T112535Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NBA Sanctions on Bucks Ownership Are Perfect Capper For 2026",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0laU0k5bzZBeU4zcmtERkJ5YV9zMkdKUnlEYm5WR0FheWFkUVdjZUg2b1FZYlFkYXBNWkVYZUstVFN6MzJtaGJzQ1ZhbjcwOXRpeEdvN0lOa3huNTFLMHFGRW9WNW1KUFlJSElFekg5VnN2Y3VodkF0UGVkdkp6RUxvVkVmM2g3U0NOMHpfbkZjWFJYRUVtTlg2MHRsUHduTEc2Tg?oc=5",
-        "domain": "shepherdexpress.com",
-        "publisher": "Shepherd Express",
-        "publisher_url": "https://shepherdexpress.com",
-        "language": "",
-        "seendate": "20261222T235822Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU sanctions against Kremlin’s FIMI",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBabEp4VVkyWHVyT1VkUUJwR0NvbTY2cnoyVy1KRlREWC1WY0VMRmtYU0Q2ckFDdjRpQkpZWk1fbXdIUUVBV0hIc3h1OUFoVkhTc2xBT3ZJSktSc0EzeEhGcTE2RG4zV1RialE?oc=5",
-        "domain": "euvsdisinfo.eu",
-        "publisher": "EUvsDisinfo",
-        "publisher_url": "https://euvsdisinfo.eu",
-        "language": "",
-        "seendate": "20261223T181052Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Nigeria sanctions individuals and firms suspected of financing Ansaru, Iswap and Ipob terror groups",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CTERwYlRqSEw3eXA1VTZseS11clhPWVFlWGxvNUtxSWdHVG5adXB3SWZoMVJHY0dlQ1AwQ2UzVmpMWG8yb3VwRTF3Rk8tb0JwQmoxVkZEQ19iMDQ?oc=5",
-        "domain": "www.bbc.com",
-        "publisher": "BBC",
-        "publisher_url": "https://www.bbc.com",
-        "language": "",
-        "seendate": "20261223T162139Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Security Council Sanctions Committee concerning South Sudan Discusses Interim Report of Panel of Experts",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvZi1LRVpMU1M1alFHdm10V1E2RldKUUpMUUQ3RXkxMkItYmdIOUlhS1drNzNaMmR2djFQeU9VejNtSURPandySzJmTmFUeGdWZFU3Qk5CTQ?oc=5",
-        "domain": "press.un.org",
-        "publisher": "UN Meetings Coverage and Press Releases",
-        "publisher_url": "https://press.un.org",
-        "language": "",
-        "seendate": "20261221T050000Z",
+        "seendate": "20261223T083852Z",
         "source": "GoogleNews"
       }
     ]
   },
   "events": [
+    {
+      "title": "America’s 20-Year Sanctions Strategy Is No Longer Stopping Its Adversaries",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WZWk1ZldFaV96dFBQVXdTcXQ1NVRxVU16cF81TFlMRThhSWp4azM5TU96dVdiX3Nzc3d2SEQ4cFhENVZMTUtUS2VoaFlYY3Z5dkFkSVV6VWVXUU9wX2hVTktIa3V4UzFjS0VxMDd3?oc=5",
+      "domain": "www.wsj.com",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "language": "",
+      "seendate": "20261223T204518Z",
+      "source": "GoogleNews"
+    },
     {
       "title": "Highlight Reel: Risky Business? Financial Exclusion, Humanitarian Action & Sanctions",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSXFxTTlEN19WSnJ5eWRWMER4UG9XOUk3TEJkTnhKM2tDa0hnbjVfTkM0dWdMd2haZUVCaXQtaWZrX2ZkOTNVamU0VFpmMHR5a19MNFlrTDBFV19pbW9VSGpMTDJCaWR5ajY1c0wyaVA1YWJNbmVYUkU0WmRiQXhIV01vbGpvclVRQUVsMHdqalBpSWF2YVdreW9xTlY3Z0Y5bGlFaWk5RXEzNFdvaDk2TWFLOGVZMzNwVk1KSGpWZw?oc=5",
@@ -539,16 +549,6 @@
       "publisher_url": "https://charityandsecurity.org",
       "language": "",
       "seendate": "20261223T182717Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "The Alternative Sanctions Department with the Washington County State’s Attorney’s Office will be Closed on Monday, December 28, 2026",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcHNzWnB5azlEVU5kUmZyc2UtXzZLYlBmdXdjWEs5aFRRLUhwVVJYUXFGamFyNzNTQ2RfZkpJN0ZPakt2OVFNaUF2N0JEMXRHZ0hXajk1MTBDQXQ1SVN4X2gwTmM1OXBBeF9wOGRrLUNyczVMU2I0QVQ5ZHJqTzZPZHFaa1JDZkFJWVp1bjlwMWc1VjlJN0tQOWw2N3hjWHpSa2ZUQU96dWQ1WGNWM1RZUy1CZ1dkMUtkdTVkTGdkYVpTNzJ1NzFteENzTklOUUd4X2ZSYl9PSFRoQ0ViNUpUN0RsT2ZMV1RpQ2t3VlFETDdwdHc?oc=5",
-      "domain": "www.washco-md.net",
-      "publisher": "Washington County, MD",
-      "publisher_url": "https://www.washco-md.net",
-      "language": "",
-      "seendate": "20261223T151211Z",
       "source": "GoogleNews"
     },
     {
@@ -562,23 +562,13 @@
       "source": "GoogleNews"
     },
     {
-      "title": "America’s 20-Year Sanctions Strategy Is No Longer Stopping Its Adversaries",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WZWk1ZldFaV96dFBQVXdTcXQ1NVRxVU16cF81TFlMRThhSWp4azM5TU96dVdiX3Nzc3d2SEQ4cFhENVZMTUtUS2VoaFlYY3Z5dkFkSVV6VWVXUU9wX2hVTktIa3V4UzFjS0VxMDd3?oc=5",
-      "domain": "www.wsj.com",
-      "publisher": "WSJ",
-      "publisher_url": "https://www.wsj.com",
+      "title": "The Alternative Sanctions Department with the Washington County State’s Attorney’s Office will be Closed on Monday, December 28, 2026",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcHNzWnB5azlEVU5kUmZyc2UtXzZLYlBmdXdjWEs5aFRRLUhwVVJYUXFGamFyNzNTQ2RfZkpJN0ZPakt2OVFNaUF2N0JEMXRHZ0hXajk1MTBDQXQ1SVN4X2gwTmM1OXBBeF9wOGRrLUNyczVMU2I0QVQ5ZHJqTzZPZHFaa1JDZkFJWVp1bjlwMWc1VjlJN0tQOWw2N3hjWHpSa2ZUQU96dWQ1WGNWM1RZUy1CZ1dkMUtkdTVkTGdkYVpTNzJ1NzFteENzTklOUUd4X2ZSYl9PSFRoQ0ViNUpUN0RsT2ZMV1RpQ2t3VlFETDdwdHc?oc=5",
+      "domain": "www.washco-md.net",
+      "publisher": "Washington County, MD",
+      "publisher_url": "https://www.washco-md.net",
       "language": "",
-      "seendate": "20261222T020000Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Burnley have transfer embargo lifted",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaV94bEhxa0lhLVZFR3NGd3ZFMFRvemw4YUh1bkVLcUNPTkVQckd0N0dZd1NRZ2hpQTd5N3VZNUFJN25QRDhIempVS1Fvdlk3akU1Q2N4SGNUWTRMTU1LRlFDOXJfVWRhOE1ONGRLUks2S05LX2oyeHREeEx5a19tWjU4Uk9SWHBKVHh6TDFJUjJNRzVlTmVBU3pMaE4?oc=5",
-      "domain": "sports.yahoo.com",
-      "publisher": "Yahoo Sports",
-      "publisher_url": "https://sports.yahoo.com",
-      "language": "",
-      "seendate": "20261223T111056Z",
+      "seendate": "20261223T151211Z",
       "source": "GoogleNews"
     },
     {
@@ -589,6 +579,26 @@
       "publisher_url": "https://www.reuters.com",
       "language": "",
       "seendate": "20261222T193153Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "US judge rules part of Trump's ICC sanctions violates First Amendment",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcF91ekVYRkhzRVdQNEFQYlNRSmc5eHRkcE5DWnN1RUk0b0FJY0JxMG9zRE9ZeHFJZTc2YmNqTnFqV3hkUVotTWxESjJjSEkzVDJ4VGRKWXcwX2dRcDU0SFNjZmFySzlLM3VrcDk2R1g0RmFkeHBNYmc4WU8zajdNVHF4b0ZYV2xKUDFuSGc2ZjFQMjhtU3plTWVxN2x1VWpnaUF3RlVRdW1zQQ?oc=5",
+      "domain": "aa.com.tr",
+      "publisher": "Anadolu Ajansı",
+      "publisher_url": "https://aa.com.tr",
+      "language": "",
+      "seendate": "20261223T223527Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Burnley have transfer embargo lifted",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaV94bEhxa0lhLVZFR3NGd3ZFMFRvemw4YUh1bkVLcUNPTkVQckd0N0dZd1NRZ2hpQTd5N3VZNUFJN25QRDhIempVS1Fvdlk3akU1Q2N4SGNUWTRMTU1LRlFDOXJfVWRhOE1ONGRLUks2S05LX2oyeHREeEx5a19tWjU4Uk9SWHBKVHh6TDFJUjJNRzVlTmVBU3pMaE4?oc=5",
+      "domain": "sports.yahoo.com",
+      "publisher": "Yahoo Sports",
+      "publisher_url": "https://sports.yahoo.com",
+      "language": "",
+      "seendate": "20261223T111056Z",
       "source": "GoogleNews"
     },
     {
@@ -612,13 +622,13 @@
       "source": "GoogleNews"
     },
     {
-      "title": "EU Moves To Restore Funding and Research Ties With Israel, Reconsiders Sanctions",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUWFkd0NmcG16MTJ2WVQ1d3B4VW9LaGxDTTBwMldHcWVaVmFXNU5yX05fTjVPNHFMUlRWNWs5SjM4dEYtbXFuQ2xBTWtoZEd4Z2NOdWNPTy1tSFZWYWFNZVlTRTNjRzRnN3RISDNaU0VkY1lnV3BmMUIzaXJKY1dtcXFGdmI5MWp6LVloRC14LXJ4eFhRdzVVLWdWR0NkNmdyVWhNUUhrbHpyaV9idG1TZktqcmllUQ?oc=5",
-      "domain": "themedialine.org",
-      "publisher": "The Media Line",
-      "publisher_url": "https://themedialine.org",
+      "title": "Security Council 1533 Sanctions Committee Amends One Entity on Its Sanctions List",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YZExMM1NGYXlkd3Y0NGZYWnhRT19mQUpxWk9fcWZxUW81T3NpcEVxWXRtRVk5RUVDOWJ5VHpaclN0alpxSWx5dk8tVXhyUGppTjVDSk9EQQ?oc=5",
+      "domain": "press.un.org",
+      "publisher": "UN Meetings Coverage and Press Releases",
+      "publisher_url": "https://press.un.org",
       "language": "",
-      "seendate": "20261223T170617Z",
+      "seendate": "20261222T223225Z",
       "source": "GoogleNews"
     },
     {
@@ -632,13 +642,33 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Zelensky’s ‘Long-Range Kinetic Sanctions’ With an Eye on Victory",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96bEpZSHNHMDJSU25DMDdNdk9OMUc3VXpxNFRHNDMzX2haa2JrclpHempBNlItbkI5c2g3TzRTX3I5UHBCRk1zcS1nRDA4VDg?oc=5",
-      "domain": "www.kyivpost.com",
-      "publisher": "Kyiv Post",
-      "publisher_url": "https://www.kyivpost.com",
+      "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzFHdVVNaDZ3X3c4S1Z3dnhiRkRvbXg1elg3QUI2ZmdRY1oySjluWGY4cVB5LVctX3o1QzE0QzAwbno3cEZkRlBub2wyNmJpc2RWREs1d283TkNxQ1JGUzY0bDJuWW80ZWd2OHpUNmpRM0JFMmc0dWhHNzB1S2c2MVNJZTNfNFVXM1VQcmRueUYzd3dYZEVUNjEtbWtqRVhaOFJVaGoyRWZYVTNB0gGyAUFVX3lxTE5QVzZXTWlxa1I0Vk1xQWRqUjNPWDE0OGN6dmtCa252dDI5a2x2Ymw4RjZGUDVlLTVMZFNGUVlfWFZFNGNXNmdfejF5d0U2T1YwSVlHWVVwRnlicmlPUm0ySHdmZ09Zc09pUHZwMUJQY2FRS2pMbkNiekdJTkpFM3JRNXM0cWNUdDA5NmI1U0F3cUtLd2h0RjVUNGdjeVJIcWNsQ3hFRy1aVkJRWDRUYlJ3S2c?oc=5",
+      "domain": "www.aljazeera.com",
+      "publisher": "Al Jazeera",
+      "publisher_url": "https://www.aljazeera.com",
       "language": "",
-      "seendate": "20261223T142624Z",
+      "seendate": "20261218T230157Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "EU Moves To Restore Funding and Research Ties With Israel, Reconsiders Sanctions",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUWFkd0NmcG16MTJ2WVQ1d3B4VW9LaGxDTTBwMldHcWVaVmFXNU5yX05fTjVPNHFMUlRWNWs5SjM4dEYtbXFuQ2xBTWtoZEd4Z2NOdWNPTy1tSFZWYWFNZVlTRTNjRzRnN3RISDNaU0VkY1lnV3BmMUIzaXJKY1dtcXFGdmI5MWp6LVloRC14LXJ4eFhRdzVVLWdWR0NkNmdyVWhNUUhrbHpyaV9idG1TZktqcmllUQ?oc=5",
+      "domain": "themedialine.org",
+      "publisher": "The Media Line",
+      "publisher_url": "https://themedialine.org",
+      "language": "",
+      "seendate": "20261223T170617Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Art Collector Roman Abramovich Accused of Helping Russia Evade Western Sanctions",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVEZOYlJETGJMQ3VXUlVrRkMwcC1kVHFITFdoc1RLQlpiQUwtQzFyT2lRcmZMVm9KM1Q4Ym04X3B5a0RLSFdwVnZXd0FxLWl4OFdNSUJhc0NkSWdubE1QdEl4T3AybGhuSWo2S09ld2o4Sjl2emJ6NTRDY3NGMjFVZHgzXzZINVpkaVZyelBQaVFHcnNQczJvbXd0cTV0aDFtVnpWQ2loLVQ?oc=5",
+      "domain": "www.artnews.com",
+      "publisher": "ARTnews.com",
+      "publisher_url": "https://www.artnews.com",
+      "language": "",
+      "seendate": "20261221T175600Z",
       "source": "GoogleNews"
     },
     {
@@ -649,36 +679,6 @@
       "publisher_url": "https://cepr.net",
       "language": "",
       "seendate": "20261223T140747Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Security Council 1533 Sanctions Committee Amends One Entity on Its Sanctions List",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YZExMM1NGYXlkd3Y0NGZYWnhRT19mQUpxWk9fcWZxUW81T3NpcEVxWXRtRVk5RUVDOWJ5VHpaclN0alpxSWx5dk8tVXhyUGppTjVDSk9EQQ?oc=5",
-      "domain": "press.un.org",
-      "publisher": "UN Meetings Coverage and Press Releases",
-      "publisher_url": "https://press.un.org",
-      "language": "",
-      "seendate": "20261222T223225Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Today in History January 2 | 1974, Arab Oil Embargo, Energy Crisis, National Speed Limit, & United States",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVF6MEFGU1VzdzhvaVp1ejhWLVVoQXhlejBCUDdUT3NVaDhOM0R4QmpoOWsyeUtXLUhmdzNWRDFLeF9mWUwzaXVKb0I2ZzBvQV8xM2JCRGtqUVhhMUhELWVYUk9JaWJFU1g3SVZtNUFRUHhsYTA2ZzZqazB4ZGdJdG9GdkVDQWlmbGNrYllfTUdZaXF4eGYtaA?oc=5",
-      "domain": "www.britannica.com",
-      "publisher": "Britannica",
-      "publisher_url": "https://www.britannica.com",
-      "language": "",
-      "seendate": "20261223T193128Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "North Korean labor in Russia and the diplomatic cost of European sanctions",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOXNZU18wN2hXZXZ6dXd4YlZGRGUxd3BGUUIzZHFzUGFpNTdybTYtMUJSMzJTUnFJOFY0OW9PMnhEQ21Ja3M1dUpEbnJwcWJ1VEJxR3Q3amRJT2RiV3lfaThoc25mRXl1Q0JRaWVpc2FPQ096ZDBERThPdlBGZjlRc2JCVjhtNGd6dy1rQS1pV0E0T3dsRHlHVWhTaG14ZjdYdmt0ZDk2VW9HZw?oc=5",
-      "domain": "www.nknews.org",
-      "publisher": "NK News",
-      "publisher_url": "https://www.nknews.org",
-      "language": "",
-      "seendate": "20261223T022121Z",
       "source": "GoogleNews"
     }
   ],
