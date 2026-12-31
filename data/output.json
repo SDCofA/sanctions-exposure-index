@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-31T06:00:10.785588+00:00",
+    "generated": "2026-12-31T14:18:24.296658+00:00",
     "mode": "live",
     "sources": [
       "news_articles"
@@ -23,11 +23,21 @@
     },
     {
       "label": "Distinct news domains",
-      "value": "47"
+      "value": "46"
     }
   ],
   "live_data": {
     "news_articles": [
+      {
+        "title": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3pzcnhVYWh0QWFrMkd1eURKUk9qdFNiSVBCekpCN3FrRURQZWVuZXZadHJYbFpZWllBamNYWTl1eFFCWk5vWWkweDBjMXkwSjJPeGRnZzBYTENleDJkNXFkLURjVGNKTW5BLVZMTUh4cy0xRjRvMlBaLUtkbEFGcEx5eWtRZUlSMDNTdGJkVWpLTDZ0VmhNTkxsY0FlYnJVdm1JNk9JYThIUlFraEpHLVo3bUVfV01SbkpuNVZRNjNzUzNwUDJWQ0l6dDE5anJtRnJ0aA?oc=5",
+        "domain": "www.reuters.com",
+        "publisher": "Reuters",
+        "publisher_url": "https://www.reuters.com",
+        "language": "",
+        "seendate": "20261231T104636Z",
+        "source": "GoogleNews"
+      },
       {
         "title": "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOamdfNlAwZXFhXzEyRHdHMm5iakg4TEMxWTB3M2JEbHFXN0xLczV6bnQ4dzhTeEpHX21hR3NOeVhoSU82RzNyODhOYlR6ZURlN0lRXy0xVldyZW41Q3JsOVI3eHF5UnZKS0h2c3R6SW9sdDRjakxYNDdzV3NSS251dDczVVI?oc=5",
@@ -49,13 +59,63 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa1RSX0h5dW8wN05xSGdJNE81Q0ZkcjlQR2w2d1N4dTZ4NHhhVmlGZ1dyMHZzOWVfNUtTVmdCai1BeXZyQ2l6RE9GTUxVSUx6bXEzblhibElMX0RkcEx2elZ2V19LaURlS0RvSDFWVWI5ejNUcTBVUEx5YnNyNzl1TnJoRGhEbkpMbFlBZUM4UUlUakM4NW1HYjhIUTQxYk5NRF81ZWhxRWI1a3cyRTFkM0tOVklSSWNoUHJCOGd2LVlTdw?oc=5",
-        "domain": "www.pbs.org",
-        "publisher": "PBS",
-        "publisher_url": "https://www.pbs.org",
+        "title": "Turkiye wants US to end sanctions ‘as soon as possible’",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLWQ2WXNhdFZsZWxmUy1zd3pLR1BRNUU4WEh5YnVGaGtLZDRDM05LTTV5Vzc5bFFVazlJcm5WeXVUMVM5alRQY2FFbWRmX2NadkFrS3FRRUliVUZ5WFVESDg2WVJxODRKUUhlWGJKMTVYN3dQSWtkZWJwYllleHYtLUozODhfZndXN2pad1VCSjE5OGtDNkZadkMwMURNajg?oc=5",
+        "domain": "www.arabnews.com",
+        "publisher": "Arab News",
+        "publisher_url": "https://www.arabnews.com",
         "language": "",
-        "seendate": "20261225T194731Z",
+        "seendate": "20261231T101533Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Inside the military-run business empire that dominates Cuba's economy",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb2dHYWRQZXNNMDFjdkIzTHlsSGI0bjE3X0dhSUhmSEpRV3VhVVFrdmpkVDRDNnN2ZWZFWDdPOU5GWVJSNE9pdzR1V2F2MHJHSFhYOGhCaGhkWV9sMnRaRXVmRFVzUmRtNkpwWFZ6VzYzdnZjRXBjNFhSbUpxOUlBbUEtOFFNc0RTQm5QbjF1V0o1RVgwSWJ3TC1MN3NTNVR6a0hDdzFaWlZzdEhoa2ZueExHS2NhRXhSQnl1QjhB?oc=5",
+        "domain": "www.euronews.com",
+        "publisher": "Euronews.com",
+        "publisher_url": "https://www.euronews.com",
+        "language": "",
+        "seendate": "20261231T124544Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Türkiye Says US Must Lift Sanctions, Restrictions After Removal of S-400 Systems",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYnFqckp1NHdwd1Rael9IZmpRVERtbTcybGFyNmFsT3dCNnZsaldfV3hJdW1uaVRkZHB0YUxnbGVhbHpESmtDUXVOcmRDUFFYTkQtTUdyOUZtakNybUZXTTRZNzFsejk2S3c2U2d6V0l6WGxrR0FiV0YwVjdlZllFNExUOEhYZG1QRkpweklxSzFaYWZLRHpQWjAtdGczOGQzaHRSUTYzRTJZQnRqb2U5NjRTOEpBVHg2QmI1cHhNUQ?oc=5",
+        "domain": "english.aawsat.com",
+        "publisher": "ASHARQ AL-AWSAT English",
+        "publisher_url": "https://english.aawsat.com",
+        "language": "",
+        "seendate": "20261231T101643Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Turkey wants US to end sanctions 'as soon as possible'",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PNUJGSlFFM2ZPN3B3aE9RZGxodk5kVk4xTE1qc3c4OGo3bnFualRMQS1QN0xCZ3VhUDdaMkx5NVo0TUZZNUx3MlFWS3U4aWNyN1BpRnhIUzVTWFBrTEdDYjFxZnEtXzBKRGJ6YjRaNUFLdW83SjdsSzFLV2jSAYIBQVVfeXFMUGY3X21TcVlhS0R2NzNJbkIweGhLNG5RcmRrellyU2s4R0wtMjhXZG9sUVJPamRIZk1WQTJsZDR5RVlQTFgtczFQUnFIMHFObTMyVk13amt0U1lZWmZ2dHZka3FzZVlPUldDMXhJSXZCZUVPNHo2WTN3YUpySERLV2ZUQQ?oc=5",
+        "domain": "www.newarab.com",
+        "publisher": "The New Arab",
+        "publisher_url": "https://www.newarab.com",
+        "language": "",
+        "seendate": "20261231T105920Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "US reports sanctions on over 319 Iran-linked targets as Tehran rules out surrender",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZlNQZnV3RHRTUVhqaTZRdGw2ZmF2eVdvcGJrTHpGdzUtTmF6S0pVN3lFcTJhTXc3ekJNQUpIaU1zWDZtMmdKdmQ1UGo4a01JekotOThMbkx6ZkswTFAxZmNicVBwRzJNTmJvS0ttYy1GWm5fdlAzdDZRYlJPXzlYWkR1a3Z6eEVwa1c3d3NGb2xLcDF5S3lFWGNrdHRNRWVJUmtLZE82YzlxTE5paXlCSjVsanlaVTV3cHMyOEJKSWtsUU1FcWRrTXU2aGs0QjQwanc?oc=5",
+        "domain": "www.rudaw.net",
+        "publisher": "Rudaw",
+        "publisher_url": "https://www.rudaw.net",
+        "language": "",
+        "seendate": "20261230T214104Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Turkey wants US to end sanctions 'as soon as possible'",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdHV2R255UldibWlzT19ObEtTTlM2dHc3UTRkZjF0V1JhMGctWGdLcUg5bkJScVQwWmJSUmdxN2VBaTFKQTRlUU5ZWWJkMGlNQmZ3eTFjem5vMlRCR3JfNFpabDFSNGNPZ3VxYmRieU92UGltbHF0MXZTWktxME9hRVhvcEV6X0RVNmpRV0drUy0tRWQ5REhYb0V4Z0pjSWVaUTFwSg?oc=5",
+        "domain": "www.rfi.fr",
+        "publisher": "RFI",
+        "publisher_url": "https://www.rfi.fr",
+        "language": "",
+        "seendate": "20261231T130824Z",
         "source": "GoogleNews"
       },
       {
@@ -69,23 +129,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Kyrgyzstan Targets Sanctions Evasion With Company Closures and Tighter Cryptocurrency Controls",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUEY3Qm8xaFFqYXhWb2M2UDVoanRzSURNTEEwam9vMmdTUWlHcWRrbE9YcmUwTTEzTjdtWHZnZ1ZLbXZEdVNCTWJrc1prenZBNG1hRXBTdEVkRkFpdXBWdGszbEc2cFI1TVhSMU45TGJRUVVvc0VOeDRxcXJuRVVmTFUtNVE3NGNGTnE4MHJPeTZ0WEJTb0MySVBDQlZmVUlEQ1cwa3RxemdCcTlTT19ZWDBEMHJ0TFlodk5GdFZENFRWUWdzTDRTU0k0SUc?oc=5",
-        "domain": "united24media.com",
-        "publisher": "UNITED24 Media",
-        "publisher_url": "https://united24media.com",
+        "title": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFdjUU42cF9kdWlRa3ZEaTJnNkpQOEZheThSQm9DVW5oVTROUG5jUl9VQnB4N3hhd21SUm9SaG84V1EtTTZ1R2pZYzhoTlMxNTR1YVB6NzdCbmlmWG1fWWpQVDdCMFRRVDlXYVFCRVVnNk5NMF82cGozWWptRDVLNUVqVHk5ZEdKMkx5cDdBaUVjNGtyVEpzcVRDYmVVcWIwYk9NRGxB?oc=5",
+        "domain": "oilprice.com",
+        "publisher": "Crude Oil Prices Today | OilPrice.com",
+        "publisher_url": "https://oilprice.com",
         "language": "",
-        "seendate": "20261230T123729Z",
+        "seendate": "20261231T103651Z",
         "source": "GoogleNews"
       },
       {
-        "title": "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRWNSUTd3R1Z3ckFrLXdsNHU4Qy1td1FRbmJKakN6am8wNEROY3dCNHFQUk9haWRhLW9NeUNVRkJVeFp6YzZXLS12TXBHMlgtSm5qb29VeTFSU1JNTVZKUXRVemMzbFluSVVfel9hbTRncU5OcHJGMGFtMWJ5UkN0LXdJN0l6V1lVRWpHaEtrVDE4UnVYOWc?oc=5",
-        "domain": "www.cbc.ca",
-        "publisher": "CBC",
-        "publisher_url": "https://www.cbc.ca",
+        "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa1RSX0h5dW8wN05xSGdJNE81Q0ZkcjlQR2w2d1N4dTZ4NHhhVmlGZ1dyMHZzOWVfNUtTVmdCai1BeXZyQ2l6RE9GTUxVSUx6bXEzblhibElMX0RkcEx2elZ2V19LaURlS0RvSDFWVWI5ejNUcTBVUEx5YnNyNzl1TnJoRGhEbkpMbFlBZUM4UUlUakM4NW1HYjhIUTQxYk5NRF81ZWhxRWI1a3cyRTFkM0tOVklSSWNoUHJCOGd2LVlTdw?oc=5",
+        "domain": "www.pbs.org",
+        "publisher": "PBS",
+        "publisher_url": "https://www.pbs.org",
         "language": "",
-        "seendate": "20261230T214427Z",
+        "seendate": "20261225T194731Z",
         "source": "GoogleNews"
       },
       {
@@ -109,93 +169,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Will Switzerland adopt EU sanctions against Russian sport?",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9rOXlIQVItQXBuMDNLbGJRaWpBeFBjYUs4eFN3aDhOdnNWLWRadEpnbDdYcXlrN2VZYUlF?oc=5",
-        "domain": "t.co",
-        "publisher": "Howl.Link",
-        "publisher_url": "https://t.co",
+        "title": "Germany Convicts Two Businessmen for Selling Machine Tools to Russia Despite Sanctions",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNG01aGE3b2M1LVEwNlp6dFFMUDdwWVVwb1BDV3VHY05LMnFMbFJyQUIycGdZTlhDRG1hWGt5VkRFMlNSbTZIQ1lNSFFvVG11OEJVa212RUZOVmxSdzRfc2NvUlA5NDVUSG9xc1BGVVRlZlBhejVWZU9Xb2FPQjVBVzhPdWE5Y2gxamhtdEdNMWtaUWNzQWM3SjdmYVo4eWQzQzlhSDhULVVjWGJxSUkteFVQWWVkWEpMOHc?oc=5",
+        "domain": "militarnyi.com",
+        "publisher": "Мілітарний",
+        "publisher_url": "https://militarnyi.com",
         "language": "",
-        "seendate": "20261230T203343Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Shafaq News..US Treasury sanctions over 319 Iran-linked targets",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ19YNXNoVWZjZnJYeVk0ZzA5M1NXMm9VQ0VFMWxHcFFkNjBQZ3RPa085R2tIWnQ4aTY4aUlCdVU1cXV2WE9OVTZCUWlrMXJQNFU4MXFjQk1XOUt5QXRnajBPandOLXRDMkpXN0JOVm11WU9aZXF4eFZDbkFrQmRMcHBzLUk?oc=5",
-        "domain": "shafaq.com",
-        "publisher": "شفق نيوز",
-        "publisher_url": "https://shafaq.com",
-        "language": "",
-        "seendate": "20261230T164220Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "What is GAESA? The shadowy conglomerate funding Cuba's military faces pressure from U.S. sanctions",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4Q29HUDdRWjA1NVVQOVQtNDZ3NkxHOEgtaHJSNnpDcXhoMHJPY01sUWhHMzV1V2lVVmpWWkZYbXREdG1YN2Q0bHJiV2JxOGEwOFdIdTN4ODBVTklvVjkxM25Zaw?oc=5",
-        "domain": "www.wbur.org",
-        "publisher": "WBUR",
-        "publisher_url": "https://www.wbur.org",
-        "language": "",
-        "seendate": "20261230T165142Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow's Arctic Gas Exports",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS0c2QXpIOC03MmRqVUhMYVZ0dDIyYTktaENublBwSDlGYi1HTEF3R2hwLXB3Z0tVTEFtUEVBYy1KYnZmVXlYUnR3VkxmT2l1UHVJMU9iRm1YUFBKbE5iSmx2RHN6WFRhOVZSR0pPYXpmc3ByVzhBc2tMTzZCVzJBNDJHMFVBdk1rMWg3ZUxRNlYydVRkamhEdEtYUV82VE82ZkdSeW1sWmZTbWJqWVE?oc=5",
-        "domain": "gcaptain.com",
-        "publisher": "gCaptain",
-        "publisher_url": "https://gcaptain.com",
-        "language": "",
-        "seendate": "20261230T100655Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "For Cubans worn by sanctions, bombs add fear to hunger",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RdnM1RWxWeDNCUkZaQzNtNlJ5ZlJzMTY2N01aa2VUTUVtVW4xM1JFX180bXBnUzRXdE52X1NnUHg1SE81SUtObkdBUlBnMjZNUVJCVmxJVTl2OXV1TmFVWWdpbVN5OUg1RHZWNjlOODNlbGJDVDAyb1hQVVVKZw?oc=5",
-        "domain": "www.chinadaily.com.cn",
-        "publisher": "China Daily",
-        "publisher_url": "https://www.chinadaily.com.cn",
-        "language": "",
-        "seendate": "20261231T034320Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Kyrgyzstan liquidates nearly 100 companies suspected of evading Russia sanctions",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02SDM4U0daXzhHQjhvb3A0bVVkOTRqc09qRjNaS1pvOGREdkNRc0VtZ1NVVUlRQ1AxMXVTNEc0Y01ac3QtNnp2b2x2ZHFRTmtxTlo1b2s3TmQyaVpaOGVUWXVLZUfSAXBBVV95cUxNdThLVUp6RFh4ZW9iZUZOVmdLVWhCVE5QamNPV3ZPZTJpTTRCUFQ0SjZVTzdVS1haRnNWdnBndGU2Z0JtMUxsZk9Qc0UzSTFrSzJ4YXp4LUVjU3lnUEpVeHRZa3FWRGlpQzlYLUxOcXp5?oc=5",
-        "domain": "www.pravda.com.ua",
-        "publisher": "Українська правда",
-        "publisher_url": "https://www.pravda.com.ua",
-        "language": "",
-        "seendate": "20261230T102800Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "After EU's unprecedented crypto ban, Kyrgyzstan shuts down 96 companies amid Russia sanctions evasion concerns",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWjFCT0tkaTJ5Q0U2T215bWhuUklKZDFxVGlfeXBOckNicnVtRkxEZjVKT3RtaW1pb2J5X3hfVnBjeWJuRWZKQU9jUXdFREUxaVRtOGpfUmVwX3dUZWN3Z1NscTB5MVJ6ZTZOWWw4VEp4VENES2VFTHNWVG5TTzhId1NaYkI3MGtuRkVJdXlqZFhxQ2RmWjJiand6VGx3aEt0aVpZbFhhUG1Fa1lmSWMtc3hVTTYxbWlMVmJSYXB3NlppbkVjZzVfN2ZmV1F3cU1UMF9J?oc=5",
-        "domain": "kyivindependent.com",
-        "publisher": "The Kyiv Independent",
-        "publisher_url": "https://kyivindependent.com",
-        "language": "",
-        "seendate": "20261230T130751Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US reports sanctions on over 319 Iran-linked targets as Tehran rules out surrender",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZlNQZnV3RHRTUVhqaTZRdGw2ZmF2eVdvcGJrTHpGdzUtTmF6S0pVN3lFcTJhTXc3ekJNQUpIaU1zWDZtMmdKdmQ1UGo4a01JekotOThMbkx6ZkswTFAxZmNicVBwRzJNTmJvS0ttYy1GWm5fdlAzdDZRYlJPXzlYWkR1a3Z6eEVwa1c3d3NGb2xLcDF5S3lFWGNrdHRNRWVJUmtLZE82YzlxTE5paXlCSjVsanlaVTV3cHMyOEJKSWtsUU1FcWRrTXU2aGs0QjQwanc?oc=5",
-        "domain": "www.rudaw.net",
-        "publisher": "Rudaw",
-        "publisher_url": "https://www.rudaw.net",
-        "language": "",
-        "seendate": "20261230T214104Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "What you need to know about the Monroe Doctrine, the embargo and Cuba",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSk4xd3hOVGZfSEQ5MUF3WVVsZWx4LXpkdnpBRHNDVmhhRkluTnNldmRZMWlPRlJhYktEQU1QaE5fUW9XYktScVlRRGVfeU5MaHlpSWxLVm04cTEyQ2JNaV8zbllfcDdMOHhwdUZKbUtvQ0xjQWZoamVGN3BhbWVSdnhzTEM4NjNEZ2dUSDdKbk5RRTdPRVlieWhMT2NhLVNVY0g3QThfTXNJazZLY1JoQTFDaw?oc=5",
-        "domain": "www.npr.org",
-        "publisher": "NPR",
-        "publisher_url": "https://www.npr.org",
-        "language": "",
-        "seendate": "20261228T214016Z",
+        "seendate": "20261231T100609Z",
         "source": "GoogleNews"
       },
       {
@@ -209,13 +189,53 @@
         "source": "GoogleNews"
       },
       {
-        "title": "What’s Behind the US Attack on Cuba",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1oxVWdZLU1Yejc5MDBQTTU0amh4ZkJCZldWMTl1cllGLXUwQWgzaEphUDV0bkN6Yl9PZURmTkJhcFBQS3hOcDhJbjVMTGFDSFhvTkFFM1p1bjZSSEpELWk0MFd5MHBmajVwRmRJTVlEcFNyRUhMb2xFWl9OTmNSTzVlcmdIUmJtVmx1cHo2eDJMVkVKSzVRSm9maDdHOWgx?oc=5",
-        "domain": "www.bloomberg.com",
-        "publisher": "Bloomberg.com",
-        "publisher_url": "https://www.bloomberg.com",
+        "title": "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRWNSUTd3R1Z3ckFrLXdsNHU4Qy1td1FRbmJKakN6am8wNEROY3dCNHFQUk9haWRhLW9NeUNVRkJVeFp6YzZXLS12TXBHMlgtSm5qb29VeTFSU1JNTVZKUXRVemMzbFluSVVfel9hbTRncU5OcHJGMGFtMWJ5UkN0LXdJN0l6V1lVRWpHaEtrVDE4UnVYOWc?oc=5",
+        "domain": "www.cbc.ca",
+        "publisher": "CBC",
+        "publisher_url": "https://www.cbc.ca",
         "language": "",
-        "seendate": "20261230T200819Z",
+        "seendate": "20261230T214427Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+        "domain": "www.reuters.com",
+        "publisher": "Reuters",
+        "publisher_url": "https://www.reuters.com",
+        "language": "",
+        "seendate": "20261228T102000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdEpWdkl0MEtHSTR3YlhuMTdrUVhvQUpRdmZRZ0doaFEzY0k5U1ZTQ21QekFtUk5iTjE5MmY0ekloQVFsR2NpN1BjMVNiOUM5TGdUclJfQ084NVpOYXJaNzVMODU0Vk0ydG5lWlE3cW5Vdko2YzB5VVhFcTJEcHNPWUp3RHU2aGJsOERmbEFIb1R6Mzk4TzFSYmo3bnFXMDVpT2xoSXNvNFBld9IBrwFBVV95cUxNX254d1hKVjlKNDY0U0V4M1drLW85dmtqcnJOMmVYbGhxVHRUc2Zudi1uVGVyMG1HZ0szaGxYMk1nemwtamVySnl4b1Z4VGtQSkJOd19TVVkxelBxeVpLaUJZenh1QWtQSE5NXzUyWHdiTjR5YzVuOEVZMVcyZTFfb1VJZ3NkaTd3aHQ5WnVsSWVFamtNSjZsVVEyWXN6ODhsY3ZJMEpZckV6WGVaVUE4?oc=5",
+        "domain": "www.aljazeera.com",
+        "publisher": "Al Jazeera",
+        "publisher_url": "https://www.aljazeera.com",
+        "language": "",
+        "seendate": "20261231T113606Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "What you need to know about the Monroe Doctrine, the embargo and Cuba",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSk4xd3hOVGZfSEQ5MUF3WVVsZWx4LXpkdnpBRHNDVmhhRkluTnNldmRZMWlPRlJhYktEQU1QaE5fUW9XYktScVlRRGVfeU5MaHlpSWxLVm04cTEyQ2JNaV8zbllfcDdMOHhwdUZKbUtvQ0xjQWZoamVGN3BhbWVSdnhzTEM4NjNEZ2dUSDdKbk5RRTdPRVlieWhMT2NhLVNVY0g3QThfTXNJazZLY1JoQTFDaw?oc=5",
+        "domain": "www.npr.org",
+        "publisher": "NPR",
+        "publisher_url": "https://www.npr.org",
+        "language": "",
+        "seendate": "20261228T214016Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "U.S. Confrontation With Cuba | Global Conflict Tracker",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVWxEbWlhUDZiQTM0ZjdpR202ZzUzYU9jTE5zbHkzMHcxWWlRN3A5cVRzRlJnNjVwZjFhZi1wTHJER0JhRmVaYkg5aTNXc1dWa09qXzJxcE9fUWZvVUN2M0ZpNkZUX1dpajU1OHp4V0NNOE5Zai1fTXlOeE5FMUMxLWs2YVFVQzg?oc=5",
+        "domain": "www.cfr.org",
+        "publisher": "Council on Foreign Relations",
+        "publisher_url": "https://www.cfr.org",
+        "language": "",
+        "seendate": "20261229T213000Z",
         "source": "GoogleNews"
       },
       {
@@ -239,33 +259,43 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Republican senator makes case for sanctions on Cuba, not war",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUWViRkkxcjVEOHN1RHp4dWhVajZJYTJOc1UyMFFFM1ltMUktd0dVRk1WOWl0d2QzeW5iMnFOMk9oQkV1LWlIVmJxME5yVUdFVFYwUUVBOE55WVBYUXpjcTFUSl9yTHlLZWtBaUlFUHRVdWhWckpQRV9GelNSWHo0enhqTDVDc1R0R2l0RmViMmpEYnhnc0VYSE51TktvS1J4SGMzSE5FVDFzZHZya3BEdDdEdw?oc=5",
-        "domain": "www.latimes.com",
-        "publisher": "Los Angeles Times",
-        "publisher_url": "https://www.latimes.com",
+        "title": "Turkey: We expect US to lift sanctions as soon as possible",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPamdlLW9zSFRFdFBvbTJRaFpQZDhSMU1XZlN0UmFKcXpKLUJjLUZhX2c5MXZyTlFoSDRiczZsQ2lZczBzeHR5bFJIODdwRFJjeTMwcUtmelJ3R2ROQzJQYV9jaVRuaHJPaFVhRmlwQnEySkpVcDFaTEVlbWpJYWQ5UWlIR1lGZ2tjR2ZHTVg1Vzh4Vk1ZWHdqOXMwUzZraDZRNHdCNWtB?oc=5",
+        "domain": "breakingthenews.net",
+        "publisher": "Breakingthenews.net",
+        "publisher_url": "https://breakingthenews.net",
         "language": "",
-        "seendate": "20261227T194404Z",
+        "seendate": "20261231T103100Z",
         "source": "GoogleNews"
       },
       {
-        "title": "DW News. . While ordinary Cubans struggle with food shortages and blackouts, a new class of wealthy entrepreneurs is emerging, partly through trade with the United States. #dwnews #Cuba",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR2NnR3NwcXZlYkE2MnVQbWZFOG1fSE9fMFFzQVl1UVdXWTBoNjBYVHh6dXJyUUlJTEhHOGRITWN3N3pOQWhha0s1V19sR2s2V09keHVqSDRySUp5cmVVVE5qNEwzaUdxT2VxT1ZqZjF2cnVmaDZySGhQYzBVenFtY3djNEhvU09ib2tqWTB2VE9rWkw4TUxvbHg4a1RIcEVhMUJXcU9hYXhYN2s?oc=5",
-        "domain": "www.facebook.com",
-        "publisher": "Facebook",
-        "publisher_url": "https://www.facebook.com",
+        "title": "Turkey cites security concerns for withholding S-400 destination, urges US to lift sanctions",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMnY3VlREZzNJcTNENmRFVVhEVEJza0JMVTExQXpoLWtrUXFNUmxrdnowYk40cGZvc05paTd0Sk4ySUFqVkxkSWcyNTN6SjRlTGFmYm1UZi1pNzB2dFZxb0xNVHdSdkdrNnhxQUNGOUx0dEJvVUhPdTlVeHVOb2pJRUNFRXJZbWE0LWphd2xSRFRhQVhReERUUnVhYTd4THpVV1hha1h6VnRBcE9yVHJmT1k1MkhQNVhFdVJZVnNQOXFweEc5MDRaaNIBzgFBVV95cUxPbmY2bS10ODBJakd1ZDFhWmlWT3NnRXFDc2ZrMFlHamRZRHgyVXA0YVlRSmM3R2lNdjVkbUVPMlNSNktnSjhCVUExRk1ETHR3LVE0SXkxY2Rmcmw3cDhYREZDQTlEeTFSdl9WZWQ2ZWZueUZCNGNNalBGandCNzlZLTZBV3dBWDB1bWYtWU1fYmhJeXFMUldzNExmNTN2cDY0aUg3cUNXak9QYldsNndrd2RVWm95WW5GZHpxNVI3S3F3MU1IQTFyaDN5QS1yQQ?oc=5",
+        "domain": "turkishminute.com",
+        "publisher": "Turkish Minute",
+        "publisher_url": "https://turkishminute.com",
         "language": "",
-        "seendate": "20261231T032654Z",
+        "seendate": "20261231T130411Z",
         "source": "GoogleNews"
       },
       {
-        "title": "U.S. Confrontation With Cuba | Global Conflict Tracker",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVWxEbWlhUDZiQTM0ZjdpR202ZzUzYU9jTE5zbHkzMHcxWWlRN3A5cVRzRlJnNjVwZjFhZi1wTHJER0JhRmVaYkg5aTNXc1dWa09qXzJxcE9fUWZvVUN2M0ZpNkZUX1dpajU1OHp4V0NNOE5Zai1fTXlOeE5FMUMxLWs2YVFVQzg?oc=5",
-        "domain": "www.cfr.org",
-        "publisher": "Council on Foreign Relations",
-        "publisher_url": "https://www.cfr.org",
+        "title": "Will Switzerland adopt EU sanctions against Russian sport?",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9rOXlIQVItQXBuMDNLbGJRaWpBeFBjYUs4eFN3aDhOdnNWLWRadEpnbDdYcXlrN2VZYUlF?oc=5",
+        "domain": "t.co",
+        "publisher": "Howl.Link",
+        "publisher_url": "https://t.co",
         "language": "",
-        "seendate": "20261228T163322Z",
+        "seendate": "20261230T203343Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Security Council Sanctions Committee Concerning Democratic Republic of the Congo Discusses Midterm Report of Group of Experts",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE14bDNUbFhCbWdPaXpiYjNHSklNTkVFVG9yOGZpSEQ1U2loMjJzb1phUzlneGw2WlNwX1E5VlVGZnFUeDVNekxNVVB3NXlzWW55N2FJeVM3bw?oc=5",
+        "domain": "press.un.org",
+        "publisher": "UN Meetings Coverage and Press Releases",
+        "publisher_url": "https://press.un.org",
+        "language": "",
+        "seendate": "20261228T050000Z",
         "source": "GoogleNews"
       },
       {
@@ -279,23 +309,43 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Kyrgyzstan reports liquidating 96 companies over their involvement in sanctions evasion",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HN2ZuejlnS0NuSTltTEc1SmtnX1lLYjkwZ0txN2xHZnBCZERIbjFuQnBLazZXeEpYUTNCZHJFOFJWcHNFcHZodFZhcw?oc=5",
-        "domain": "theins.press",
-        "publisher": "https://theins.press/en",
-        "publisher_url": "https://theins.press",
+        "title": "Shafaq News..US Treasury sanctions over 319 Iran-linked targets",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ19YNXNoVWZjZnJYeVk0ZzA5M1NXMm9VQ0VFMWxHcFFkNjBQZ3RPa085R2tIWnQ4aTY4aUlCdVU1cXV2WE9OVTZCUWlrMXJQNFU4MXFjQk1XOUt5QXRnajBPandOLXRDMkpXN0JOVm11WU9aZXF4eFZDbkFrQmRMcHBzLUk?oc=5",
+        "domain": "shafaq.com",
+        "publisher": "شفق نيوز",
+        "publisher_url": "https://shafaq.com",
         "language": "",
-        "seendate": "20261230T143938Z",
+        "seendate": "20261230T164220Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Sanctions failed, so Congress voted for more",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM1Y1Mm5SMlVCMWVHX3RiQllXRjM0aEUyWk1NeWZHNGRLTWNSS250dkw0QmhyNU5yWDZsb1RlMkh0aWdINDZ1YjlrTnlBMXN1RWRvZDhJa0h6V2dWNXlfa2U4X0hPU21RN3I1YmFDTUNhT0VnU1dTOTdubXgzbmgtUm9oT2VrbkUxNmtIVm9naEVybnc?oc=5",
-        "domain": "www.struggle-la-lucha.org",
-        "publisher": "Struggle-La Lucha",
-        "publisher_url": "https://www.struggle-la-lucha.org",
+        "title": "Kyrgyzstan Targets Sanctions Evasion With Company Closures and Tighter Cryptocurrency Controls",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUEY3Qm8xaFFqYXhWb2M2UDVoanRzSURNTEEwam9vMmdTUWlHcWRrbE9YcmUwTTEzTjdtWHZnZ1ZLbXZEdVNCTWJrc1prenZBNG1hRXBTdEVkRkFpdXBWdGszbEc2cFI1TVhSMU45TGJRUVVvc0VOeDRxcXJuRVVmTFUtNVE3NGNGTnE4MHJPeTZ0WEJTb0MySVBDQlZmVUlEQ1cwa3RxemdCcTlTT19ZWDBEMHJ0TFlodk5GdFZENFRWUWdzTDRTU0k0SUc?oc=5",
+        "domain": "united24media.com",
+        "publisher": "UNITED24 Media",
+        "publisher_url": "https://united24media.com",
         "language": "",
-        "seendate": "20261230T182129Z",
+        "seendate": "20261230T123729Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow's Arctic Gas Exports",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS0c2QXpIOC03MmRqVUhMYVZ0dDIyYTktaENublBwSDlGYi1HTEF3R2hwLXB3Z0tVTEFtUEVBYy1KYnZmVXlYUnR3VkxmT2l1UHVJMU9iRm1YUFBKbE5iSmx2RHN6WFRhOVZSR0pPYXpmc3ByVzhBc2tMTzZCVzJBNDJHMFVBdk1rMWg3ZUxRNlYydVRkamhEdEtYUV82VE82ZkdSeW1sWmZTbWJqWVE?oc=5",
+        "domain": "gcaptain.com",
+        "publisher": "gCaptain",
+        "publisher_url": "https://gcaptain.com",
+        "language": "",
+        "seendate": "20261230T100655Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "For Cubans worn by sanctions, bombs add fear to hunger",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RdnM1RWxWeDNCUkZaQzNtNlJ5ZlJzMTY2N01aa2VUTUVtVW4xM1JFX180bXBnUzRXdE52X1NnUHg1SE81SUtObkdBUlBnMjZNUVJCVmxJVTl2OXV1TmFVWWdpbVN5OUg1RHZWNjlOODNlbGJDVDAyb1hQVVVKZw?oc=5",
+        "domain": "www.chinadaily.com.cn",
+        "publisher": "China Daily",
+        "publisher_url": "https://www.chinadaily.com.cn",
+        "language": "",
+        "seendate": "20261231T034320Z",
         "source": "GoogleNews"
       },
       {
@@ -309,6 +359,36 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Ankara demands that Washington lift sanctions following the removal of S-400 systems",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdDI3YXJBUlJITTVEc0dNdFo4UllTSGlkSTllRGxyV3I2ZEJQdmtMdXRwWDVqN0ttTTJINC02Q3N5Ukg1ci1XekJqY3Q3dXFabjhsUERxVDBzemxtX3pmUHVlakJTdW9KcmdSVU9oS1dObGZWWm8tYXRlRDloSVBBV2lFZGZzQW43U1p1SjVCbG5kR0ZlLWxmdXcxQ3pUWWt6S3RPbDMtcEpqSFg4dEM5dGg5b3czSWZYam5ZcjN3N2pJRTZ2S0RIQ3FZWl9vRnkxLUxUNTg3NA?oc=5",
+        "domain": "www.voiceofemirates.com",
+        "publisher": "صوت الإمارات",
+        "publisher_url": "https://www.voiceofemirates.com",
+        "language": "",
+        "seendate": "20261231T112328Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "What is GAESA? The shadowy conglomerate funding Cuba's military faces pressure from U.S. sanctions",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4Q29HUDdRWjA1NVVQOVQtNDZ3NkxHOEgtaHJSNnpDcXhoMHJPY01sUWhHMzV1V2lVVmpWWkZYbXREdG1YN2Q0bHJiV2JxOGEwOFdIdTN4ODBVTklvVjkxM25Zaw?oc=5",
+        "domain": "www.wbur.org",
+        "publisher": "WBUR",
+        "publisher_url": "https://www.wbur.org",
+        "language": "",
+        "seendate": "20261230T165142Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "After EU's unprecedented crypto ban, Kyrgyzstan shuts down 96 companies amid Russia sanctions evasion concerns",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWjFCT0tkaTJ5Q0U2T215bWhuUklKZDFxVGlfeXBOckNicnVtRkxEZjVKT3RtaW1pb2J5X3hfVnBjeWJuRWZKQU9jUXdFREUxaVRtOGpfUmVwX3dUZWN3Z1NscTB5MVJ6ZTZOWWw4VEp4VENES2VFTHNWVG5TTzhId1NaYkI3MGtuRkVJdXlqZFhxQ2RmWjJiand6VGx3aEt0aVpZbFhhUG1Fa1lmSWMtc3hVTTYxbWlMVmJSYXB3NlppbkVjZzVfN2ZmV1F3cU1UMF9J?oc=5",
+        "domain": "kyivindependent.com",
+        "publisher": "The Kyiv Independent",
+        "publisher_url": "https://kyivindependent.com",
+        "language": "",
+        "seendate": "20261230T130751Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "US sanctions failed to stop Singapore businessman from aiding Iran’s oil trade - WSJ",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93OGlXVmpPSGhPVXVtTUZJT0ZsRUVuVklBb0Jtck1uR0IxczhhdTgyTm9qNDF3TTdYZWU4Z0M4bGZMeGljWlU0TXBoaGxCaERaMFE?oc=5",
         "domain": "www.iranintl.com",
@@ -319,33 +399,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Russian LNG tankers gather off Norway as EU sanctions threaten Moscow’a Arctic gas trade",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb2VZSkJrejUwa29BQUg2M3VPQnFXcjFOSHBIeVI1ZnRraWsyRzVaVU9ha1RWM2VMRGxwM3dXX2hzZldtbTB4dXZVZm5rVi03djQ5dGdraGJVZ3RxNkM0X1h4ek9kZC1jaEtfTTdhb3RSV2h6TkE1X205WVo3QXNqSnFabE0ydENBVXJhSDFwcm5IX1JESXYxZngtb21hUGYtMDVaUzA1ZkpWa2Nwa3VyMnJDSnRCYnI3aGc?oc=5",
-        "domain": "euobserver.com",
-        "publisher": "EUobserver",
-        "publisher_url": "https://euobserver.com",
+        "title": "What’s Behind the US Attack on Cuba",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1oxVWdZLU1Yejc5MDBQTTU0amh4ZkJCZldWMTl1cllGLXUwQWgzaEphUDV0bkN6Yl9PZURmTkJhcFBQS3hOcDhJbjVMTGFDSFhvTkFFM1p1bjZSSEpELWk0MFd5MHBmajVwRmRJTVlEcFNyRUhMb2xFWl9OTmNSTzVlcmdIUmJtVmx1cHo2eDJMVkVKSzVRSm9maDdHOWgx?oc=5",
+        "domain": "www.bloomberg.com",
+        "publisher": "Bloomberg",
+        "publisher_url": "https://www.bloomberg.com",
         "language": "",
-        "seendate": "20261230T120000Z",
+        "seendate": "20261230T200819Z",
         "source": "GoogleNews"
       },
       {
-        "title": "TIMELINE - Sanctions to strikes: How Trump escalated US pressure on Cuba",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM282T3l4ZHRQaVlQTlhFNXU2QV9JcUs2S1JHam1MZ3hUc1VNUWFrRUczekVvSHBxM0VRQXNNYWNyYl82WEM2NktxdllqNWtuMjJ0UjFnZkFpcjhnYmc4aWR3RXNiRG9XWFdlTnJ0UVR1bUxlaDVLTDBsOWlDRDE1a2lUZzhhVkVacDU3NGJGX2ZCa2tNeG4wQjgwQUdLUUw3QXAtcUVaSS1IeE1RbmY4NA?oc=5",
-        "domain": "www.aa.com.tr",
-        "publisher": "Anadolu Ajansı",
-        "publisher_url": "https://www.aa.com.tr",
+        "title": "Turkey expects US to start lifting sanctions after sending Russian S-400s abroad",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR1VrYnF3cG1WS3pOeUFUSGFJUlRRUDdNN0M3TkxFZExjbmJ4ZHI2VF9vN0RYeFVTZ25LZFBpR01DMnR3bTRyUXJZZHRJdllpQ09GdzAwemJXbVUwY29KYmw1OWhVZUNOMDlKV2tYN2tKd1VOaV9YczFMQWU5LU5ReEV6TFYwZnFsdzJzMFdjU2VCamt0b1luTHA2bFdXa25MYVBMOXdzUmw3UQ?oc=5",
+        "domain": "primexbt.com",
+        "publisher": "PrimeXBT",
+        "publisher_url": "https://primexbt.com",
         "language": "",
-        "seendate": "20261228T121542Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Singapore and Hong Kong Defy US Unilateral Sanctions Against Iran",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORzFyc3N2My03T2FYWnc3eFB2a0tUaXFxWFNXZVY1QmNqeUlzemFpZ3g2eFlGRmZXbHcxU3NtQ3poUkd6LTQ5QjhoTlpLbjNPbUhXT2xpbjE3QXlvTXBfWXAtUFNnSldReGlSbXZ1dEFINzByZWtKYUFyazk4aU9US3FIT1hfQVNmbFZaMHFn?oc=5",
-        "domain": "wanaen.com",
-        "publisher": "WANA News Agency",
-        "publisher_url": "https://wanaen.com",
-        "language": "",
-        "seendate": "20261230T091435Z",
+        "seendate": "20261231T110202Z",
         "source": "GoogleNews"
       },
       {
@@ -359,6 +429,36 @@
         "source": "GoogleNews"
       },
       {
+        "title": "TIMELINE - Sanctions to strikes: How Trump escalated US pressure on Cuba",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM282T3l4ZHRQaVlQTlhFNXU2QV9JcUs2S1JHam1MZ3hUc1VNUWFrRUczekVvSHBxM0VRQXNNYWNyYl82WEM2NktxdllqNWtuMjJ0UjFnZkFpcjhnYmc4aWR3RXNiRG9XWFdlTnJ0UVR1bUxlaDVLTDBsOWlDRDE1a2lUZzhhVkVacDU3NGJGX2ZCa2tNeG4wQjgwQUdLUUw3QXAtcUVaSS1IeE1RbmY4NA?oc=5",
+        "domain": "www.aa.com.tr",
+        "publisher": "Anadolu Ajansı",
+        "publisher_url": "https://www.aa.com.tr",
+        "language": "",
+        "seendate": "20261228T121542Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Kyrgyzstan liquidates nearly 100 companies suspected of evading Russia sanctions",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02SDM4U0daXzhHQjhvb3A0bVVkOTRqc09qRjNaS1pvOGREdkNRc0VtZ1NVVUlRQ1AxMXVTNEc0Y01ac3QtNnp2b2x2ZHFRTmtxTlo1b2s3TmQyaVpaOGVUWXVLZUfSAXBBVV95cUxNdThLVUp6RFh4ZW9iZUZOVmdLVWhCVE5QamNPV3ZPZTJpTTRCUFQ0SjZVTzdVS1haRnNWdnBndGU2Z0JtMUxsZk9Qc0UzSTFrSzJ4YXp4LUVjU3lnUEpVeHRZa3FWRGlpQzlYLUxOcXp5?oc=5",
+        "domain": "www.pravda.com.ua",
+        "publisher": "Українська правда",
+        "publisher_url": "https://www.pravda.com.ua",
+        "language": "",
+        "seendate": "20261230T102800Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Türkiye Urges US to Lift Sanctions After Removal of Russian S-400 Systems",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcHJHU2NxZG9hNVVZLTZtQVpvOGxfNXM4cTBJaXBTTWdMb1JSNC1wdXhoQWN6bk5EZFZTaHlmLXpCdWVHRXVyNjl5ay02TEZCSVA3QzdrTFdGazFYaTdBQnRxSXRNcWdvTUswM3lQTVltcUFCTERCSkZBRTdtRjJacmFqQXBMQWUyRUpPSTdNVy1vWWhXQVctaA?oc=5",
+        "domain": "thediplomaticinsight.com",
+        "publisher": "The Diplomatic Insight",
+        "publisher_url": "https://thediplomaticinsight.com",
+        "language": "",
+        "seendate": "20261231T123408Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Iran Says Direct US Talks Meaningless Without Sanctions, Blockade Relief",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iVnV4LV9mRkg0WXNMMWplVkVnZEdnc3F5SG1lV2p3YjdwYVFzZk9Eel81VHlEb2FTNWJ3X1pvelF2aU1CZjB5NC1ZSEFLSmdwNmY5V3loYXdScUFiTnlfRHpoZTY2TGQtQnBVdmQtRQ?oc=5",
         "domain": "thedefensepost.com",
@@ -369,43 +469,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Weekly Regulatory Briefing: OFAC, BIS, ITAR, Whistleblower And INTERPOL Updates",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVXMtUXN1dW9PckJNRm5WNUxnbldpNzNHdWRUamkyT2ZNeWx2RXpYZUY5bTRYamtQeUtMN3JuODdTSnl5Q3pPVFVjTDU3anlmclNmdXNDSUF2cXlRdmd3VDZLaTlxSjhqbHNCaUJ2a3dyQUEyall1T0s4Ni1kT3IwYkRhV2lpODFnbkFVTVBzQktfZTl3RF9IMUdJZEdRRlFFWG1abHNyMUk5NWZQejEwV0MxbFk1cHpBbFc4ajhUZy1nSGtyMGViOVRXVjFRZzl0R2MwQ2doOHNhS2txNzYyWUMwVm5LX28?oc=5",
-        "domain": "www.legal500.com",
-        "publisher": "Legal 500",
-        "publisher_url": "https://www.legal500.com",
+        "title": "US sanctions, not just communism, broke Cuba | Opinion",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BZXJtS1EzZ25fQWVHckMwa0xNbDlkclVYRk5NVEpRTm1Ea3hlWlczYlZBTE5Pa3hOeC1RbnVuOXNic3RGcC1QWDRCbmFFSm1zZGJPUEFZUWVVakxWQU5nYjk5RVAwc0lQeHUxa3k1ZkwyUVdzeVVfbHhTQQ?oc=5",
+        "domain": "www.kansas.com",
+        "publisher": "Wichita Eagle",
+        "publisher_url": "https://www.kansas.com",
         "language": "",
-        "seendate": "20261230T083101Z",
+        "seendate": "20261230T203000Z",
         "source": "GoogleNews"
       },
       {
-        "title": "ODM condemns US military strikes against Cuba, calls for lifting of economic embargo",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBFSXFVX2hLYkxsMXpBUldEd19hWkNCU2NxaHhxUGY1MFdMVnJrOVVkTEgzaWZDOFhKbklz?oc=5",
-        "domain": "t.co",
-        "publisher": "Howl.Link",
-        "publisher_url": "https://t.co",
+        "title": "DW News. . While ordinary Cubans struggle with food shortages and blackouts, a new class of wealthy entrepreneurs is emerging, partly through trade with the United States. #dwnews #Cuba",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR2NnR3NwcXZlYkE2MnVQbWZFOG1fSE9fMFFzQVl1UVdXWTBoNjBYVHh6dXJyUUlJTEhHOGRITWN3N3pOQWhha0s1V19sR2s2V09keHVqSDRySUp5cmVVVE5qNEwzaUdxT2VxT1ZqZjF2cnVmaDZySGhQYzBVenFtY3djNEhvU09ib2tqWTB2VE9rWkw4TUxvbHg4a1RIcEVhMUJXcU9hYXhYN2s?oc=5",
+        "domain": "www.facebook.com",
+        "publisher": "Facebook",
+        "publisher_url": "https://www.facebook.com",
         "language": "",
-        "seendate": "20261231T042111Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Iran’s cement industry didn’t face production decline in sanctions, war: industry minister",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdVhXaFJ6b0Q1UTNuZ1BrR0FuMjdubzFJSTJEb2N6bWx6X1l5ZnRxY2lPdFJwYTFhcXhIMndXT1RZaGxEbzNnbHhDeU5hMWhhUG9jNElfd216LUtyYkhHcTFvcWhCenFEekhNSW9UemdUTW14cXc5UlY0bkF0NG0wLTN2VkxVbEdYQ1FJWjVRQm9BOF9EanU2R3JoajF0c09BLXpBT2xzaklQUQ?oc=5",
-        "domain": "www.tehrantimes.com",
-        "publisher": "Tehran Times",
-        "publisher_url": "https://www.tehrantimes.com",
-        "language": "",
-        "seendate": "20261230T135145Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "New video of Kim Jon Un's teen daughter skiing raises questions of international sanctions violations",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMWh1Nm1LRzZ3U3VkNVJnZ1VBSG5nRjNpRjFYVEhDdHVQUWgyVGNGYTM4bHZYaXljQTlIVkVfX1dDRENqSUpWLUYyT21LYzMwTU5qSEozLTJZMVNZVGtfcGdVd0U1aFdKV1p1cWlJcDVIdjdKaWtWRjNfamhxbDBxUw?oc=5",
-        "domain": "www.sanluisobispo.com",
-        "publisher": "San Luis Obispo Tribune",
-        "publisher_url": "https://www.sanluisobispo.com",
-        "language": "",
-        "seendate": "20261230T220407Z",
+        "seendate": "20261231T032654Z",
         "source": "GoogleNews"
       },
       {
@@ -419,13 +499,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "'No war on Cuba': Dozens pour out to condemn airstrikes, blockade against Cuba",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVmxWc3FhMFJSWjhwLUhPeXl1UkZWaUZkaXExYlc4NGpJTXEwZF8wMC1fcXdOdzJKM2NPdHhxMktXQ2NDYkdDT1RaNmszeG92ajRSWkhobWFrVE1TcDJNRk5MbUVVSDBiVkRNeThKeGhwV3dsaHh6TFktTXpUUHlyQTVZai1oZnIwZ2QydGthN3B6aVNySmVkSG1EREhXVlNIc2MtV0ZTT1ZsSjhITm5vcFRhV2RFb0pkY2cyQW0tcVJpSkNuV0E?oc=5",
-        "domain": "www.dispatch.com",
-        "publisher": "The Columbus Dispatch",
-        "publisher_url": "https://www.dispatch.com",
+        "title": "Sanctions failed, so Congress voted for more",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM1Y1Mm5SMlVCMWVHX3RiQllXRjM0aEUyWk1NeWZHNGRLTWNSS250dkw0QmhyNU5yWDZsb1RlMkh0aWdINDZ1YjlrTnlBMXN1RWRvZDhJa0h6V2dWNXlfa2U4X0hPU21RN3I1YmFDTUNhT0VnU1dTOTdubXgzbmgtUm9oT2VrbkUxNmtIVm9naEVybnc?oc=5",
+        "domain": "www.struggle-la-lucha.org",
+        "publisher": "Struggle-La Lucha",
+        "publisher_url": "https://www.struggle-la-lucha.org",
         "language": "",
-        "seendate": "20261231T003200Z",
+        "seendate": "20261230T182129Z",
         "source": "GoogleNews"
       },
       {
@@ -447,90 +527,20 @@
         "language": "",
         "seendate": "20261229T121408Z",
         "source": "GoogleNews"
-      },
-      {
-        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc2dLX0ZXd05heHh2QklXSTlTV212TWI5YmdtY3RGVzBUa3B1X0xGQVhuNUFCb1RHcXBDZTBqM09jY2s5bmtRV0plYi1PWk9vU3JjbDhXdHNLN2p0aUllRjRWQ1VxU3ktS1oteXoxd2J0bnZrTVEzUkRJM3M1VTNnWWw0N1hxMHpuZ0J0Q0ExTWtBNDFnbURFR1pqVWRCQ3FGOHlwOV9IN3F0UdIBrwFBVV95cUxQVzlXNy0tQjB5cTdmbWRac0dCMTJCUE5VZmRlRzF4Q1JhLVk0MFpTdTIzSGh3MXloTTZSV3hvSHdnSW5OVDZqODBONUo4UXlrYjZPRHR4bTZ4SXFyY3dhN2tuLUh1VTZKek4tN3l3dUpvSVlaajFBMkpVeG5nMzl2a0tqS202T3MtVkhpb28ybFVPTl96SkVGUmN0ejBRdHZ2NlZ2bDRhNWZFVzFZTHRR?oc=5",
-        "domain": "oilprice.com",
-        "publisher": "Crude Oil Prices Today | OilPrice.com",
-        "publisher_url": "https://oilprice.com",
-        "language": "",
-        "seendate": "20261228T170000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Türk deplores US strikes on Cuba",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN0IyYlpjNnJTTXRlTndQT3ZkRDNhZVE5S1ZXdVdzMWFtTnRoMi1sVHl2LTR4RVlKTHJLZnNtb1dkRFVVdVZMemRKUWRxSDN1b05MMWlLclJuUnItTFFPY2l1ckVPQzV2ZkVpU2NXdXZoZ24yMWVSdzRUZUtRR0RyWF9yUQ?oc=5",
-        "domain": "www.ohchr.org",
-        "publisher": "ohchr",
-        "publisher_url": "https://www.ohchr.org",
-        "language": "",
-        "seendate": "20261228T175714Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWhkcHBrSlFUeGFPcmRMSElGX3RfcndlVjdEV3M2dkhGeTFhaXdqbXdaQ2J0bjhhTEswMjlTRERjZWl4ZXVkMERhcGhqUGtITU1ud3AwWmp5R3RYdnR4aGl0aUo1UzJDZDYwTmR0bDEzWmFYay1nNVNfcmQ2UmxacldPem5OZ2N2N1RXWUh2MExXdGJBZklVZy1jaDVsN0UtODJuTG9qOTIzaDRydnVRYkF2bFgyZ2s?oc=5",
-        "domain": "www.arabnews.com",
-        "publisher": "Arab News",
-        "publisher_url": "https://www.arabnews.com",
-        "language": "",
-        "seendate": "20261228T103128Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US talks pointless without sanctions relief, lifting of blockade: Iran",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BVWdUYkZJTEJ2ampZMjZpY0xYQURaNjM2V2VjZjRPRDJ5NEFUeG84YnVnR29FQ3d3WC14T0p4WE93SXYtSW5ubDQyUmZ3d002M28zQmRrOU4?oc=5",
-        "domain": "www.trtworld.com",
-        "publisher": "TRT World",
-        "publisher_url": "https://www.trtworld.com",
-        "language": "",
-        "seendate": "20261228T192833Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Three Russians and two Lithuanians are suspected of circumventing sanctions against Russia",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDaV9aaFMzeHdXa2lySVlvYnlzNzBKUXRfQUV4aTlwUi1TMXNvbkZNc1pZa1F2VjI0TkhCbTlJVlNFMGRvNWJyY3BjNV9USWpVaW5USlRDeUxxY0dXOGZ6VncySmjSAXBBVV95cUxPRUlpNTVIcGNOZGt1VmpKVmxOV01CRlozQVBYVnNDdnRnMDcyR3FhRjJYWGtrMXhXaVM4bmdId21oa1BFM0tiWWhzTWRONlR4N1Vza01xbG5IMW1ucFV0ZlRYY1pYclNlb3ZkVWhuMGpR?oc=5",
-        "domain": "www.pravda.com.ua",
-        "publisher": "Українська правда",
-        "publisher_url": "https://www.pravda.com.ua",
-        "language": "",
-        "seendate": "20261229T110800Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU countries politically agree on 22nd package of Russia sanctions, diplomats say",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdlpSdHgtekZRTmhYS2Z3eWhpZnFCQXByTDZKcFlDckZzYzRTbnZNaG1CY1NKc3lKaHFkOXVOV3VTQ2FyRjdQbFphV1QyZzFWQXZFczMxcjJEbkpoRHl1RlRvME9QNGRkdGVQZmJDMWRWeDBpNVFlTFdzSEFkaWdzcGhKd2pldmhUUERscmZZOWxybXU0c1oxZ3pWQVhxRGlJRTJQNGYzOUsxSXVTdWFZR3lvYTNINVE?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
-        "language": "",
-        "seendate": "20261214T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US sanctions, not just communism, broke Cuba | Opinion",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTGtWdjItOEZjUlh4Q3gxSXg4a0VYdkJVY19mcVFLa0ZjMnVMM2dtRzV3N1U4UDA1V2UtRi1jUVZxUWJ5dTNMMWJuQXd4LWJ3V2tjcXROeV9FZXFPMnRlWnhiaHBvdXgtdGZramdNU0dvc250bl8tZDFHVFN6dV9ubkIydkZ1akhfNldvR3FYMnVCVW1XaWhwbU5EQ2dSeVIyb3lmR3JfOHVnTVZvUDlnclVveDhwWFRhcTlrZkR1c1JiLTQ5YVR1T19lUTIzYmV2Z1E?oc=5",
-        "domain": "www.oklahoman.com",
-        "publisher": "The Oklahoman",
-        "publisher_url": "https://www.oklahoman.com",
-        "language": "",
-        "seendate": "20261230T203000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU tariffs and sanctions end Russian LNG imports: Last shipment left port",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3FOX1dWRXpSdVhKVGtuVDVUTE16aVN6bEFxQ1NUUVBJSjMyNVBZY3lVMUxhSTVER2JBLUZQYkxEWE5zUFVhc2FGalRRNWVGd1VuTTBXUjU1LXd4dUpBV25NZ1JpT241YXNpd1lJZHRaeFBweU9yVUZkUnJsTW5id3hLUkhZcXFEZldiMDh2VmRMZk95WTlQMlpBaTJKbjROejg3N1FQeExUaUVDQXc?oc=5",
-        "domain": "www.alcircle.com",
-        "publisher": "AL Circle",
-        "publisher_url": "https://www.alcircle.com",
-        "language": "",
-        "seendate": "20261230T113051Z",
-        "source": "GoogleNews"
       }
     ]
   },
   "events": [
+    {
+      "title": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3pzcnhVYWh0QWFrMkd1eURKUk9qdFNiSVBCekpCN3FrRURQZWVuZXZadHJYbFpZWllBamNYWTl1eFFCWk5vWWkweDBjMXkwSjJPeGRnZzBYTENleDJkNXFkLURjVGNKTW5BLVZMTUh4cy0xRjRvMlBaLUtkbEFGcEx5eWtRZUlSMDNTdGJkVWpLTDZ0VmhNTkxsY0FlYnJVdm1JNk9JYThIUlFraEpHLVo3bUVfV01SbkpuNVZRNjNzUzNwUDJWQ0l6dDE5anJtRnJ0aA?oc=5",
+      "domain": "www.reuters.com",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "language": "",
+      "seendate": "20261231T104636Z",
+      "source": "GoogleNews"
+    },
     {
       "title": "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOamdfNlAwZXFhXzEyRHdHMm5iakg4TEMxWTB3M2JEbHFXN0xLczV6bnQ4dzhTeEpHX21hR3NOeVhoSU82RzNyODhOYlR6ZURlN0lRXy0xVldyZW41Q3JsOVI3eHF5UnZKS0h2c3R6SW9sdDRjakxYNDdzV3NSS251dDczVVI?oc=5",
@@ -552,13 +562,63 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa1RSX0h5dW8wN05xSGdJNE81Q0ZkcjlQR2w2d1N4dTZ4NHhhVmlGZ1dyMHZzOWVfNUtTVmdCai1BeXZyQ2l6RE9GTUxVSUx6bXEzblhibElMX0RkcEx2elZ2V19LaURlS0RvSDFWVWI5ejNUcTBVUEx5YnNyNzl1TnJoRGhEbkpMbFlBZUM4UUlUakM4NW1HYjhIUTQxYk5NRF81ZWhxRWI1a3cyRTFkM0tOVklSSWNoUHJCOGd2LVlTdw?oc=5",
-      "domain": "www.pbs.org",
-      "publisher": "PBS",
-      "publisher_url": "https://www.pbs.org",
+      "title": "Turkiye wants US to end sanctions ‘as soon as possible’",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLWQ2WXNhdFZsZWxmUy1zd3pLR1BRNUU4WEh5YnVGaGtLZDRDM05LTTV5Vzc5bFFVazlJcm5WeXVUMVM5alRQY2FFbWRmX2NadkFrS3FRRUliVUZ5WFVESDg2WVJxODRKUUhlWGJKMTVYN3dQSWtkZWJwYllleHYtLUozODhfZndXN2pad1VCSjE5OGtDNkZadkMwMURNajg?oc=5",
+      "domain": "www.arabnews.com",
+      "publisher": "Arab News",
+      "publisher_url": "https://www.arabnews.com",
       "language": "",
-      "seendate": "20261225T194731Z",
+      "seendate": "20261231T101533Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Inside the military-run business empire that dominates Cuba's economy",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb2dHYWRQZXNNMDFjdkIzTHlsSGI0bjE3X0dhSUhmSEpRV3VhVVFrdmpkVDRDNnN2ZWZFWDdPOU5GWVJSNE9pdzR1V2F2MHJHSFhYOGhCaGhkWV9sMnRaRXVmRFVzUmRtNkpwWFZ6VzYzdnZjRXBjNFhSbUpxOUlBbUEtOFFNc0RTQm5QbjF1V0o1RVgwSWJ3TC1MN3NTNVR6a0hDdzFaWlZzdEhoa2ZueExHS2NhRXhSQnl1QjhB?oc=5",
+      "domain": "www.euronews.com",
+      "publisher": "Euronews.com",
+      "publisher_url": "https://www.euronews.com",
+      "language": "",
+      "seendate": "20261231T124544Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Türkiye Says US Must Lift Sanctions, Restrictions After Removal of S-400 Systems",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYnFqckp1NHdwd1Rael9IZmpRVERtbTcybGFyNmFsT3dCNnZsaldfV3hJdW1uaVRkZHB0YUxnbGVhbHpESmtDUXVOcmRDUFFYTkQtTUdyOUZtakNybUZXTTRZNzFsejk2S3c2U2d6V0l6WGxrR0FiV0YwVjdlZllFNExUOEhYZG1QRkpweklxSzFaYWZLRHpQWjAtdGczOGQzaHRSUTYzRTJZQnRqb2U5NjRTOEpBVHg2QmI1cHhNUQ?oc=5",
+      "domain": "english.aawsat.com",
+      "publisher": "ASHARQ AL-AWSAT English",
+      "publisher_url": "https://english.aawsat.com",
+      "language": "",
+      "seendate": "20261231T101643Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Turkey wants US to end sanctions 'as soon as possible'",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PNUJGSlFFM2ZPN3B3aE9RZGxodk5kVk4xTE1qc3c4OGo3bnFualRMQS1QN0xCZ3VhUDdaMkx5NVo0TUZZNUx3MlFWS3U4aWNyN1BpRnhIUzVTWFBrTEdDYjFxZnEtXzBKRGJ6YjRaNUFLdW83SjdsSzFLV2jSAYIBQVVfeXFMUGY3X21TcVlhS0R2NzNJbkIweGhLNG5RcmRrellyU2s4R0wtMjhXZG9sUVJPamRIZk1WQTJsZDR5RVlQTFgtczFQUnFIMHFObTMyVk13amt0U1lZWmZ2dHZka3FzZVlPUldDMXhJSXZCZUVPNHo2WTN3YUpySERLV2ZUQQ?oc=5",
+      "domain": "www.newarab.com",
+      "publisher": "The New Arab",
+      "publisher_url": "https://www.newarab.com",
+      "language": "",
+      "seendate": "20261231T105920Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "US reports sanctions on over 319 Iran-linked targets as Tehran rules out surrender",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZlNQZnV3RHRTUVhqaTZRdGw2ZmF2eVdvcGJrTHpGdzUtTmF6S0pVN3lFcTJhTXc3ekJNQUpIaU1zWDZtMmdKdmQ1UGo4a01JekotOThMbkx6ZkswTFAxZmNicVBwRzJNTmJvS0ttYy1GWm5fdlAzdDZRYlJPXzlYWkR1a3Z6eEVwa1c3d3NGb2xLcDF5S3lFWGNrdHRNRWVJUmtLZE82YzlxTE5paXlCSjVsanlaVTV3cHMyOEJKSWtsUU1FcWRrTXU2aGs0QjQwanc?oc=5",
+      "domain": "www.rudaw.net",
+      "publisher": "Rudaw",
+      "publisher_url": "https://www.rudaw.net",
+      "language": "",
+      "seendate": "20261230T214104Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Turkey wants US to end sanctions 'as soon as possible'",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdHV2R255UldibWlzT19ObEtTTlM2dHc3UTRkZjF0V1JhMGctWGdLcUg5bkJScVQwWmJSUmdxN2VBaTFKQTRlUU5ZWWJkMGlNQmZ3eTFjem5vMlRCR3JfNFpabDFSNGNPZ3VxYmRieU92UGltbHF0MXZTWktxME9hRVhvcEV6X0RVNmpRV0drUy0tRWQ5REhYb0V4Z0pjSWVaUTFwSg?oc=5",
+      "domain": "www.rfi.fr",
+      "publisher": "RFI",
+      "publisher_url": "https://www.rfi.fr",
+      "language": "",
+      "seendate": "20261231T130824Z",
       "source": "GoogleNews"
     },
     {
@@ -572,23 +632,23 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Kyrgyzstan Targets Sanctions Evasion With Company Closures and Tighter Cryptocurrency Controls",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUEY3Qm8xaFFqYXhWb2M2UDVoanRzSURNTEEwam9vMmdTUWlHcWRrbE9YcmUwTTEzTjdtWHZnZ1ZLbXZEdVNCTWJrc1prenZBNG1hRXBTdEVkRkFpdXBWdGszbEc2cFI1TVhSMU45TGJRUVVvc0VOeDRxcXJuRVVmTFUtNVE3NGNGTnE4MHJPeTZ0WEJTb0MySVBDQlZmVUlEQ1cwa3RxemdCcTlTT19ZWDBEMHJ0TFlodk5GdFZENFRWUWdzTDRTU0k0SUc?oc=5",
-      "domain": "united24media.com",
-      "publisher": "UNITED24 Media",
-      "publisher_url": "https://united24media.com",
+      "title": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFdjUU42cF9kdWlRa3ZEaTJnNkpQOEZheThSQm9DVW5oVTROUG5jUl9VQnB4N3hhd21SUm9SaG84V1EtTTZ1R2pZYzhoTlMxNTR1YVB6NzdCbmlmWG1fWWpQVDdCMFRRVDlXYVFCRVVnNk5NMF82cGozWWptRDVLNUVqVHk5ZEdKMkx5cDdBaUVjNGtyVEpzcVRDYmVVcWIwYk9NRGxB?oc=5",
+      "domain": "oilprice.com",
+      "publisher": "Crude Oil Prices Today | OilPrice.com",
+      "publisher_url": "https://oilprice.com",
       "language": "",
-      "seendate": "20261230T123729Z",
+      "seendate": "20261231T103651Z",
       "source": "GoogleNews"
     },
     {
-      "title": "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRWNSUTd3R1Z3ckFrLXdsNHU4Qy1td1FRbmJKakN6am8wNEROY3dCNHFQUk9haWRhLW9NeUNVRkJVeFp6YzZXLS12TXBHMlgtSm5qb29VeTFSU1JNTVZKUXRVemMzbFluSVVfel9hbTRncU5OcHJGMGFtMWJ5UkN0LXdJN0l6V1lVRWpHaEtrVDE4UnVYOWc?oc=5",
-      "domain": "www.cbc.ca",
-      "publisher": "CBC",
-      "publisher_url": "https://www.cbc.ca",
+      "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa1RSX0h5dW8wN05xSGdJNE81Q0ZkcjlQR2w2d1N4dTZ4NHhhVmlGZ1dyMHZzOWVfNUtTVmdCai1BeXZyQ2l6RE9GTUxVSUx6bXEzblhibElMX0RkcEx2elZ2V19LaURlS0RvSDFWVWI5ejNUcTBVUEx5YnNyNzl1TnJoRGhEbkpMbFlBZUM4UUlUakM4NW1HYjhIUTQxYk5NRF81ZWhxRWI1a3cyRTFkM0tOVklSSWNoUHJCOGd2LVlTdw?oc=5",
+      "domain": "www.pbs.org",
+      "publisher": "PBS",
+      "publisher_url": "https://www.pbs.org",
       "language": "",
-      "seendate": "20261230T214427Z",
+      "seendate": "20261225T194731Z",
       "source": "GoogleNews"
     },
     {
@@ -612,73 +672,13 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Will Switzerland adopt EU sanctions against Russian sport?",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9rOXlIQVItQXBuMDNLbGJRaWpBeFBjYUs4eFN3aDhOdnNWLWRadEpnbDdYcXlrN2VZYUlF?oc=5",
-      "domain": "t.co",
-      "publisher": "Howl.Link",
-      "publisher_url": "https://t.co",
+      "title": "Germany Convicts Two Businessmen for Selling Machine Tools to Russia Despite Sanctions",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNG01aGE3b2M1LVEwNlp6dFFMUDdwWVVwb1BDV3VHY05LMnFMbFJyQUIycGdZTlhDRG1hWGt5VkRFMlNSbTZIQ1lNSFFvVG11OEJVa212RUZOVmxSdzRfc2NvUlA5NDVUSG9xc1BGVVRlZlBhejVWZU9Xb2FPQjVBVzhPdWE5Y2gxamhtdEdNMWtaUWNzQWM3SjdmYVo4eWQzQzlhSDhULVVjWGJxSUkteFVQWWVkWEpMOHc?oc=5",
+      "domain": "militarnyi.com",
+      "publisher": "Мілітарний",
+      "publisher_url": "https://militarnyi.com",
       "language": "",
-      "seendate": "20261230T203343Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Shafaq News..US Treasury sanctions over 319 Iran-linked targets",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ19YNXNoVWZjZnJYeVk0ZzA5M1NXMm9VQ0VFMWxHcFFkNjBQZ3RPa085R2tIWnQ4aTY4aUlCdVU1cXV2WE9OVTZCUWlrMXJQNFU4MXFjQk1XOUt5QXRnajBPandOLXRDMkpXN0JOVm11WU9aZXF4eFZDbkFrQmRMcHBzLUk?oc=5",
-      "domain": "shafaq.com",
-      "publisher": "شفق نيوز",
-      "publisher_url": "https://shafaq.com",
-      "language": "",
-      "seendate": "20261230T164220Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "What is GAESA? The shadowy conglomerate funding Cuba's military faces pressure from U.S. sanctions",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4Q29HUDdRWjA1NVVQOVQtNDZ3NkxHOEgtaHJSNnpDcXhoMHJPY01sUWhHMzV1V2lVVmpWWkZYbXREdG1YN2Q0bHJiV2JxOGEwOFdIdTN4ODBVTklvVjkxM25Zaw?oc=5",
-      "domain": "www.wbur.org",
-      "publisher": "WBUR",
-      "publisher_url": "https://www.wbur.org",
-      "language": "",
-      "seendate": "20261230T165142Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow's Arctic Gas Exports",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS0c2QXpIOC03MmRqVUhMYVZ0dDIyYTktaENublBwSDlGYi1HTEF3R2hwLXB3Z0tVTEFtUEVBYy1KYnZmVXlYUnR3VkxmT2l1UHVJMU9iRm1YUFBKbE5iSmx2RHN6WFRhOVZSR0pPYXpmc3ByVzhBc2tMTzZCVzJBNDJHMFVBdk1rMWg3ZUxRNlYydVRkamhEdEtYUV82VE82ZkdSeW1sWmZTbWJqWVE?oc=5",
-      "domain": "gcaptain.com",
-      "publisher": "gCaptain",
-      "publisher_url": "https://gcaptain.com",
-      "language": "",
-      "seendate": "20261230T100655Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "For Cubans worn by sanctions, bombs add fear to hunger",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RdnM1RWxWeDNCUkZaQzNtNlJ5ZlJzMTY2N01aa2VUTUVtVW4xM1JFX180bXBnUzRXdE52X1NnUHg1SE81SUtObkdBUlBnMjZNUVJCVmxJVTl2OXV1TmFVWWdpbVN5OUg1RHZWNjlOODNlbGJDVDAyb1hQVVVKZw?oc=5",
-      "domain": "www.chinadaily.com.cn",
-      "publisher": "China Daily",
-      "publisher_url": "https://www.chinadaily.com.cn",
-      "language": "",
-      "seendate": "20261231T034320Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Kyrgyzstan liquidates nearly 100 companies suspected of evading Russia sanctions",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02SDM4U0daXzhHQjhvb3A0bVVkOTRqc09qRjNaS1pvOGREdkNRc0VtZ1NVVUlRQ1AxMXVTNEc0Y01ac3QtNnp2b2x2ZHFRTmtxTlo1b2s3TmQyaVpaOGVUWXVLZUfSAXBBVV95cUxNdThLVUp6RFh4ZW9iZUZOVmdLVWhCVE5QamNPV3ZPZTJpTTRCUFQ0SjZVTzdVS1haRnNWdnBndGU2Z0JtMUxsZk9Qc0UzSTFrSzJ4YXp4LUVjU3lnUEpVeHRZa3FWRGlpQzlYLUxOcXp5?oc=5",
-      "domain": "www.pravda.com.ua",
-      "publisher": "Українська правда",
-      "publisher_url": "https://www.pravda.com.ua",
-      "language": "",
-      "seendate": "20261230T102800Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "After EU's unprecedented crypto ban, Kyrgyzstan shuts down 96 companies amid Russia sanctions evasion concerns",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWjFCT0tkaTJ5Q0U2T215bWhuUklKZDFxVGlfeXBOckNicnVtRkxEZjVKT3RtaW1pb2J5X3hfVnBjeWJuRWZKQU9jUXdFREUxaVRtOGpfUmVwX3dUZWN3Z1NscTB5MVJ6ZTZOWWw4VEp4VENES2VFTHNWVG5TTzhId1NaYkI3MGtuRkVJdXlqZFhxQ2RmWjJiand6VGx3aEt0aVpZbFhhUG1Fa1lmSWMtc3hVTTYxbWlMVmJSYXB3NlppbkVjZzVfN2ZmV1F3cU1UMF9J?oc=5",
-      "domain": "kyivindependent.com",
-      "publisher": "The Kyiv Independent",
-      "publisher_url": "https://kyivindependent.com",
-      "language": "",
-      "seendate": "20261230T130751Z",
+      "seendate": "20261231T100609Z",
       "source": "GoogleNews"
     }
   ],
